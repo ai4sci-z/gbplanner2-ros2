@@ -1,0 +1,317 @@
+{
+  "scope": "Same-process synthetic derived-product construction microbenchmark, not ROS serialization/DDS or whole-system speedup. Both versions visit the same immutable allocated layers.",
+  "timed_region": "Product function including allocation, traversal, predicates and record construction; excludes input creation, byte comparison, hashing and cloud destruction.",
+  "rounds": 4,
+  "order": [
+    "baseline,candidate",
+    "candidate,baseline",
+    "baseline,candidate",
+    "candidate,baseline"
+  ],
+  "corner_cases": {
+    "cloud_comparisons": 240,
+    "invalid_argument_comparisons": 12,
+    "emitted_special_intensity_counts": {
+      "positive_zero": 16,
+      "negative_zero": 16,
+      "nan": 16,
+      "positive_infinity": 16,
+      "negative_infinity": 16
+    }
+  },
+  "voxels_per_layer": 512000,
+  "input_sha256": "03f0793e89df2ef72870d2d5ddf2120b9e3c9af84c6f4f650f464745a14fc699",
+  "all_products_byte_identical": true,
+  "products": [
+    {
+      "name": "tsdf_full",
+      "points": 506721,
+      "bytes": 8107536,
+      "cloud_sha256": "1417b1ee9e0ec208b189f7122ebff0bda746f09418174126144e8e69df4442fd",
+      "wall_s": {
+        "baseline": [
+          0.010913125006482005,
+          0.013914541981648654,
+          0.015538167033810169,
+          0.014635958999861032
+        ],
+        "candidate": [
+          0.004287499992642552,
+          0.003986374998930842,
+          0.0035072080208919942,
+          0.0026202499866485596
+        ],
+        "baseline_median": 0.014275250490754843,
+        "candidate_median": 0.003746791509911418,
+        "median_speedup": 3.8099932843854285,
+        "median_reduction_pct": 73.75323457659833
+      },
+      "thread_cpu_s": {
+        "baseline": [
+          0.010915166000000004,
+          0.013912333999999998,
+          0.015537042000000001,
+          0.014633249999999987
+        ],
+        "candidate": [
+          0.004286125000000002,
+          0.003986584000000001,
+          0.0035065830000000076,
+          0.0026203330000000025
+        ],
+        "baseline_median": 0.014272791999999992,
+        "candidate_median": 0.0037465835000000045,
+        "median_speedup": 3.8095486194288677,
+        "median_reduction_pct": 73.75017095463868
+      }
+    },
+    {
+      "name": "esdf_full",
+      "points": 472615,
+      "bytes": 7561840,
+      "cloud_sha256": "1c7ec91ac823807cee5f02c5418419641327c4dc5c1b273c1dc94ae7dac52e19",
+      "wall_s": {
+        "baseline": [
+          0.013863792002666742,
+          0.014047875010874122,
+          0.014947209041565657,
+          0.025989332993049175
+        ],
+        "candidate": [
+          0.0025374169927090406,
+          0.0026224159519188106,
+          0.004868124960921705,
+          0.0035368750104680657
+        ],
+        "baseline_median": 0.01449754202621989,
+        "candidate_median": 0.003079645481193438,
+        "median_speedup": 4.707536018269783,
+        "median_reduction_pct": 78.75746470937163
+      },
+      "thread_cpu_s": {
+        "baseline": [
+          0.013862667000000023,
+          0.01397024899999999,
+          0.014942958000000006,
+          0.025824249999999993
+        ],
+        "candidate": [
+          0.0025367500000000043,
+          0.0026208340000000163,
+          0.0048650840000000195,
+          0.003535750000000004
+        ],
+        "baseline_median": 0.014456603499999998,
+        "candidate_median": 0.0030782920000000102,
+        "median_speedup": 4.69630675062663,
+        "median_reduction_pct": 78.70667200632562
+      }
+    },
+    {
+      "name": "tsdf_slice",
+      "points": 6332,
+      "bytes": 101312,
+      "cloud_sha256": "bbcb19c0fbdd053362a7f906b55c1221db29bac1cff737e85bb26c8d794fd4e8",
+      "wall_s": {
+        "baseline": [
+          0.0032463749521411955,
+          0.0012600829941220582,
+          0.0011927909799851477,
+          0.0012707079877145588
+        ],
+        "candidate": [
+          0.0010769589571282268,
+          0.0018572919652797282,
+          0.0011903750128112733,
+          0.001087042037397623
+        ],
+        "baseline_median": 0.0012653954909183085,
+        "candidate_median": 0.0011387085251044482,
+        "median_speedup": 1.1112549550836461,
+        "median_reduction_pct": 10.011649853590232
+      },
+      "thread_cpu_s": {
+        "baseline": [
+          0.0032460830000000107,
+          0.0012588330000000147,
+          0.0011924170000000012,
+          0.0012702499999999728
+        ],
+        "candidate": [
+          0.001075875000000004,
+          0.0018556250000000274,
+          0.0011893329999999591,
+          0.0010865829999999743
+        ],
+        "baseline_median": 0.0012645414999999938,
+        "candidate_median": 0.0011379579999999667,
+        "median_speedup": 1.1112374094650512,
+        "median_reduction_pct": 10.01022900395342
+      }
+    },
+    {
+      "name": "esdf_slice",
+      "points": 5908,
+      "bytes": 94528,
+      "cloud_sha256": "0acda79b3a4db122a8c08e5b0a196ae497ead01e1ca2089bdf725c429c81612e",
+      "wall_s": {
+        "baseline": [
+          0.0014854169567115605,
+          0.001064916024915874,
+          0.0010605420102365315,
+          0.0018852499779313803
+        ],
+        "candidate": [
+          0.0012628750409930944,
+          0.0010888749966397882,
+          0.0014258750015869737,
+          0.001386666961479932
+        ],
+        "baseline_median": 0.0012751664908137172,
+        "candidate_median": 0.0013247710012365133,
+        "median_speedup": 0.9625561622525733,
+        "median_reduction_pct": -3.8900418714063134
+      },
+      "thread_cpu_s": {
+        "baseline": [
+          0.001483957999999952,
+          0.001064959000000032,
+          0.0010601250000000229,
+          0.0018838330000000014
+        ],
+        "candidate": [
+          0.0012619170000000013,
+          0.0010887079999999938,
+          0.0014244580000000173,
+          0.0013835830000000215
+        ],
+        "baseline_median": 0.001274458499999992,
+        "candidate_median": 0.0013227500000000114,
+        "median_speedup": 0.9634915894915751,
+        "median_reduction_pct": -3.7891779136017156
+      }
+    },
+    {
+      "name": "traversable",
+      "points": 261882,
+      "bytes": 4190112,
+      "cloud_sha256": "e734457c618de1a702052bd93382531bd5513c490976f38d621f7085a61c618f",
+      "wall_s": {
+        "baseline": [
+          0.009674792003352195,
+          0.006574666011147201,
+          0.010057459003292024,
+          0.006175084039568901
+        ],
+        "candidate": [
+          0.002641708997543901,
+          0.0034273749915882945,
+          0.002236582979094237,
+          0.0035249170032329857
+        ],
+        "baseline_median": 0.008124729007249698,
+        "candidate_median": 0.003034541994566098,
+        "median_speedup": 2.677415248099552,
+        "median_reduction_pct": 62.65054512146344
+      },
+      "thread_cpu_s": {
+        "baseline": [
+          0.009671625000000017,
+          0.006569749999999985,
+          0.01005499999999998,
+          0.006171499999999996
+        ],
+        "candidate": [
+          0.002639583000000001,
+          0.0034254170000000417,
+          0.0022344159999999613,
+          0.0035238340000000035
+        ],
+        "baseline_median": 0.008120687500000001,
+        "candidate_median": 0.0030325000000000213,
+        "median_speedup": 2.677885408079124,
+        "median_reduction_pct": 62.65710261600363
+      }
+    },
+    {
+      "name": "surface_rgb",
+      "points": 157155,
+      "bytes": 5028960,
+      "cloud_sha256": "6f8fff247e0e620085b2ca158c1b3ae5fe6614f3d5b97de7c5b525f41637e1f4",
+      "wall_s": {
+        "baseline": [
+          0.008246791956480592,
+          0.01120025001000613,
+          0.010209249972831458,
+          0.008150209032464772
+        ],
+        "candidate": [
+          0.0020754580036737025,
+          0.002293083001859486,
+          0.002306832990143448,
+          0.0019803750328719616
+        ],
+        "baseline_median": 0.009228020964656025,
+        "candidate_median": 0.0021842705027665943,
+        "median_speedup": 4.224761060027971,
+        "median_reduction_pct": 76.330022318626
+      },
+      "thread_cpu_s": {
+        "baseline": [
+          0.008246124999999993,
+          0.011195917,
+          0.010208459000000003,
+          0.008149167000000013
+        ],
+        "candidate": [
+          0.0020745000000000346,
+          0.0022965830000000187,
+          0.002305458000000038,
+          0.001980375000000034
+        ],
+        "baseline_median": 0.009227291999999998,
+        "candidate_median": 0.0021855415000000267,
+        "median_speedup": 4.221970619180595,
+        "median_reduction_pct": 76.31437804287513
+      }
+    }
+  ],
+  "six_products_total_wall_s": {
+    "baseline_round_sums": [
+      0.04743029287783429,
+      0.04806233203271404,
+      0.053005418041720986,
+      0.05810654303058982
+    ],
+    "candidate_round_sums": [
+      0.013881917984690517,
+      0.01527541590621695,
+      0.015534998965449631,
+      0.014136126032099128
+    ],
+    "baseline_median_round_sum": 0.05053387503721751,
+    "candidate_median_round_sum": 0.014705770969158038,
+    "median_speedup": 3.436329529624843,
+    "median_reduction_pct": 70.89918206682658,
+    "scope": "Sum of six individually timed synthetic products at the same ordinal round. Not a timed production publication pipeline."
+  },
+  "six_products_total_thread_cpu_s": {
+    "baseline_round_sums": [
+      0.047425624,
+      0.04797204200000002,
+      0.052996001000000015,
+      0.05793224999999996
+    ],
+    "candidate_round_sums": [
+      0.013874750000000047,
+      0.0152737510000001,
+      0.015525332000000003,
+      0.01413045800000004
+    ],
+    "baseline_median_round_sum": 0.05048402150000002,
+    "candidate_median_round_sum": 0.01470210450000007,
+    "median_speedup": 3.433795583482608,
+    "median_reduction_pct": 70.87770731576907,
+    "scope": "Sum of six individually timed synthetic products at the same ordinal round. Not a timed production publication pipeline."
+  }
+}

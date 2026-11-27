@@ -1,0 +1,28 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build and runtime output
+**/build/
+**/build_*/
+**/install/
+**/install_*/
+**/log/
+**/log_*/
+/ros2/results/
+**/course_runs/
+**/.plot-venv/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/__pycache__/
+**/.pytest_cache/
+*.pyc
+*.o
+*.a
+*.so
+*.dylib
+.DS_Store
+node_modules/

@@ -1,0 +1,491 @@
+{
+  "status": "completed",
+  "scope": "One existing successful native run; offline analysis only; no new simulation.",
+  "sources": {
+    "~/Desktop/\u7814\u4e00\u4e0a/08\u3001\u4eba\u5de5\u667a\u80fd\u4e0e\u673a\u5668\u4eba/Project50%/gbplanner_ros2/ros2/results/rmf_continuation/native2.json": {
+      "bytes": 58259,
+      "sha256": "42fbb28f32358429b8a24da5fd4200dd857b190fdd363191e5c01d6f9dee24c1"
+    },
+    "~/Desktop/\u7814\u4e00\u4e0a/08\u3001\u4eba\u5de5\u667a\u80fd\u4e0e\u673a\u5668\u4eba/Project50%/gbplanner_ros2/ros2/results/rmf_continuation/native2_history.json": {
+      "bytes": 51118376,
+      "sha256": "c1c99b0ddc2e7c223aaa7155923eb61e38a6b8dfe09ed57e8191a13df101327f"
+    }
+  },
+  "controller_semantics_source": {
+    "path": "~/Desktop/\u7814\u4e00\u4e0a/08\u3001\u4eba\u5de5\u667a\u80fd\u4e0e\u673a\u5668\u4eba/Project50%/gbplanner_ros2/ros2/src/gbplanner_gazebo/src/rmf_controller_node.cpp",
+    "sha256": "0872b4e4b1c28d58ac5a0b7ec50039343e03ffd49cd284d69dbe0a472504c04b",
+    "matches_run_source": true
+  },
+  "follower_velocity_semantics_source": {
+    "path": "~/Desktop/\u7814\u4e00\u4e0a/08\u3001\u4eba\u5de5\u667a\u80fd\u4e0e\u673a\u5668\u4eba/Project50%/gbplanner_ros2/ros2/src/gbplanner_execution/scripts/path_follower_node.py",
+    "sha256": "074223879bc7a89b276d39b0307a7f3c9f576a2107fbdd8049e07ad5798e7ccf",
+    "matches_run_source": true
+  },
+  "checks": {
+    "single_start": true,
+    "mission_complete": true,
+    "accepted_extended_root": true,
+    "single_commands_per_stage": true,
+    "requested_local_cycles_and_homing": true,
+    "native_touchdown": true,
+    "moving_continuation": true,
+    "zero_motor_commands": true,
+    "native_trajectory_lidar_map": true,
+    "three_native_imu_raw_and_output": true,
+    "imu_frame_finite_monotonic": true,
+    "nodes_started": true,
+    "clean_shutdown": true,
+    "sources_unchanged_during_run": true
+  },
+  "record_counts": {
+    "odometry": 17804,
+    "controller": 1855,
+    "task": 1830,
+    "mission": 1851,
+    "control": 16,
+    "execution": 8,
+    "map": 319,
+    "contacts": 827,
+    "trajectories": 3,
+    "motor_commands": 17828,
+    "joints": 88820,
+    "paths": 3,
+    "scans": 509,
+    "ahead_planning": 1
+  },
+  "mission": {
+    "takeoff_request_s": 0.554,
+    "landing_request_s": 172.524,
+    "complete_event_s": 177.52800000000002,
+    "odometry_first_s": 0.01,
+    "odometry_last_s": 178.54000000000002,
+    "travel_3d_takeoff_to_complete_m": 54.71268700311052,
+    "travel_xy_takeoff_to_complete_m": 51.537366282164434,
+    "maximum_z_m": 3.4030045500456585,
+    "maximum_horizontal_distance_from_world_origin_m": 16.017352521611393,
+    "return_home_error_3d_m": 0.005175389173655866,
+    "return_home_error_measurement": {
+      "event": "REQUEST_LANDING",
+      "time_s": 172.424,
+      "position": [
+        -1.8311667537640563e-05,
+        -8.47203807363865e-05,
+        1.009459150030825
+      ],
+      "target": [
+        6.063831157988875e-06,
+        -3.0746200849482536e-06,
+        1.0146338377415594
+      ],
+      "semantics": "Euclidean 3D position error at returned_home event, before landing descent."
+    },
+    "final_state": "COMPLETE",
+    "final_reason": "landed_contact_confirmed_motors_zero",
+    "native_touchdown_confirmed": true,
+    "final_motor_speed_rad_s": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "events": [
+      {
+        "state": "IDLE",
+        "reason": "await_start",
+        "ros_s": 0.0,
+        "steady_s": 292838.065539201,
+        "position": null
+      },
+      {
+        "state": "WAIT_GROUND",
+        "reason": "await_native_ground_contact",
+        "ros_s": 0.0,
+        "steady_s": 292838.085321326,
+        "position": null
+      },
+      {
+        "state": "TAKEOFF_REQUESTED",
+        "reason": "takeoff_requested",
+        "ros_s": 0.554,
+        "steady_s": 292841.366058203,
+        "position": [
+          -2.462363708660776e-07,
+          1.7461815150852252e-08,
+          0.2154275301303044
+        ]
+      },
+      {
+        "state": "WAIT_AIRBORNE",
+        "reason": "takeoff_accepted",
+        "ros_s": 0.654,
+        "steady_s": 292841.46574962,
+        "position": [
+          -3.2566870975730924e-07,
+          2.3098613070801492e-08,
+          0.21552792230785758
+        ]
+      },
+      {
+        "state": "WAIT_MAP",
+        "reason": "await_observed_extended_root",
+        "ros_s": 7.618,
+        "steady_s": 292848.665664873,
+        "position": [
+          7.830080969200841e-06,
+          -4.785161432444866e-06,
+          1.0128670459672713
+        ]
+      },
+      {
+        "state": "VALIDATING_ROOT",
+        "reason": "validate_requested",
+        "ros_s": 8.216000000000001,
+        "steady_s": 292849.266743623,
+        "position": [
+          7.009839842295111e-06,
+          -3.917538688358701e-06,
+          1.014985243289663
+        ]
+      },
+      {
+        "state": "SET_HOME",
+        "reason": "extended_root_validated",
+        "ros_s": 8.314,
+        "steady_s": 292849.365811415,
+        "position": [
+          6.659605053385691e-06,
+          -3.600350042778075e-06,
+          1.014924776445036
+        ]
+      },
+      {
+        "state": "SETTING_HOME",
+        "reason": "set_home_requested",
+        "ros_s": 8.416,
+        "steady_s": 292849.466202123,
+        "position": [
+          6.343639154821032e-06,
+          -3.3193385059647095e-06,
+          1.0148020294616218
+        ]
+      },
+      {
+        "state": "START_EXPLORATION",
+        "reason": "home_set",
+        "ros_s": 8.516,
+        "steady_s": 292849.565694248,
+        "position": [
+          6.063831157988875e-06,
+          -3.0746200849482536e-06,
+          1.0146338377415594
+        ]
+      },
+      {
+        "state": "EXPLORATION_REQUESTED",
+        "reason": "exploration_requested",
+        "ros_s": 8.616,
+        "steady_s": 292849.665994582,
+        "position": [
+          5.828633685652536e-06,
+          -2.8723318365864592e-06,
+          1.01443588702892
+        ]
+      },
+      {
+        "state": "EXPLORING",
+        "reason": "automatic_exploration_accepted",
+        "ros_s": 8.714,
+        "steady_s": 292849.765702332,
+        "position": [
+          5.641182090585994e-06,
+          -2.713922441377628e-06,
+          1.0142215059185495
+        ]
+      },
+      {
+        "state": "REQUEST_LANDING",
+        "reason": "returned_home",
+        "ros_s": 172.424,
+        "steady_s": 293017.065862492,
+        "position": [
+          -1.8311667537640563e-05,
+          -8.47203807363865e-05,
+          1.009459150030825
+        ]
+      },
+      {
+        "state": "LANDING_REQUESTED",
+        "reason": "landing_requested",
+        "ros_s": 172.524,
+        "steady_s": 293017.166545034,
+        "position": [
+          -0.0023571003451290412,
+          -0.0007244757339067106,
+          1.0101801913637505
+        ]
+      },
+      {
+        "state": "WAIT_LANDED",
+        "reason": "landing_response_received",
+        "ros_s": 172.62400000000002,
+        "steady_s": 293017.265780242,
+        "position": [
+          -0.0059369152688651,
+          -0.0014668207008609112,
+          1.0102981328992355
+        ]
+      },
+      {
+        "state": "COMPLETE",
+        "reason": "landed_contact_confirmed_motors_zero",
+        "ros_s": 177.52800000000002,
+        "steady_s": 293022.265894869,
+        "position": [
+          -0.0024796983551756057,
+          -0.0007267808876364852,
+          0.2161675901322369
+        ]
+      }
+    ]
+  },
+  "mapping": {
+    "first_known_voxels": 184258,
+    "last_known_voxels": 806152,
+    "increase_known_voxels": 621894,
+    "first_revision": 1,
+    "last_revision": 331,
+    "timing": "Map observation stamp, not observer receipt clock.",
+    "coverage_fraction": null
+  },
+  "continuation": {
+    "commit": {
+      "old_generation": 0,
+      "new_generation": 1,
+      "goal_id": [
+        220,
+        202,
+        214,
+        98,
+        118,
+        74,
+        73,
+        37,
+        185,
+        122,
+        141,
+        180,
+        26,
+        131,
+        126,
+        200
+      ],
+      "old_trajectory_stamp_ns": 10970000000,
+      "old_duration_s": 37.5,
+      "old_elapsed_s": 2.476,
+      "hold_commands": 0,
+      "old_remaining_time_s": 35.024,
+      "old_endpoint_distance_m": 7.681077420690326,
+      "measured_speed_mps": 0.35393987559224,
+      "odom_stamp_s": 13.44,
+      "new_duration_s": 69.7,
+      "trajectory_profile": "quintic",
+      "measured_velocity": [
+        -0.057128765568416166,
+        -0.3082131228937811,
+        -0.16436061132443575,
+        -0.041401746921008495
+      ],
+      "initial_reference_velocity": [
+        -0.05619942361690127,
+        -0.32674494613018407,
+        -0.10957832631483283,
+        -0.041401746921008495
+      ],
+      "position": [
+        -0.07940196608206726,
+        -0.47858424363151575,
+        0.7817567010861297,
+        -0.08855975689475791
+      ],
+      "validation_attempts": 1,
+      "validation_wall_s": 0.01101987500442192,
+      "validation_ros_s": 0.002000000000000668,
+      "map_revision": 14,
+      "new_trajectory_stamp_ns": 13446000000
+    },
+    "plan_ahead_attempt": {
+      "generation": 0,
+      "goal_id": [
+        220,
+        202,
+        214,
+        98,
+        118,
+        74,
+        73,
+        37,
+        185,
+        122,
+        141,
+        180,
+        26,
+        131,
+        126,
+        200
+      ],
+      "attempt": 1,
+      "trigger": "early",
+      "retry_reason": null,
+      "eta_s": 37.24399948120117,
+      "lead_s": 2.756,
+      "requested_ros_s": 11.246,
+      "observation_revision": 14,
+      "outcome": "trajectory_replaced",
+      "planning_latency": {
+        "stage": "ahead",
+        "wall_s": 2.284554792975541,
+        "ros_s": 2.194000000000001,
+        "trajectory_s": 2.194000000000001
+      },
+      "response_ros_s": 13.440000000000001,
+      "planner_reason": "ok",
+      "planner_map_revision": 14,
+      "handoff_latency": {
+        "stage": "continue",
+        "wall_s": 0.06636908301152289,
+        "ros_s": 0.06799999999999962,
+        "trajectory_s": 0.06799999999999962
+      },
+      "ack_ros_s": 13.508000000000001,
+      "accepted": true
+    },
+    "commit_measured_speed_semantics": "Norm of adjacent accepted odometry position differences divided by acquisition time difference.",
+    "commit_position_finite_difference_matches": true,
+    "odom_twist_speed_at_commit_stamp_mps": 0.3459890176039766,
+    "timing": {
+      "old_header_s": 10.97,
+      "old_first_offset_s": 0.05,
+      "old_first_sample_s": 11.020000000000001,
+      "new_header_s": 13.446000000000002,
+      "new_first_offset_s": 0.05,
+      "new_first_sample_s": 13.496,
+      "new_observer_receipt_sim_s": 13.488,
+      "new_observer_receipt_wall_s": 17.95835413300665,
+      "last_old_controller_odom_s": 13.45,
+      "first_new_controller_odom_s": 13.55,
+      "control_ack_s": 13.508000000000001,
+      "exact_controller_receipt_s": null
+    },
+    "speed_windows_about_new_header": {
+      "0.1": {
+        "half_width_s": 0.1,
+        "samples": 17,
+        "speed_min_mps": 0.20432098008514496,
+        "speed_max_mps": 0.49397867107528004
+      },
+      "0.25": {
+        "half_width_s": 0.25,
+        "samples": 47,
+        "speed_min_mps": 0.08631173420544333,
+        "speed_max_mps": 0.6044973011457949
+      },
+      "0.5": {
+        "half_width_s": 0.5,
+        "samples": 97,
+        "speed_min_mps": 0.08631173420544333,
+        "speed_max_mps": 0.6056377424701034
+      },
+      "1.0": {
+        "half_width_s": 1.0,
+        "samples": 197,
+        "speed_min_mps": 0.011906132018289509,
+        "speed_max_mps": 0.6056377424701034
+      }
+    },
+    "no_smoothed_continuity_claim": true
+  },
+  "trajectories": [
+    {
+      "header_stamp_ns": 10970000000,
+      "observer_sim_s": 10.992,
+      "samples": 750,
+      "first_offset_s": 0.05,
+      "duration_s": 37.5,
+      "first_sample_s": 11.020000000000001,
+      "last_sample_s": 48.470000000000006
+    },
+    {
+      "header_stamp_ns": 13446000000,
+      "observer_sim_s": 13.488,
+      "samples": 1394,
+      "first_offset_s": 0.05,
+      "duration_s": 69.7,
+      "first_sample_s": 13.496,
+      "last_sample_s": 83.146
+    },
+    {
+      "header_stamp_ns": 85080000000,
+      "observer_sim_s": 85.128,
+      "samples": 1742,
+      "first_offset_s": 0.05,
+      "duration_s": 87.1,
+      "first_sample_s": 85.13000000000001,
+      "last_sample_s": 172.18
+    }
+  ],
+  "holding_verification": {
+    "checked_status_records": 1651,
+    "sample_index_mismatches": [],
+    "max_desired_position_difference_m": 4.986411283880443e-11,
+    "formula": "max(0, searchsorted(offset_ns, max(0, odom_stamp_ns - header_stamp_ns), right) - 1)",
+    "plot_rule": "Post-step published samples at header + offset; no polynomial interpolation."
+  },
+  "failure_and_retry_evidence": {
+    "execution_counters": {
+      "rejected": 0,
+      "cancelled": 0,
+      "aborted": 0,
+      "hold_commands": 0,
+      "continuation_rejections": 0
+    },
+    "continuation_validation_attempts": 1,
+    "continuation_validation_retries": 0,
+    "plan_ahead_attempts": 1,
+    "plan_ahead_retry_reasons": [
+      null
+    ],
+    "path_invalidation_recovery": {
+      "limit": 0,
+      "attempts": 0,
+      "consecutive_attempts": 0,
+      "pending": null,
+      "events": []
+    },
+    "observed_retry_state_records": [],
+    "task_failure": null,
+    "task_stop_requests": 0,
+    "task_hold_requests": 0,
+    "validation_failures_observed": [],
+    "controller_rejected_commands": 0,
+    "controller_rejected_odometry": 0,
+    "control_mission_source_rejections": 24,
+    "first_control_status_reporting_mission_source_rejections_s": 8.618,
+    "node_exit_failures": [],
+    "node_start_failures": [],
+    "callback_errors": [],
+    "scope": "Continuation rejection, validation retry, replan recovery, abort/cancel/hold paths were not exercised. 24 control mission-source message rejections are separately retained; history does not identify each rejection cause."
+  },
+  "limitations": [
+    "Single run; no statistical reliability or general robustness conclusion.",
+    "Published schedule is not proof of exact controller receipt; controller status brackets replacement.",
+    "No interpolation of held commands; actual odometry points are joined for display.",
+    "Initial simulator settling has a recorded 83.235 m/s twist at 0.010 s; not silently corrected. Continuation plots use their explicitly displayed time window.",
+    "Known voxel counts are not a coverage percentage or obstacle-free volume.",
+    "No real rejection snapshot exists for this successful run; failure replay and recovery remain unexercised."
+  ],
+  "outputs": {
+    "analysis": "~/Desktop/\u7814\u4e00\u4e0a/08\u3001\u4eba\u5de5\u667a\u80fd\u4e0e\u673a\u5668\u4eba/Project50%/gbplanner_ros2/ros2/results/rmf_continuation/native2_analysis.json",
+    "mission": "~/Desktop/\u7814\u4e00\u4e0a/08\u3001\u4eba\u5de5\u667a\u80fd\u4e0e\u673a\u5668\u4eba/Project50%/gbplanner_ros2/ros2/results/rmf_continuation/native2_mission.png",
+    "continuation": "~/Desktop/\u7814\u4e00\u4e0a/08\u3001\u4eba\u5de5\u667a\u80fd\u4e0e\u673a\u5668\u4eba/Project50%/gbplanner_ros2/ros2/results/rmf_continuation/native2_continuation.png"
+  }
+}

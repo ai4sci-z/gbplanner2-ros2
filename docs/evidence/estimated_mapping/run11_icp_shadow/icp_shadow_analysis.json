@@ -1,0 +1,7565 @@
+{
+  "status": "analyzed_saved_shadow_observations",
+  "source_run_status": "completed",
+  "run_directory": "ros2/results/estimated_mapping/run11_icp_shadow",
+  "closed_loop_improvement_claimed": false,
+  "scope": "Same physical run: mapper/planner/controller use original wheel/gyro mapping_input; K B is an offline shadow candidate only",
+  "alignment": "Existing frozen map origin via truth_in_path_frame; no new alignment or fitting",
+  "correction_semantics": "Cumulative global left multiplication K B, with full XYZ and quaternion rotation retained before XY/yaw scoring",
+  "arrival_policy": "Physical JSONL record order; correction-local arrival_sequence is never compared with another stream",
+  "acquisition_policy": "Last arrival at each acquisition stamp, even if invalid; original/candidate/truth are paired at that exact stamp without extrapolation",
+  "causal_hold_policy": "Only corrections already in prior JSONL records; reject acquisition-stamp regression, allow equal-stamp replacement; age=odometry receive_sim_ns minus correction acquisition stamp",
+  "freshness_s": 0.5,
+  "freshness_source": "Original odom_timeout threshold, analysis argument default 0.5 s",
+  "maximum_interpolation_gap_s": 0.25,
+  "metric_timestamp_policy": "All events retained in coverage; time-weighted and sample errors use last arrival at each measurement stamp, with identical candidate/baseline support",
+  "stage_membership": "By measurement acquisition stamp; stage boundaries are inclusive and adjacent boundary samples may appear in both stage summaries",
+  "quality_limits": [
+    "A correction transform is a candidate observation, not evidence of a successful laser update.",
+    "Bootstrap, zero-match, correspondence count and per-frame convergence are unavailable in this transform stream; identity does not identify bootstrap or zero-match.",
+    "Aggregate ICP status is not used as per-frame quality or to filter samples.",
+    "Acquisition-time pairing is retrospective; causal hold alone respects arrival-time availability. Neither changes the actual run."
+  ],
+  "source_streams": {
+    "truth": {
+      "received_samples": 5971,
+      "unique_samples": 5971,
+      "duplicate_timestamps": 0,
+      "out_of_order_arrivals": 0,
+      "first_stamp_ns": 20000000,
+      "last_stamp_ns": 119420000000,
+      "maximum_sample_gap_s": 0.020000000000010232,
+      "median_sample_gap_s": 0.019999999999999574,
+      "frame_ids": [
+        "map"
+      ],
+      "child_frame_ids": [
+        "base_link"
+      ]
+    },
+    "mapping_input": {
+      "received_samples": 5227,
+      "unique_samples": 5227,
+      "duplicate_timestamps": 0,
+      "out_of_order_arrivals": 0,
+      "first_stamp_ns": 14580000000,
+      "last_stamp_ns": 119400000000,
+      "maximum_sample_gap_s": 0.10000000000000142,
+      "median_sample_gap_s": 0.01999999999999602,
+      "frame_ids": [
+        "map"
+      ],
+      "child_frame_ids": [
+        "base_link"
+      ]
+    }
+  },
+  "correction_stream": {
+    "events": 2008,
+    "unique_acquisition_stamps": 1004,
+    "same_stamp_extra_events": 1004,
+    "stamp_multiplicity_histogram": {
+      "2": 1004
+    },
+    "per_stamp_arrival_counts": [
+      {
+        "stamp_ns": 19000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 19100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 19200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 19300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 19400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 19500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 19600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 19700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 19800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 19900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 20000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 20100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 20200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 20300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 20400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 20500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 20600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 20700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 20800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 20900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 21000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 21100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 21200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 21300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 21400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 21500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 21600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 21700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 21800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 21900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 22000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 22100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 22200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 22300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 22400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 22500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 22600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 22700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 22800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 22900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 23000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 23100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 23200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 23300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 23400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 23500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 23600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 23700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 23800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 23900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 24000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 24100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 24200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 24300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 24400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 24500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 24600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 24700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 24800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 24900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 25000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 25100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 25200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 25300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 25400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 25500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 25600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 25700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 25800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 25900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 26000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 26100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 26200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 26300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 26400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 26500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 26600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 26700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 26800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 26900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 27000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 27100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 27200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 27300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 27400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 27500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 27600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 27700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 27800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 27900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 28000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 28100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 28200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 28300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 28400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 28500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 28600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 28700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 28800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 28900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 29000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 29100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 29200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 29300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 29400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 29500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 29600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 29700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 29800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 29900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 30000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 30100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 30200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 30300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 30400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 30500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 30600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 30700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 30800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 30900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 31000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 31100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 31200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 31300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 31400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 31500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 31600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 31700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 31800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 31900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 32000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 32100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 32200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 32300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 32400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 32500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 32600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 32700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 32800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 32900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 33000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 33100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 33200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 33300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 33400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 33500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 33600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 33700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 33800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 33900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 34000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 34100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 34200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 34300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 34400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 34500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 34600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 34700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 34800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 34900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 35000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 35100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 35200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 35300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 35400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 35500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 35600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 35700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 35800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 35900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 36000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 36100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 36200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 36300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 36400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 36500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 36600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 36700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 36800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 36900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 37000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 37100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 37200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 37300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 37400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 37500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 37600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 37700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 37800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 37900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 38000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 38100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 38200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 38300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 38400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 38500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 38600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 38700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 38800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 38900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 39000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 39100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 39200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 39300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 39400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 39500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 39600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 39700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 39800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 39900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 40000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 40100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 40200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 40300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 40400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 40500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 40600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 40700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 40800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 40900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 41000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 41100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 41200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 41300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 41400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 41500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 41600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 41700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 41800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 41900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 42000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 42100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 42200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 42300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 42400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 42500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 42600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 42700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 42800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 42900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 43000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 43100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 43200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 43300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 43400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 43500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 43600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 43700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 43800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 43900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 44000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 44100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 44200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 44300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 44400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 44500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 44600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 44700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 44800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 44900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 45000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 45100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 45200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 45300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 45400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 45500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 45600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 45700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 45800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 45900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 46000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 46100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 46200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 46300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 46400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 46500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 46600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 46700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 46800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 46900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 47000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 47100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 47200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 47300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 47400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 47500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 47600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 47700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 47800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 47900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 48000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 48100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 48200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 48300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 48400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 48500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 48600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 48700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 48800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 48900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 49000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 49100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 49200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 49300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 49400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 49500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 49600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 49700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 49800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 49900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 50000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 50100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 50200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 50300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 50400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 50500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 50600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 50700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 50800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 50900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 51000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 51100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 51200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 51300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 51400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 51500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 51600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 51700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 51800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 51900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 52000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 52100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 52200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 52300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 52400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 52500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 52600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 52700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 52800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 52900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 53000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 53100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 53200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 53300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 53400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 53500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 53600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 53700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 53800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 53900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 54000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 54100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 54200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 54300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 54400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 54500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 54600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 54700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 54800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 54900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 55000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 55100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 55200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 55300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 55400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 55500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 55600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 55700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 55800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 55900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 56000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 56100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 56200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 56300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 56400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 56500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 56600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 56700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 56800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 56900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 57000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 57100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 57200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 57300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 57400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 57500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 57600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 57700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 57800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 57900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 58000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 58100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 58200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 58300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 58400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 58500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 58600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 58700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 58800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 58900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 59000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 59100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 59200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 59300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 59400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 59500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 59600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 59700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 59800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 59900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 60000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 60100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 60200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 60300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 60400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 60500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 60600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 60700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 60800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 60900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 61000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 61100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 61200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 61300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 61400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 61500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 61600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 61700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 61800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 61900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 62000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 62100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 62200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 62300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 62400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 62500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 62600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 62700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 62800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 62900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 63000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 63100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 63200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 63300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 63400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 63500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 63600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 63700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 63800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 63900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 64000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 64100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 64200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 64300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 64400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 64500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 64600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 64700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 64800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 64900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 65000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 65100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 65200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 65300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 65400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 65500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 65600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 65700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 65800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 65900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 66000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 66100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 66200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 66300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 66400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 66500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 66600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 66700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 66800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 66900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 67000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 67100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 67200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 67300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 67400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 67500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 67600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 67700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 67800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 67900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 68000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 68100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 68200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 68300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 68400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 68500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 68600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 68700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 68800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 68900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 69000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 69100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 69200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 69300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 69400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 69500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 69600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 69700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 69800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 69900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 70000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 70100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 70200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 70300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 70400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 70500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 70600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 70700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 70800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 70900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 71000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 71100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 71200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 71300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 71400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 71500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 71600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 71700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 71800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 71900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 72000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 72100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 72200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 72300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 72400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 72500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 72600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 72700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 72800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 72900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 73000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 73100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 73200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 73300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 73400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 73500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 73600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 73700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 73800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 73900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 74000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 74100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 74200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 74300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 74400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 74500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 74600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 74700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 74800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 74900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 75000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 75100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 75200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 75300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 75400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 75500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 75600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 75700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 75800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 75900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 76000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 76100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 76200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 76300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 76400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 76500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 76600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 76700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 76800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 76900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 77000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 77100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 77200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 77300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 77400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 77500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 77600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 77700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 77800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 77900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 78000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 78100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 78200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 78300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 78400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 78500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 78600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 78700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 78800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 78900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 79000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 79100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 79200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 79300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 79400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 79500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 79600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 79700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 79800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 79900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 80000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 80100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 80200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 80300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 80400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 80500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 80600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 80700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 80800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 80900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 81000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 81100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 81200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 81300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 81400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 81500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 81600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 81700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 81800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 81900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 82000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 82100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 82200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 82300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 82400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 82500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 82600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 82700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 82800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 82900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 83000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 83100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 83200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 83300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 83400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 83500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 83600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 83700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 83800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 83900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 84000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 84100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 84200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 84300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 84400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 84500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 84600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 84700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 84800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 84900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 85000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 85100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 85200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 85300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 85400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 85500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 85600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 85700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 85800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 85900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 86000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 86100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 86200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 86300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 86400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 86500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 86600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 86700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 86800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 86900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 87000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 87100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 87200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 87300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 87400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 87500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 87600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 87700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 87800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 87900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 88000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 88100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 88200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 88300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 88400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 88500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 88600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 88700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 88800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 88900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 89000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 89100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 89200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 89300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 89400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 89500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 89600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 89700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 89800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 89900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 90000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 90100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 90200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 90300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 90400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 90500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 90600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 90700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 90800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 90900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 91000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 91100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 91200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 91300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 91400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 91500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 91600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 91700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 91800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 91900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 92000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 92100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 92200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 92300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 92400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 92500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 92600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 92700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 92800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 92900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 93000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 93100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 93200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 93300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 93400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 93500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 93600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 93700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 93800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 93900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 94000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 94100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 94200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 94300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 94400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 94500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 94600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 94700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 94800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 94900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 95000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 95100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 95200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 95300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 95400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 95500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 95600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 95700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 95800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 95900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 96000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 96100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 96200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 96300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 96400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 96500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 96600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 96700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 96800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 96900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 97000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 97100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 97200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 97300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 97400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 97500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 97600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 97700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 97800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 97900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 98000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 98100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 98200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 98300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 98400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 98500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 98600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 98700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 98800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 98900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 99000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 99100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 99200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 99300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 99400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 99500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 99600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 99700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 99800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 99900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 100000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 100100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 100200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 100300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 100400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 100500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 100600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 100700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 100800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 100900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 101000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 101100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 101200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 101300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 101400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 101500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 101600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 101700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 101800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 101900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 102000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 102100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 102200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 102300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 102400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 102500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 102600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 102700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 102800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 102900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 103000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 103100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 103200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 103300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 103400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 103500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 103600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 103700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 103800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 103900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 104000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 104100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 104200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 104300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 104400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 104500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 104600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 104700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 104800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 104900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 105000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 105100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 105200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 105300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 105400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 105500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 105600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 105700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 105800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 105900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 106000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 106100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 106200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 106300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 106400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 106500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 106600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 106700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 106800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 106900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 107000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 107100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 107200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 107300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 107400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 107500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 107600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 107700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 107800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 107900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 108000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 108100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 108200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 108300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 108400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 108500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 108600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 108700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 108800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 108900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 109000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 109100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 109200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 109300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 109400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 109500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 109600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 109700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 109800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 109900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 110000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 110100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 110200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 110300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 110400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 110500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 110600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 110700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 110800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 110900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 111000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 111100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 111200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 111300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 111400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 111500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 111600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 111700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 111800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 111900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 112000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 112100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 112200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 112300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 112400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 112500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 112600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 112700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 112800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 112900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 113000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 113100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 113200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 113300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 113400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 113500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 113600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 113700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 113800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 113900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 114000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 114100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 114200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 114300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 114400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 114500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 114600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 114700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 114800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 114900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 115000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 115100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 115200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 115300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 115400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 115500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 115600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 115700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 115800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 115900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 116000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 116100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 116200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 116300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 116400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 116500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 116600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 116700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 116800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 116900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 117000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 117100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 117200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 117300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 117400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 117500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 117600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 117700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 117800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 117900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 118000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 118100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 118200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 118300000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 118400000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 118500000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 118600000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 118700000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 118800000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 118900000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 119000000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 119100000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 119200000000,
+        "count": 2
+      },
+      {
+        "stamp_ns": 119300000000,
+        "count": 2
+      }
+    ],
+    "invalid_events": [],
+    "regressive_stamp_rejected_for_hold": 0,
+    "local_sequence_missing": 0,
+    "local_sequence_nonincreasing": 0,
+    "identity_last_at_stamp_candidates": 0,
+    "nonnull_valid_update_fields": 0,
+    "nonnull_successful_batches_fields": 0,
+    "latency_s": {
+      "count": 2008,
+      "minimum": 0.018000000000000002,
+      "median": 0.034,
+      "p95": 0.064,
+      "maximum": 0.14800000000000002,
+      "mean": 0.03658764940239045
+    },
+    "negative_latency_count": 0,
+    "negative_latency_fraction": 0.0,
+    "latency_over_freshness_fraction": 0.0
+  },
+  "held_stream": {
+    "events": 5227,
+    "mapping_receive_time_missing": 0,
+    "availability_counts": {
+      "no_correction_received": 220,
+      "available": 5007
+    },
+    "availability_event_fractions": {
+      "no_correction_received": 0.04208915247752057,
+      "available": 0.9579108475224795
+    },
+    "age_at_receive_s": {
+      "count": 5007,
+      "minimum": 0.02,
+      "median": 0.082,
+      "p95": 0.12400000000000001,
+      "maximum": 0.224,
+      "mean": 0.08495506291192331
+    },
+    "measurement_stamp_before_known_correction_count": 0,
+    "measurement_stamp_note": "A later-acquired correction may precede a delayed odometry arrival; it is causal at receipt, and is counted separately rather than silently reordered"
+  },
+  "not_executed_stage_names": [],
+  "acquisition_time": [
+    {
+      "window": {
+        "name": "whole_task",
+        "kind": "whole_task",
+        "start_ns": 20258000000,
+        "end_ns": 118988000000,
+        "includes_interstage_idle": true,
+        "excludes_initial_calibration": true
+      },
+      "window_duration_s": 98.73,
+      "event_count": 987,
+      "unique_stamps": 987,
+      "duplicate_measurement_stamps": 0,
+      "availability_counts": {
+        "available": 987
+      },
+      "availability_event_fractions": {
+        "available": 1.0
+      },
+      "measurement_receive_latency_s": {
+        "count": 987,
+        "minimum": 0.024,
+        "median": 0.038,
+        "p95": 0.066,
+        "maximum": 0.14800000000000002,
+        "mean": 0.043343465045592715
+      },
+      "negative_measurement_latency_fraction": 0.0,
+      "held_correction_age_at_receive_s": {
+        "count": 0
+      },
+      "candidate_available_event_fraction": 1.0,
+      "candidate_truth_paired_event_fraction": 1.0,
+      "baseline_truth_paired_unique_count": 987,
+      "candidate_truth_paired_unique_count": 987,
+      "original_all_truth_paired": {
+        "status": "scored",
+        "samples": 987,
+        "observed_duration_s": 98.60000000000001,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.036349058000586194,
+          "sample_rmse": 0.036371850825863895,
+          "sample_p95_absolute": 0.07714475034068251,
+          "max_absolute": 0.07752428902355363,
+          "final_signed": 0.07690518017431452
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.014447663147821576,
+          "sample_rmse": 0.014450697172186737,
+          "sample_p95_absolute": 0.024344275719348208,
+          "max_absolute": 0.026093488311827784,
+          "final_signed": -0.024285344255345898
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.82779012219687,
+          "sample_rmse": 0.8279639589879335,
+          "sample_p95_absolute": 1.3948242540214584,
+          "max_absolute": 1.4950467530416753,
+          "final_signed": -1.391447729853599
+        }
+      },
+      "original_on_candidate_support": {
+        "status": "scored",
+        "samples": 987,
+        "observed_duration_s": 98.60000000000001,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.036349058000586194,
+          "sample_rmse": 0.036371850825863895,
+          "sample_p95_absolute": 0.07714475034068251,
+          "max_absolute": 0.07752428902355363,
+          "final_signed": 0.07690518017431452
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.014447663147821576,
+          "sample_rmse": 0.014450697172186737,
+          "sample_p95_absolute": 0.024344275719348208,
+          "max_absolute": 0.026093488311827784,
+          "final_signed": -0.024285344255345898
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.82779012219687,
+          "sample_rmse": 0.8279639589879335,
+          "sample_p95_absolute": 1.3948242540214584,
+          "max_absolute": 1.4950467530416753,
+          "final_signed": -1.391447729853599
+        }
+      },
+      "candidate_on_same_support": {
+        "status": "scored",
+        "samples": 987,
+        "observed_duration_s": 98.60000000000001,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.0011372494481819912,
+          "sample_rmse": 0.0011390196643646221,
+          "sample_p95_absolute": 0.002098684182563238,
+          "max_absolute": 0.0029685315408559338,
+          "final_signed": 0.002657773315595906
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.00019018545678722065,
+          "sample_rmse": 0.00019022991795856017,
+          "sample_p95_absolute": 0.00043083520870392845,
+          "max_absolute": 0.0007358680991445217,
+          "final_signed": -0.0002701756722276689
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.01089682399867544,
+          "sample_rmse": 0.010899371436145402,
+          "sample_p95_absolute": 0.02468503912437309,
+          "max_absolute": 0.04216213635929552,
+          "final_signed": -0.015479925745755317
+        }
+      },
+      "endpoint": {
+        "status": "last_paired_observation",
+        "stamp_ns": 118900000000,
+        "receive_sim_ns": 118954000000,
+        "requested_window_end_ns": 118988000000,
+        "sample_before_window_end_s": 0.08800000000000001,
+        "correction_stamp_ns": 118900000000,
+        "truth_xy_yaw": [
+          -0.847526471156799,
+          2.2287642431248442,
+          -4.817546959818457
+        ],
+        "original_xy_yaw": [
+          -0.8149453627614146,
+          2.2984268450958587,
+          -4.841832304073803
+        ],
+        "candidate_xy_yaw": [
+          -0.84777591829144,
+          2.231410284531193,
+          1.4653681716889024
+        ],
+        "original_minus_truth": {
+          "xy_m": [
+            0.03258110839538442,
+            0.06966260197101448
+          ],
+          "xy_norm_m": 0.07690518017431452,
+          "yaw_rad": -0.024285344255345898
+        },
+        "candidate_minus_truth": {
+          "xy_m": [
+            -0.0002494471346409233,
+            0.0026460414063489424
+          ],
+          "xy_norm_m": 0.002657773315595906,
+          "yaw_rad": -0.0002701756722276689
+        }
+      }
+    },
+    {
+      "window": {
+        "name": "fixed_outbound",
+        "kind": "initial_fixed",
+        "start_ns": 20258000000,
+        "end_ns": 42790000000,
+        "record": "run.json + phase events",
+        "action_end_recorded": true,
+        "target": [
+          4.2,
+          1.2,
+          0.24,
+          0.0
+        ]
+      },
+      "window_duration_s": 22.532,
+      "event_count": 225,
+      "unique_stamps": 225,
+      "duplicate_measurement_stamps": 0,
+      "availability_counts": {
+        "available": 225
+      },
+      "availability_event_fractions": {
+        "available": 1.0
+      },
+      "measurement_receive_latency_s": {
+        "count": 225,
+        "minimum": 0.032,
+        "median": 0.038,
+        "p95": 0.056,
+        "maximum": 0.07200000000000001,
+        "mean": 0.040080000000000005
+      },
+      "negative_measurement_latency_fraction": 0.0,
+      "held_correction_age_at_receive_s": {
+        "count": 0
+      },
+      "candidate_available_event_fraction": 1.0,
+      "candidate_truth_paired_event_fraction": 1.0,
+      "baseline_truth_paired_unique_count": 225,
+      "candidate_truth_paired_unique_count": 225,
+      "original_all_truth_paired": {
+        "status": "scored",
+        "samples": 225,
+        "observed_duration_s": 22.400000000000002,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.00479498721449791,
+          "sample_rmse": 0.004792705549613656,
+          "sample_p95_absolute": 0.00699754334240047,
+          "max_absolute": 0.008618387080281831,
+          "final_signed": 0.006008644011887096
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.0023307859014254665,
+          "sample_rmse": 0.002332651095860426,
+          "sample_p95_absolute": 0.004469854844541248,
+          "max_absolute": 0.005210463243891156,
+          "final_signed": -0.003743034332796491
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.13354419510027435,
+          "sample_rmse": 0.13365106286936884,
+          "sample_p95_absolute": 0.25610381762831824,
+          "max_absolute": 0.29853755318300734,
+          "final_signed": -0.21446006984180496
+        }
+      },
+      "original_on_candidate_support": {
+        "status": "scored",
+        "samples": 225,
+        "observed_duration_s": 22.400000000000002,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.00479498721449791,
+          "sample_rmse": 0.004792705549613656,
+          "sample_p95_absolute": 0.00699754334240047,
+          "max_absolute": 0.008618387080281831,
+          "final_signed": 0.006008644011887096
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.0023307859014254665,
+          "sample_rmse": 0.002332651095860426,
+          "sample_p95_absolute": 0.004469854844541248,
+          "max_absolute": 0.005210463243891156,
+          "final_signed": -0.003743034332796491
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.13354419510027435,
+          "sample_rmse": 0.13365106286936884,
+          "sample_p95_absolute": 0.25610381762831824,
+          "max_absolute": 0.29853755318300734,
+          "final_signed": -0.21446006984180496
+        }
+      },
+      "candidate_on_same_support": {
+        "status": "scored",
+        "samples": 225,
+        "observed_duration_s": 22.400000000000002,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.0010211102244305997,
+          "sample_rmse": 0.001024462055103852,
+          "sample_p95_absolute": 0.00198567600437446,
+          "max_absolute": 0.002412345331375043,
+          "final_signed": 0.0013013814905252562
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.0001668394675987111,
+          "sample_rmse": 0.00016671617627633714,
+          "sample_p95_absolute": 0.0003286262401915151,
+          "max_absolute": 0.0005051331818841272,
+          "final_signed": -6.65656942742815e-05
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.009559197349615793,
+          "sample_rmse": 0.009552133277193177,
+          "sample_p95_absolute": 0.018828896600226283,
+          "max_absolute": 0.02894199941397466,
+          "final_signed": -0.003813933342274479
+        }
+      },
+      "endpoint": {
+        "status": "last_paired_observation",
+        "stamp_ns": 42700000000,
+        "receive_sim_ns": 42734000000,
+        "requested_window_end_ns": 42790000000,
+        "sample_before_window_end_s": 0.09000000000000001,
+        "correction_stamp_ns": 42700000000,
+        "truth_xy_yaw": [
+          4.192893371293288,
+          1.1883428135426872,
+          0.07874324134541084
+        ],
+        "original_xy_yaw": [
+          4.195222151671318,
+          1.1828038077824006,
+          0.07500020701261435
+        ],
+        "candidate_xy_yaw": [
+          4.194125907847208,
+          1.1887604825828784,
+          0.07867667565113656
+        ],
+        "original_minus_truth": {
+          "xy_m": [
+            0.002328780378030082,
+            -0.005539005760286653
+          ],
+          "xy_norm_m": 0.006008644011887096,
+          "yaw_rad": -0.003743034332796491
+        },
+        "candidate_minus_truth": {
+          "xy_m": [
+            0.0012325365539194166,
+            0.0004176690401911376
+          ],
+          "xy_norm_m": 0.0013013814905252562,
+          "yaw_rad": -6.65656942742815e-05
+        },
+        "target_xy_yaw": [
+          4.2,
+          1.2,
+          0.0
+        ],
+        "truth_minus_target": {
+          "xy_m": [
+            -0.007106628706711859,
+            -0.01165718645731273
+          ],
+          "xy_norm_m": 0.01365262493719125,
+          "yaw_rad": 0.07874324134541084
+        },
+        "original_minus_target": {
+          "xy_m": [
+            -0.0047778483286817774,
+            -0.017196192217599382
+          ],
+          "xy_norm_m": 0.01784760099947645,
+          "yaw_rad": 0.07500020701261435
+        },
+        "candidate_minus_target": {
+          "xy_m": [
+            -0.005874092152792443,
+            -0.011239517417121592
+          ],
+          "xy_norm_m": 0.012681944266920485,
+          "yaw_rad": 0.07867667565113656
+        },
+        "target_interpretation": "Shadow estimates do not change actual endpoint or constitute a new successful action"
+      }
+    },
+    {
+      "window": {
+        "name": "fixed_outbound_settling",
+        "kind": "settling",
+        "start_ns": 42790000000,
+        "end_ns": 45790000000,
+        "record": "run.json + phase events",
+        "target": [
+          4.2,
+          1.2,
+          0.24,
+          0.0
+        ]
+      },
+      "window_duration_s": 3.0,
+      "event_count": 30,
+      "unique_stamps": 30,
+      "duplicate_measurement_stamps": 0,
+      "availability_counts": {
+        "available": 30
+      },
+      "availability_event_fractions": {
+        "available": 1.0
+      },
+      "measurement_receive_latency_s": {
+        "count": 30,
+        "minimum": 0.034,
+        "median": 0.038,
+        "p95": 0.0451,
+        "maximum": 0.064,
+        "mean": 0.03840000000000001
+      },
+      "negative_measurement_latency_fraction": 0.0,
+      "held_correction_age_at_receive_s": {
+        "count": 0
+      },
+      "candidate_available_event_fraction": 1.0,
+      "candidate_truth_paired_event_fraction": 1.0,
+      "baseline_truth_paired_unique_count": 30,
+      "candidate_truth_paired_unique_count": 30,
+      "original_all_truth_paired": {
+        "status": "scored",
+        "samples": 30,
+        "observed_duration_s": 2.8999999999999986,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.005804437822978505,
+          "sample_rmse": 0.005807563064659873,
+          "sample_p95_absolute": 0.00587347590107258,
+          "max_absolute": 0.006003492851589772,
+          "final_signed": 0.00578951543855317
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.004907016320571223,
+          "sample_rmse": 0.004891879003752316,
+          "sample_p95_absolute": 0.005315694493804334,
+          "max_absolute": 0.005386320091963159,
+          "final_signed": -0.004971487508601213
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.28115132517054536,
+          "sample_rmse": 0.2802840208036695,
+          "sample_p95_absolute": 0.3045668596759189,
+          "max_absolute": 0.3086134083760065,
+          "final_signed": -0.28484525214485806
+        }
+      },
+      "original_on_candidate_support": {
+        "status": "scored",
+        "samples": 30,
+        "observed_duration_s": 2.8999999999999986,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.005804437822978505,
+          "sample_rmse": 0.005807563064659873,
+          "sample_p95_absolute": 0.00587347590107258,
+          "max_absolute": 0.006003492851589772,
+          "final_signed": 0.00578951543855317
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.004907016320571223,
+          "sample_rmse": 0.004891879003752316,
+          "sample_p95_absolute": 0.005315694493804334,
+          "max_absolute": 0.005386320091963159,
+          "final_signed": -0.004971487508601213
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.28115132517054536,
+          "sample_rmse": 0.2802840208036695,
+          "sample_p95_absolute": 0.3045668596759189,
+          "max_absolute": 0.3086134083760065,
+          "final_signed": -0.28484525214485806
+        }
+      },
+      "candidate_on_same_support": {
+        "status": "scored",
+        "samples": 30,
+        "observed_duration_s": 2.8999999999999986,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.0009743714384953114,
+          "sample_rmse": 0.0009757739036197919,
+          "sample_p95_absolute": 0.0013436051802876803,
+          "max_absolute": 0.0015108757071209105,
+          "final_signed": 0.0011003751434065536
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 7.427771844175706e-05,
+          "sample_rmse": 7.437788585290184e-05,
+          "sample_p95_absolute": 0.0001225725702204264,
+          "max_absolute": 0.0001320758135932576,
+          "final_signed": -4.7111117517498184e-05
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.004255799778573721,
+          "sample_rmse": 0.004261538948477068,
+          "sample_p95_absolute": 0.007022890957701351,
+          "max_absolute": 0.0075673866946502485,
+          "final_signed": -0.002699268201897486
+        }
+      },
+      "endpoint": {
+        "status": "last_paired_observation",
+        "stamp_ns": 45700000000,
+        "receive_sim_ns": 45738000000,
+        "requested_window_end_ns": 45790000000,
+        "sample_before_window_end_s": 0.09000000000000001,
+        "correction_stamp_ns": 45700000000,
+        "truth_xy_yaw": [
+          4.193432157476736,
+          1.190573093613955,
+          0.06862752860307386
+        ],
+        "original_xy_yaw": [
+          4.195824743452715,
+          1.1853010900706336,
+          0.06365604109447265
+        ],
+        "candidate_xy_yaw": [
+          4.194363504490934,
+          1.1911591125516787,
+          0.06858041748555636
+        ],
+        "original_minus_truth": {
+          "xy_m": [
+            0.0023925859759792445,
+            -0.0052720035433213575
+          ],
+          "xy_norm_m": 0.00578951543855317,
+          "yaw_rad": -0.004971487508601213
+        },
+        "candidate_minus_truth": {
+          "xy_m": [
+            0.0009313470141982805,
+            0.000586018937723809
+          ],
+          "xy_norm_m": 0.0011003751434065536,
+          "yaw_rad": -4.7111117517498184e-05
+        },
+        "target_xy_yaw": [
+          4.2,
+          1.2,
+          0.0
+        ],
+        "truth_minus_target": {
+          "xy_m": [
+            -0.006567842523264034,
+            -0.009426906386045042
+          ],
+          "xy_norm_m": 0.011489261047676306,
+          "yaw_rad": 0.06862752860307386
+        },
+        "original_minus_target": {
+          "xy_m": [
+            -0.004175256547284789,
+            -0.0146989099293664
+          ],
+          "xy_norm_m": 0.015280403147406505,
+          "yaw_rad": 0.06365604109447265
+        },
+        "candidate_minus_target": {
+          "xy_m": [
+            -0.005636495509065753,
+            -0.008840887448321233
+          ],
+          "xy_norm_m": 0.010484816283445424,
+          "yaw_rad": 0.06858041748555636
+        },
+        "target_interpretation": "Shadow estimates do not change actual endpoint or constitute a new successful action"
+      }
+    },
+    {
+      "window": {
+        "name": "first_alignment_0",
+        "kind": "alignment",
+        "start_ns": 46782000000,
+        "end_ns": 54844000000,
+        "record": "planned_execution.json",
+        "action_end_recorded": true,
+        "target": [
+          4.609056595595968,
+          1.2856383068461252,
+          0.24,
+          -2.728846733867194
+        ]
+      },
+      "window_duration_s": 8.062000000000001,
+      "event_count": 81,
+      "unique_stamps": 81,
+      "duplicate_measurement_stamps": 0,
+      "availability_counts": {
+        "available": 81
+      },
+      "availability_event_fractions": {
+        "available": 1.0
+      },
+      "measurement_receive_latency_s": {
+        "count": 81,
+        "minimum": 0.032,
+        "median": 0.036000000000000004,
+        "p95": 0.046000000000000006,
+        "maximum": 0.07400000000000001,
+        "mean": 0.03735802469135803
+      },
+      "negative_measurement_latency_fraction": 0.0,
+      "held_correction_age_at_receive_s": {
+        "count": 0
+      },
+      "candidate_available_event_fraction": 1.0,
+      "candidate_truth_paired_event_fraction": 1.0,
+      "baseline_truth_paired_unique_count": 81,
+      "candidate_truth_paired_unique_count": 81,
+      "original_all_truth_paired": {
+        "status": "scored",
+        "samples": 81,
+        "observed_duration_s": 8.0,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.006136132197775908,
+          "sample_rmse": 0.006138588592445461,
+          "sample_p95_absolute": 0.006766883938651165,
+          "max_absolute": 0.006897555158350955,
+          "final_signed": 0.006897555158350955
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.0030349358912845777,
+          "sample_rmse": 0.0030583538994365615,
+          "sample_p95_absolute": 0.004504214139693416,
+          "max_absolute": 0.005361630006406214,
+          "final_signed": -0.0035764248099803275
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.17388901766338113,
+          "sample_rmse": 0.17523077069509277,
+          "sample_p95_absolute": 0.25807246022758173,
+          "max_absolute": 0.3071987706777766,
+          "final_signed": -0.20491404735775018
+        }
+      },
+      "original_on_candidate_support": {
+        "status": "scored",
+        "samples": 81,
+        "observed_duration_s": 8.0,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.006136132197775908,
+          "sample_rmse": 0.006138588592445461,
+          "sample_p95_absolute": 0.006766883938651165,
+          "max_absolute": 0.006897555158350955,
+          "final_signed": 0.006897555158350955
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.0030349358912845777,
+          "sample_rmse": 0.0030583538994365615,
+          "sample_p95_absolute": 0.004504214139693416,
+          "max_absolute": 0.005361630006406214,
+          "final_signed": -0.0035764248099803275
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.17388901766338113,
+          "sample_rmse": 0.17523077069509277,
+          "sample_p95_absolute": 0.25807246022758173,
+          "max_absolute": 0.3071987706777766,
+          "final_signed": -0.20491404735775018
+        }
+      },
+      "candidate_on_same_support": {
+        "status": "scored",
+        "samples": 81,
+        "observed_duration_s": 8.0,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.0011356448613036453,
+          "sample_rmse": 0.0011361511618237746,
+          "sample_p95_absolute": 0.0015928555823654207,
+          "max_absolute": 0.0016567674842209474,
+          "final_signed": 0.0011464625431807857
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.00011229730526691254,
+          "sample_rmse": 0.00011189332972288778,
+          "sample_p95_absolute": 0.00020533027883185007,
+          "max_absolute": 0.00046733493863082565,
+          "final_signed": -6.556061936002777e-05
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.006434161642486318,
+          "sample_rmse": 0.006411015548787198,
+          "sample_p95_absolute": 0.011764558383309396,
+          "max_absolute": 0.026776319602551644,
+          "final_signed": -0.0037563467915932673
+        }
+      },
+      "endpoint": {
+        "status": "last_paired_observation",
+        "stamp_ns": 54800000000,
+        "receive_sim_ns": 54834000000,
+        "requested_window_end_ns": 54844000000,
+        "sample_before_window_end_s": 0.044000000000000004,
+        "correction_stamp_ns": 54800000000,
+        "truth_xy_yaw": [
+          4.59975184285568,
+          1.3052137652391071,
+          -2.6568088716822285
+        ],
+        "original_xy_yaw": [
+          4.60266961611121,
+          1.2989637359278312,
+          -2.660385296492209
+        ],
+        "candidate_xy_yaw": [
+          4.600896497025025,
+          1.305278132898042,
+          -2.6568744323015885
+        ],
+        "original_minus_truth": {
+          "xy_m": [
+            0.0029177732555298874,
+            -0.00625002931127594
+          ],
+          "xy_norm_m": 0.006897555158350955,
+          "yaw_rad": -0.0035764248099803275
+        },
+        "candidate_minus_truth": {
+          "xy_m": [
+            0.0011446541693453938,
+            6.436765893491625e-05
+          ],
+          "xy_norm_m": 0.0011464625431807857,
+          "yaw_rad": -6.556061936002777e-05
+        },
+        "target_xy_yaw": [
+          4.609056595595968,
+          1.2856383068461252,
+          -2.728846733867194
+        ],
+        "truth_minus_target": {
+          "xy_m": [
+            -0.00930475274028808,
+            0.019575458392981915
+          ],
+          "xy_norm_m": 0.021674339548259935,
+          "yaw_rad": 0.07203786218496555
+        },
+        "original_minus_target": {
+          "xy_m": [
+            -0.006386979484758193,
+            0.013325429081705975
+          ],
+          "xy_norm_m": 0.014777028359934124,
+          "yaw_rad": 0.06846143737498522
+        },
+        "candidate_minus_target": {
+          "xy_m": [
+            -0.008160098570942687,
+            0.01963982605191683
+          ],
+          "xy_norm_m": 0.02126758039921448,
+          "yaw_rad": 0.07197230156560552
+        },
+        "target_interpretation": "Shadow estimates do not change actual endpoint or constitute a new successful action"
+      }
+    },
+    {
+      "window": {
+        "name": "first_alignment_0_settling",
+        "kind": "settling",
+        "start_ns": 54844000000,
+        "end_ns": 57844000000,
+        "record": "planned_execution.json",
+        "target": [
+          4.609056595595968,
+          1.2856383068461252,
+          0.24,
+          -2.728846733867194
+        ]
+      },
+      "window_duration_s": 3.0,
+      "event_count": 30,
+      "unique_stamps": 30,
+      "duplicate_measurement_stamps": 0,
+      "availability_counts": {
+        "available": 30
+      },
+      "availability_event_fractions": {
+        "available": 1.0
+      },
+      "measurement_receive_latency_s": {
+        "count": 30,
+        "minimum": 0.030000000000000002,
+        "median": 0.034,
+        "p95": 0.04129999999999998,
+        "maximum": 0.046000000000000006,
+        "mean": 0.03480000000000001
+      },
+      "negative_measurement_latency_fraction": 0.0,
+      "held_correction_age_at_receive_s": {
+        "count": 0
+      },
+      "candidate_available_event_fraction": 1.0,
+      "candidate_truth_paired_event_fraction": 1.0,
+      "baseline_truth_paired_unique_count": 30,
+      "candidate_truth_paired_unique_count": 30,
+      "original_all_truth_paired": {
+        "status": "scored",
+        "samples": 30,
+        "observed_duration_s": 2.8999999999999986,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.007706626228337973,
+          "sample_rmse": 0.007701234321144437,
+          "sample_p95_absolute": 0.00796024019981537,
+          "max_absolute": 0.007986357627842116,
+          "final_signed": 0.007986357627842116
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.007349100487211152,
+          "sample_rmse": 0.007332530661514002,
+          "sample_p95_absolute": 0.008493980851866234,
+          "max_absolute": 0.008614950852049663,
+          "final_signed": -0.008614950852049663
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.42107244113473613,
+          "sample_rmse": 0.4201230600550219,
+          "sample_p95_absolute": 0.4866692540768709,
+          "max_absolute": 0.4936003245350782,
+          "final_signed": -0.4936003245350782
+        }
+      },
+      "original_on_candidate_support": {
+        "status": "scored",
+        "samples": 30,
+        "observed_duration_s": 2.8999999999999986,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.007706626228337973,
+          "sample_rmse": 0.007701234321144437,
+          "sample_p95_absolute": 0.00796024019981537,
+          "max_absolute": 0.007986357627842116,
+          "final_signed": 0.007986357627842116
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.007349100487211152,
+          "sample_rmse": 0.007332530661514002,
+          "sample_p95_absolute": 0.008493980851866234,
+          "max_absolute": 0.008614950852049663,
+          "final_signed": -0.008614950852049663
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.42107244113473613,
+          "sample_rmse": 0.4201230600550219,
+          "sample_p95_absolute": 0.4866692540768709,
+          "max_absolute": 0.4936003245350782,
+          "final_signed": -0.4936003245350782
+        }
+      },
+      "candidate_on_same_support": {
+        "status": "scored",
+        "samples": 30,
+        "observed_duration_s": 2.8999999999999986,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.0012811603709088292,
+          "sample_rmse": 0.0012752803093356736,
+          "sample_p95_absolute": 0.0016845229161847146,
+          "max_absolute": 0.0017314021273258722,
+          "final_signed": 0.0010823236346983282
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.00010100069562544162,
+          "sample_rmse": 9.991973056101253e-05,
+          "sample_p95_absolute": 0.00017355331769202114,
+          "max_absolute": 0.00029129600248900545,
+          "final_signed": -6.464055965604842e-06
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.005786913587223242,
+          "sample_rmse": 0.005724978851230367,
+          "sample_p95_absolute": 0.009943872624245972,
+          "max_absolute": 0.016690031531652334,
+          "final_signed": -0.0003703631253655195
+        }
+      },
+      "endpoint": {
+        "status": "last_paired_observation",
+        "stamp_ns": 57800000000,
+        "receive_sim_ns": 57832000000,
+        "requested_window_end_ns": 57844000000,
+        "sample_before_window_end_s": 0.044000000000000004,
+        "correction_stamp_ns": 57800000000,
+        "truth_xy_yaw": [
+          4.603851629028462,
+          1.297017031036438,
+          -2.6992617437637647
+        ],
+        "original_xy_yaw": [
+          4.607197812946659,
+          1.289765482143588,
+          -2.7078766946158144
+        ],
+        "candidate_xy_yaw": [
+          4.604926520115335,
+          1.2971436548951223,
+          -2.6992682078197303
+        ],
+        "original_minus_truth": {
+          "xy_m": [
+            0.0033461839181967434,
+            -0.007251548892849957
+          ],
+          "xy_norm_m": 0.007986357627842116,
+          "yaw_rad": -0.008614950852049663
+        },
+        "candidate_minus_truth": {
+          "xy_m": [
+            0.0010748910868727535,
+            0.00012662385868433823
+          ],
+          "xy_norm_m": 0.0010823236346983282,
+          "yaw_rad": -6.464055965604842e-06
+        },
+        "target_xy_yaw": [
+          4.609056595595968,
+          1.2856383068461252,
+          -2.728846733867194
+        ],
+        "truth_minus_target": {
+          "xy_m": [
+            -0.00520496656750602,
+            0.011378724190312717
+          ],
+          "xy_norm_m": 0.012512675220274168,
+          "yaw_rad": 0.0295849901034293
+        },
+        "original_minus_target": {
+          "xy_m": [
+            -0.0018587826493092763,
+            0.00412717529746276
+          ],
+          "xy_norm_m": 0.004526438873260085,
+          "yaw_rad": 0.020970039251379635
+        },
+        "candidate_minus_target": {
+          "xy_m": [
+            -0.004130075480633266,
+            0.011505348048997055
+          ],
+          "xy_norm_m": 0.01222417920370478,
+          "yaw_rad": 0.029578526047463694
+        },
+        "target_interpretation": "Shadow estimates do not change actual endpoint or constitute a new successful action"
+      }
+    },
+    {
+      "window": {
+        "name": "return_1",
+        "kind": "return",
+        "start_ns": 57908000000,
+        "end_ns": 72942000000,
+        "record": "planned_execution.json",
+        "action_end_recorded": true,
+        "target": [
+          2.4,
+          0.4,
+          0.22826451931912695,
+          -2.587614810412718
+        ]
+      },
+      "window_duration_s": 15.034,
+      "event_count": 150,
+      "unique_stamps": 150,
+      "duplicate_measurement_stamps": 0,
+      "availability_counts": {
+        "available": 150
+      },
+      "availability_event_fractions": {
+        "available": 1.0
+      },
+      "measurement_receive_latency_s": {
+        "count": 150,
+        "minimum": 0.030000000000000002,
+        "median": 0.038,
+        "p95": 0.06309999999999998,
+        "maximum": 0.10200000000000001,
+        "mean": 0.04186666666666667
+      },
+      "negative_measurement_latency_fraction": 0.0,
+      "held_correction_age_at_receive_s": {
+        "count": 0
+      },
+      "candidate_available_event_fraction": 1.0,
+      "candidate_truth_paired_event_fraction": 1.0,
+      "baseline_truth_paired_unique_count": 150,
+      "candidate_truth_paired_unique_count": 150,
+      "original_all_truth_paired": {
+        "status": "scored",
+        "samples": 150,
+        "observed_duration_s": 14.899999999999999,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.01191505137989216,
+          "sample_rmse": 0.011916795014140703,
+          "sample_p95_absolute": 0.01608665065402302,
+          "max_absolute": 0.016980415086462888,
+          "final_signed": 0.015230984261880558
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.013488640180608826,
+          "sample_rmse": 0.013482078079644029,
+          "sample_p95_absolute": 0.016626649472485554,
+          "max_absolute": 0.01696301872186945,
+          "final_signed": -0.015502959952398143
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.7728421537194663,
+          "sample_rmse": 0.7724661730294448,
+          "sample_p95_absolute": 0.9526368422168388,
+          "max_absolute": 0.9719093805645195,
+          "final_signed": -0.8882541752327492
+        }
+      },
+      "original_on_candidate_support": {
+        "status": "scored",
+        "samples": 150,
+        "observed_duration_s": 14.899999999999999,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.01191505137989216,
+          "sample_rmse": 0.011916795014140703,
+          "sample_p95_absolute": 0.01608665065402302,
+          "max_absolute": 0.016980415086462888,
+          "final_signed": 0.015230984261880558
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.013488640180608826,
+          "sample_rmse": 0.013482078079644029,
+          "sample_p95_absolute": 0.016626649472485554,
+          "max_absolute": 0.01696301872186945,
+          "final_signed": -0.015502959952398143
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.7728421537194663,
+          "sample_rmse": 0.7724661730294448,
+          "sample_p95_absolute": 0.9526368422168388,
+          "max_absolute": 0.9719093805645195,
+          "final_signed": -0.8882541752327492
+        }
+      },
+      "candidate_on_same_support": {
+        "status": "scored",
+        "samples": 150,
+        "observed_duration_s": 14.899999999999999,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.0007443160652479455,
+          "sample_rmse": 0.0007494446293486404,
+          "sample_p95_absolute": 0.0015148446486914797,
+          "max_absolute": 0.0019353458183422247,
+          "final_signed": 0.00027861837071749127
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.00012486718193507583,
+          "sample_rmse": 0.00012492602508416684,
+          "sample_p95_absolute": 0.00021787446332484077,
+          "max_absolute": 0.0003515186657967462,
+          "final_signed": -0.00018864837660892422
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.007154362524572041,
+          "sample_rmse": 0.007157733988668215,
+          "sample_p95_absolute": 0.012483287212191217,
+          "max_absolute": 0.020140535970223243,
+          "final_signed": -0.010808755791685838
+        }
+      },
+      "endpoint": {
+        "status": "last_paired_observation",
+        "stamp_ns": 72900000000,
+        "receive_sim_ns": 72936000000,
+        "requested_window_end_ns": 72942000000,
+        "sample_before_window_end_s": 0.042,
+        "correction_stamp_ns": 72900000000,
+        "truth_xy_yaw": [
+          2.421483120688916,
+          0.3987920484015674,
+          -2.5604405223345608
+        ],
+        "original_xy_yaw": [
+          2.415581802145123,
+          0.41283332046040666,
+          -2.575943482286959
+        ],
+        "candidate_xy_yaw": [
+          2.4212066936042045,
+          0.3988269233687953,
+          -2.5606291707111697
+        ],
+        "original_minus_truth": {
+          "xy_m": [
+            -0.005901318543792833,
+            0.01404127205883926
+          ],
+          "xy_norm_m": 0.015230984261880558,
+          "yaw_rad": -0.015502959952398143
+        },
+        "candidate_minus_truth": {
+          "xy_m": [
+            -0.0002764270847115391,
+            3.4874967227926934e-05
+          ],
+          "xy_norm_m": 0.00027861837071749127,
+          "yaw_rad": -0.00018864837660892422
+        },
+        "target_xy_yaw": [
+          2.4,
+          0.4,
+          -2.587614810412718
+        ],
+        "truth_minus_target": {
+          "xy_m": [
+            0.021483120688916113,
+            -0.0012079515984326217
+          ],
+          "xy_norm_m": 0.021517054203554247,
+          "yaw_rad": 0.02717428807815736
+        },
+        "original_minus_target": {
+          "xy_m": [
+            0.01558180214512328,
+            0.012833320460406639
+          ],
+          "xy_norm_m": 0.020186299119186263,
+          "yaw_rad": 0.011671328125759217
+        },
+        "candidate_minus_target": {
+          "xy_m": [
+            0.021206693604204574,
+            -0.0011730766312046947
+          ],
+          "xy_norm_m": 0.021239113974111296,
+          "yaw_rad": 0.026985639701548436
+        },
+        "target_interpretation": "Shadow estimates do not change actual endpoint or constitute a new successful action"
+      }
+    },
+    {
+      "window": {
+        "name": "return_1_settling",
+        "kind": "settling",
+        "start_ns": 72942000000,
+        "end_ns": 75942000000,
+        "record": "planned_execution.json",
+        "target": [
+          2.4,
+          0.4,
+          0.22826451931912695,
+          -2.587614810412718
+        ]
+      },
+      "window_duration_s": 3.0,
+      "event_count": 30,
+      "unique_stamps": 30,
+      "duplicate_measurement_stamps": 0,
+      "availability_counts": {
+        "available": 30
+      },
+      "availability_event_fractions": {
+        "available": 1.0
+      },
+      "measurement_receive_latency_s": {
+        "count": 30,
+        "minimum": 0.032,
+        "median": 0.036000000000000004,
+        "p95": 0.039099999999999996,
+        "maximum": 0.04,
+        "mean": 0.03606666666666668
+      },
+      "negative_measurement_latency_fraction": 0.0,
+      "held_correction_age_at_receive_s": {
+        "count": 0
+      },
+      "candidate_available_event_fraction": 1.0,
+      "candidate_truth_paired_event_fraction": 1.0,
+      "baseline_truth_paired_unique_count": 30,
+      "candidate_truth_paired_unique_count": 30,
+      "original_all_truth_paired": {
+        "status": "scored",
+        "samples": 30,
+        "observed_duration_s": 2.9000000000000057,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.01463434874631028,
+          "sample_rmse": 0.014633722383395295,
+          "sample_p95_absolute": 0.014726378275112792,
+          "max_absolute": 0.014759747839225153,
+          "final_signed": 0.014546308682467719
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.016532465333325183,
+          "sample_rmse": 0.01653534992833181,
+          "sample_p95_absolute": 0.017167194175966106,
+          "max_absolute": 0.017281179892417065,
+          "final_signed": -0.016941536403265456
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.9472404885458766,
+          "sample_rmse": 0.947405763665361,
+          "sample_p95_absolute": 0.983607772364425,
+          "max_absolute": 0.9901386728418399,
+          "final_signed": -0.9706785343743553
+        }
+      },
+      "original_on_candidate_support": {
+        "status": "scored",
+        "samples": 30,
+        "observed_duration_s": 2.9000000000000057,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.01463434874631028,
+          "sample_rmse": 0.014633722383395295,
+          "sample_p95_absolute": 0.014726378275112792,
+          "max_absolute": 0.014759747839225153,
+          "final_signed": 0.014546308682467719
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.016532465333325183,
+          "sample_rmse": 0.01653534992833181,
+          "sample_p95_absolute": 0.017167194175966106,
+          "max_absolute": 0.017281179892417065,
+          "final_signed": -0.016941536403265456
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.9472404885458766,
+          "sample_rmse": 0.947405763665361,
+          "sample_p95_absolute": 0.983607772364425,
+          "max_absolute": 0.9901386728418399,
+          "final_signed": -0.9706785343743553
+        }
+      },
+      "candidate_on_same_support": {
+        "status": "scored",
+        "samples": 30,
+        "observed_duration_s": 2.9000000000000057,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.0004676946192517616,
+          "sample_rmse": 0.000470473557498824,
+          "sample_p95_absolute": 0.0007423325135149505,
+          "max_absolute": 0.0007605004294563936,
+          "final_signed": 0.0007484189722691309
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 9.592117128217528e-05,
+          "sample_rmse": 9.766647756134286e-05,
+          "sample_p95_absolute": 0.0001628734076366766,
+          "max_absolute": 0.00018489778417496436,
+          "final_signed": -0.00012537603142526166
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.0054958782804201195,
+          "sample_rmse": 0.005595876964174103,
+          "sample_p95_absolute": 0.009331958852495402,
+          "max_absolute": 0.010593862674546239,
+          "final_signed": -0.0071835174527670725
+        }
+      },
+      "endpoint": {
+        "status": "last_paired_observation",
+        "stamp_ns": 75900000000,
+        "receive_sim_ns": 75934000000,
+        "requested_window_end_ns": 75942000000,
+        "sample_before_window_end_s": 0.042,
+        "correction_stamp_ns": 75900000000,
+        "truth_xy_yaw": [
+          2.4217156807566735,
+          0.39826030895790704,
+          -2.564856050883337
+        ],
+        "original_xy_yaw": [
+          2.416161480944569,
+          0.4117044883948549,
+          -2.5817975872866024
+        ],
+        "candidate_xy_yaw": [
+          2.4210381293105927,
+          0.3985782004424834,
+          -2.564981426914762
+        ],
+        "original_minus_truth": {
+          "xy_m": [
+            -0.005554199812104699,
+            0.013444179436947867
+          ],
+          "xy_norm_m": 0.014546308682467719,
+          "yaw_rad": -0.016941536403265456
+        },
+        "candidate_minus_truth": {
+          "xy_m": [
+            -0.0006775514460808374,
+            0.0003178914845763381
+          ],
+          "xy_norm_m": 0.0007484189722691309,
+          "yaw_rad": -0.00012537603142526166
+        },
+        "target_xy_yaw": [
+          2.4,
+          0.4,
+          -2.587614810412718
+        ],
+        "truth_minus_target": {
+          "xy_m": [
+            0.021715680756673628,
+            -0.0017396910420929834
+          ],
+          "xy_norm_m": 0.02178525454631421,
+          "yaw_rad": 0.022758759529381223
+        },
+        "original_minus_target": {
+          "xy_m": [
+            0.01616148094456893,
+            0.011704488394854884
+          ],
+          "xy_norm_m": 0.01995466148314617,
+          "yaw_rad": 0.005817223126115767
+        },
+        "candidate_minus_target": {
+          "xy_m": [
+            0.02103812931059279,
+            -0.0014217995575166453
+          ],
+          "xy_norm_m": 0.021086118629823222,
+          "yaw_rad": 0.022633383497955965
+        },
+        "target_interpretation": "Shadow estimates do not change actual endpoint or constitute a new successful action"
+      }
+    },
+    {
+      "window": {
+        "name": "return_2",
+        "kind": "return",
+        "start_ns": 79388000000,
+        "end_ns": 115988000000,
+        "record": "round2/planned_execution.json",
+        "action_end_recorded": true,
+        "target": [
+          -0.8,
+          2.3,
+          0.2372793271332999,
+          -4.779368078632647
+        ]
+      },
+      "window_duration_s": 36.6,
+      "event_count": 366,
+      "unique_stamps": 366,
+      "duplicate_measurement_stamps": 0,
+      "availability_counts": {
+        "available": 366
+      },
+      "availability_event_fractions": {
+        "available": 1.0
+      },
+      "measurement_receive_latency_s": {
+        "count": 366,
+        "minimum": 0.024,
+        "median": 0.038,
+        "p95": 0.082,
+        "maximum": 0.14800000000000002,
+        "mean": 0.0475464480874317
+      },
+      "negative_measurement_latency_fraction": 0.0,
+      "held_correction_age_at_receive_s": {
+        "count": 0
+      },
+      "candidate_available_event_fraction": 1.0,
+      "candidate_truth_paired_event_fraction": 1.0,
+      "baseline_truth_paired_unique_count": 366,
+      "candidate_truth_paired_unique_count": 366,
+      "original_all_truth_paired": {
+        "status": "scored",
+        "samples": 366,
+        "observed_duration_s": 36.5,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.05436629117970506,
+          "sample_rmse": 0.054369016874317784,
+          "sample_p95_absolute": 0.0773156972949425,
+          "max_absolute": 0.07752428902355363,
+          "final_signed": 0.07688170050466026
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.01947637615783279,
+          "sample_rmse": 0.019480273743866586,
+          "sample_p95_absolute": 0.025075696268436642,
+          "max_absolute": 0.026093488311827784,
+          "final_signed": -0.024782652947910933
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 1.1159141540530408,
+          "sample_rmse": 1.1161374692830668,
+          "sample_p95_absolute": 1.436731564533367,
+          "max_absolute": 1.4950467530416753,
+          "final_signed": -1.4199414190527444
+        }
+      },
+      "original_on_candidate_support": {
+        "status": "scored",
+        "samples": 366,
+        "observed_duration_s": 36.5,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.05436629117970506,
+          "sample_rmse": 0.054369016874317784,
+          "sample_p95_absolute": 0.0773156972949425,
+          "max_absolute": 0.07752428902355363,
+          "final_signed": 0.07688170050466026
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.01947637615783279,
+          "sample_rmse": 0.019480273743866586,
+          "sample_p95_absolute": 0.025075696268436642,
+          "max_absolute": 0.026093488311827784,
+          "final_signed": -0.024782652947910933
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 1.1159141540530408,
+          "sample_rmse": 1.1161374692830668,
+          "sample_p95_absolute": 1.436731564533367,
+          "max_absolute": 1.4950467530416753,
+          "final_signed": -1.4199414190527444
+        }
+      },
+      "candidate_on_same_support": {
+        "status": "scored",
+        "samples": 366,
+        "observed_duration_s": 36.5,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.0012545044766342978,
+          "sample_rmse": 0.0012565195582995158,
+          "sample_p95_absolute": 0.0022034854192550263,
+          "max_absolute": 0.0026316677064111642,
+          "final_signed": 0.002559417210682033
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.00024065540667232466,
+          "sample_rmse": 0.00024062017016090006,
+          "sample_p95_absolute": 0.0005159949195872267,
+          "max_absolute": 0.0007358680991445217,
+          "final_signed": -0.00030885387486037153
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.013788539119328676,
+          "sample_rmse": 0.013786520215939282,
+          "sample_p95_absolute": 0.02956433114254038,
+          "max_absolute": 0.04216213635929552,
+          "final_signed": -0.017696023515760967
+        }
+      },
+      "endpoint": {
+        "status": "last_paired_observation",
+        "stamp_ns": 115900000000,
+        "receive_sim_ns": 116010000000,
+        "requested_window_end_ns": 115988000000,
+        "sample_before_window_end_s": 0.08800000000000001,
+        "correction_stamp_ns": 115900000000,
+        "truth_xy_yaw": [
+          -0.8500795858071297,
+          2.228582960960321,
+          -4.829204502040708
+        ],
+        "original_xy_yaw": [
+          -0.8176151943471204,
+          2.2982741308430223,
+          -4.853987154988619
+        ],
+        "candidate_xy_yaw": [
+          -0.8502058423951,
+          2.2311392621421713,
+          1.453671951264018
+        ],
+        "original_minus_truth": {
+          "xy_m": [
+            0.032464391460009345,
+            0.06969116988270141
+          ],
+          "xy_norm_m": 0.07688170050466026,
+          "yaw_rad": -0.024782652947910933
+        },
+        "candidate_minus_truth": {
+          "xy_m": [
+            -0.00012625658797027484,
+            0.002556301181850351
+          ],
+          "xy_norm_m": 0.002559417210682033,
+          "yaw_rad": -0.00030885387486037153
+        },
+        "target_xy_yaw": [
+          -0.8,
+          2.3,
+          -4.779368078632647
+        ],
+        "truth_minus_target": {
+          "xy_m": [
+            -0.05007958580712968,
+            -0.07141703903967889
+          ],
+          "xy_norm_m": 0.08722590429344187,
+          "yaw_rad": -0.04983642340806149
+        },
+        "original_minus_target": {
+          "xy_m": [
+            -0.017615194347120333,
+            -0.0017258691569774776
+          ],
+          "xy_norm_m": 0.017699539435641436,
+          "yaw_rad": -0.07461907635597242
+        },
+        "candidate_minus_target": {
+          "xy_m": [
+            -0.05020584239509995,
+            -0.06886073785782854
+          ],
+          "xy_norm_m": 0.08521987930598234,
+          "yaw_rad": -0.05014527728292186
+        },
+        "target_interpretation": "Shadow estimates do not change actual endpoint or constitute a new successful action"
+      }
+    },
+    {
+      "window": {
+        "name": "return_2_settling",
+        "kind": "settling",
+        "start_ns": 115988000000,
+        "end_ns": 118988000000,
+        "record": "round2/planned_execution.json",
+        "target": [
+          -0.8,
+          2.3,
+          0.2372793271332999,
+          -4.779368078632647
+        ]
+      },
+      "window_duration_s": 3.0,
+      "event_count": 30,
+      "unique_stamps": 30,
+      "duplicate_measurement_stamps": 0,
+      "availability_counts": {
+        "available": 30
+      },
+      "availability_event_fractions": {
+        "available": 1.0
+      },
+      "measurement_receive_latency_s": {
+        "count": 30,
+        "minimum": 0.052000000000000005,
+        "median": 0.058,
+        "p95": 0.07419999999999999,
+        "maximum": 0.082,
+        "mean": 0.06040000000000001
+      },
+      "negative_measurement_latency_fraction": 0.0,
+      "held_correction_age_at_receive_s": {
+        "count": 0
+      },
+      "candidate_available_event_fraction": 1.0,
+      "candidate_truth_paired_event_fraction": 1.0,
+      "baseline_truth_paired_unique_count": 30,
+      "candidate_truth_paired_unique_count": 30,
+      "original_all_truth_paired": {
+        "status": "scored",
+        "samples": 30,
+        "observed_duration_s": 2.8999999999999915,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.07690814458459083,
+          "sample_rmse": 0.07690694510735697,
+          "sample_p95_absolute": 0.07692505265426852,
+          "max_absolute": 0.07693373806212277,
+          "final_signed": 0.07690518017431452
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.02423086670475521,
+          "sample_rmse": 0.024242630545541623,
+          "sample_p95_absolute": 0.024665850584890594,
+          "max_absolute": 0.02487380001462114,
+          "final_signed": -0.024285344255345898
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 1.388326396126542,
+          "sample_rmse": 1.3890004145544677,
+          "sample_p95_absolute": 1.4132491366145241,
+          "max_absolute": 1.4251637612902366,
+          "final_signed": -1.391447729853599
+        }
+      },
+      "original_on_candidate_support": {
+        "status": "scored",
+        "samples": 30,
+        "observed_duration_s": 2.8999999999999915,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.07690814458459083,
+          "sample_rmse": 0.07690694510735697,
+          "sample_p95_absolute": 0.07692505265426852,
+          "max_absolute": 0.07693373806212277,
+          "final_signed": 0.07690518017431452
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.02423086670475521,
+          "sample_rmse": 0.024242630545541623,
+          "sample_p95_absolute": 0.024665850584890594,
+          "max_absolute": 0.02487380001462114,
+          "final_signed": -0.024285344255345898
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 1.388326396126542,
+          "sample_rmse": 1.3890004145544677,
+          "sample_p95_absolute": 1.4132491366145241,
+          "max_absolute": 1.4251637612902366,
+          "final_signed": -1.391447729853599
+        }
+      },
+      "candidate_on_same_support": {
+        "status": "scored",
+        "samples": 30,
+        "observed_duration_s": 2.8999999999999915,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.0022882918547775474,
+          "sample_rmse": 0.0022893718721577858,
+          "sample_p95_absolute": 0.002787977492313043,
+          "max_absolute": 0.0029685315408559338,
+          "final_signed": 0.002657773315595906
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.0003535573491746139,
+          "sample_rmse": 0.00034952222622121196,
+          "sample_p95_absolute": 0.0005218047048755953,
+          "max_absolute": 0.0005391211683740911,
+          "final_signed": -0.0002701756722276689
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.020257343923538538,
+          "sample_rmse": 0.02002614840849224,
+          "sample_p95_absolute": 0.029897207319441104,
+          "max_absolute": 0.03088936759399725,
+          "final_signed": -0.015479925745755317
+        }
+      },
+      "endpoint": {
+        "status": "last_paired_observation",
+        "stamp_ns": 118900000000,
+        "receive_sim_ns": 118954000000,
+        "requested_window_end_ns": 118988000000,
+        "sample_before_window_end_s": 0.08800000000000001,
+        "correction_stamp_ns": 118900000000,
+        "truth_xy_yaw": [
+          -0.847526471156799,
+          2.2287642431248442,
+          -4.817546959818457
+        ],
+        "original_xy_yaw": [
+          -0.8149453627614146,
+          2.2984268450958587,
+          -4.841832304073803
+        ],
+        "candidate_xy_yaw": [
+          -0.84777591829144,
+          2.231410284531193,
+          1.4653681716889024
+        ],
+        "original_minus_truth": {
+          "xy_m": [
+            0.03258110839538442,
+            0.06966260197101448
+          ],
+          "xy_norm_m": 0.07690518017431452,
+          "yaw_rad": -0.024285344255345898
+        },
+        "candidate_minus_truth": {
+          "xy_m": [
+            -0.0002494471346409233,
+            0.0026460414063489424
+          ],
+          "xy_norm_m": 0.002657773315595906,
+          "yaw_rad": -0.0002701756722276689
+        },
+        "target_xy_yaw": [
+          -0.8,
+          2.3,
+          -4.779368078632647
+        ],
+        "truth_minus_target": {
+          "xy_m": [
+            -0.04752647115679898,
+            -0.0712357568751556
+          ],
+          "xy_norm_m": 0.08563468058090906,
+          "yaw_rad": -0.03817888118580992
+        },
+        "original_minus_target": {
+          "xy_m": [
+            -0.01494536276141456,
+            -0.0015731549041411164
+          ],
+          "xy_norm_m": 0.01502793014432461,
+          "yaw_rad": -0.06246422544115582
+        },
+        "candidate_minus_target": {
+          "xy_m": [
+            -0.0477759182914399,
+            -0.06858971546880666
+          ],
+          "xy_norm_m": 0.08358879970834728,
+          "yaw_rad": -0.0384490568580367
+        },
+        "target_interpretation": "Shadow estimates do not change actual endpoint or constitute a new successful action"
+      }
+    }
+  ],
+  "causal_held": [
+    {
+      "window": {
+        "name": "whole_task",
+        "kind": "whole_task",
+        "start_ns": 20258000000,
+        "end_ns": 118988000000,
+        "includes_interstage_idle": true,
+        "excludes_initial_calibration": true
+      },
+      "window_duration_s": 98.73,
+      "event_count": 4927,
+      "unique_stamps": 4927,
+      "duplicate_measurement_stamps": 0,
+      "availability_counts": {
+        "available": 4927
+      },
+      "availability_event_fractions": {
+        "available": 1.0
+      },
+      "measurement_receive_latency_s": {
+        "count": 4927,
+        "minimum": -0.006,
+        "median": 0.002,
+        "p95": 0.012,
+        "maximum": 0.076,
+        "mean": 0.003336716054394155
+      },
+      "negative_measurement_latency_fraction": 0.002232595900142074,
+      "held_correction_age_at_receive_s": {
+        "count": 4927,
+        "minimum": 0.02,
+        "median": 0.082,
+        "p95": 0.12400000000000001,
+        "maximum": 0.224,
+        "mean": 0.08483052567485286
+      },
+      "candidate_available_event_fraction": 1.0,
+      "candidate_truth_paired_event_fraction": 1.0,
+      "baseline_truth_paired_unique_count": 4927,
+      "candidate_truth_paired_unique_count": 4927,
+      "original_all_truth_paired": {
+        "status": "scored",
+        "samples": 4927,
+        "observed_duration_s": 98.7,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.036395738015626775,
+          "sample_rmse": 0.03641379324276936,
+          "sample_p95_absolute": 0.07714539045857854,
+          "max_absolute": 0.07752428902355363,
+          "final_signed": 0.07692340893912329
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.014455572544988075,
+          "sample_rmse": 0.01445991363833198,
+          "sample_p95_absolute": 0.02433366298157249,
+          "max_absolute": 0.026138922277257916,
+          "final_signed": -0.024007237082495327
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.8282432972730029,
+          "sample_rmse": 0.8284920236000811,
+          "sample_p95_absolute": 1.3942161889378306,
+          "max_absolute": 1.4976499275073654,
+          "final_signed": -1.375513362596946
+        }
+      },
+      "original_on_candidate_support": {
+        "status": "scored",
+        "samples": 4927,
+        "observed_duration_s": 98.7,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.036395738015626775,
+          "sample_rmse": 0.03641379324276936,
+          "sample_p95_absolute": 0.07714539045857854,
+          "max_absolute": 0.07752428902355363,
+          "final_signed": 0.07692340893912329
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.014455572544988075,
+          "sample_rmse": 0.01445991363833198,
+          "sample_p95_absolute": 0.02433366298157249,
+          "max_absolute": 0.026138922277257916,
+          "final_signed": -0.024007237082495327
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.8282432972730029,
+          "sample_rmse": 0.8284920236000811,
+          "sample_p95_absolute": 1.3942161889378306,
+          "max_absolute": 1.4976499275073654,
+          "final_signed": -1.375513362596946
+        }
+      },
+      "candidate_on_same_support": {
+        "status": "scored",
+        "samples": 4927,
+        "observed_duration_s": 98.7,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.0012074785909508437,
+          "sample_rmse": 0.001208052952528149,
+          "sample_p95_absolute": 0.002248042099264147,
+          "max_absolute": 0.004110742948648253,
+          "final_signed": 0.0026465337330687285
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.0004580751994970875,
+          "sample_rmse": 0.00046052412479936564,
+          "sample_p95_absolute": 0.0011264562845610439,
+          "max_absolute": 0.002607702006999691,
+          "final_signed": 7.931500623147721e-06
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.026245775630796324,
+          "sample_rmse": 0.02638608871495966,
+          "sample_p95_absolute": 0.06454119091133549,
+          "max_absolute": 0.14941031922887657,
+          "final_signed": 0.00045444151091174686
+        }
+      },
+      "endpoint": {
+        "status": "last_paired_observation",
+        "stamp_ns": 118980000000,
+        "receive_sim_ns": 118982000000,
+        "requested_window_end_ns": 118988000000,
+        "sample_before_window_end_s": 0.008,
+        "correction_stamp_ns": 118900000000,
+        "truth_xy_yaw": [
+          -0.847526471156799,
+          2.2287642431248442,
+          -4.817546959818457
+        ],
+        "original_xy_yaw": [
+          -0.8148858159223819,
+          2.2984190955666053,
+          1.4416311102786343
+        ],
+        "candidate_xy_yaw": [
+          -0.8477162025343931,
+          2.231403967126445,
+          1.465646278861753
+        ],
+        "original_minus_truth": {
+          "xy_m": [
+            0.03264065523441717,
+            0.06965485244176106
+          ],
+          "xy_norm_m": 0.07692340893912329,
+          "yaw_rad": -0.024007237082495327
+        },
+        "candidate_minus_truth": {
+          "xy_m": [
+            -0.0001897313775940379,
+            0.0026397240016007295
+          ],
+          "xy_norm_m": 0.0026465337330687285,
+          "yaw_rad": 7.931500623147721e-06
+        }
+      }
+    },
+    {
+      "window": {
+        "name": "fixed_outbound",
+        "kind": "initial_fixed",
+        "start_ns": 20258000000,
+        "end_ns": 42790000000,
+        "record": "run.json + phase events",
+        "action_end_recorded": true,
+        "target": [
+          4.2,
+          1.2,
+          0.24,
+          0.0
+        ]
+      },
+      "window_duration_s": 22.532,
+      "event_count": 1126,
+      "unique_stamps": 1126,
+      "duplicate_measurement_stamps": 0,
+      "availability_counts": {
+        "available": 1126
+      },
+      "availability_event_fractions": {
+        "available": 1.0
+      },
+      "measurement_receive_latency_s": {
+        "count": 1126,
+        "minimum": -0.002,
+        "median": 0.002,
+        "p95": 0.012,
+        "maximum": 0.018000000000000002,
+        "mean": 0.0031154529307282418
+      },
+      "negative_measurement_latency_fraction": 0.0008880994671403197,
+      "held_correction_age_at_receive_s": {
+        "count": 1126,
+        "minimum": 0.022000000000000002,
+        "median": 0.082,
+        "p95": 0.12200000000000001,
+        "maximum": 0.14200000000000002,
+        "mean": 0.08213854351687389
+      },
+      "candidate_available_event_fraction": 1.0,
+      "candidate_truth_paired_event_fraction": 1.0,
+      "baseline_truth_paired_unique_count": 1126,
+      "candidate_truth_paired_unique_count": 1126,
+      "original_all_truth_paired": {
+        "status": "scored",
+        "samples": 1126,
+        "observed_duration_s": 22.5,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.00479574716041785,
+          "sample_rmse": 0.004795377984199024,
+          "sample_p95_absolute": 0.006996414170647024,
+          "max_absolute": 0.008619256952005768,
+          "final_signed": 0.005981519042585611
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.00233456805473352,
+          "sample_rmse": 0.002335832346660448,
+          "sample_p95_absolute": 0.004413221243514954,
+          "max_absolute": 0.005210463243891156,
+          "final_signed": -0.003914396848640089
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.1337608965222973,
+          "sample_rmse": 0.1338333351137827,
+          "sample_p95_absolute": 0.25285895131088376,
+          "max_absolute": 0.29853755318300734,
+          "final_signed": -0.22427841876638682
+        }
+      },
+      "original_on_candidate_support": {
+        "status": "scored",
+        "samples": 1126,
+        "observed_duration_s": 22.5,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.00479574716041785,
+          "sample_rmse": 0.004795377984199024,
+          "sample_p95_absolute": 0.006996414170647024,
+          "max_absolute": 0.008619256952005768,
+          "final_signed": 0.005981519042585611
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.00233456805473352,
+          "sample_rmse": 0.002335832346660448,
+          "sample_p95_absolute": 0.004413221243514954,
+          "max_absolute": 0.005210463243891156,
+          "final_signed": -0.003914396848640089
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.1337608965222973,
+          "sample_rmse": 0.1338333351137827,
+          "sample_p95_absolute": 0.25285895131088376,
+          "max_absolute": 0.29853755318300734,
+          "final_signed": -0.22427841876638682
+        }
+      },
+      "candidate_on_same_support": {
+        "status": "scored",
+        "samples": 1126,
+        "observed_duration_s": 22.5,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.0011286023740328759,
+          "sample_rmse": 0.0011319112551169584,
+          "sample_p95_absolute": 0.002058630380417985,
+          "max_absolute": 0.004110742948648253,
+          "final_signed": 0.001323008620571634
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.0005015274548122426,
+          "sample_rmse": 0.0005060307208477178,
+          "sample_p95_absolute": 0.0012089893131123836,
+          "max_absolute": 0.002197908738255455,
+          "final_signed": -0.00023792821011786589
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.028735406470679615,
+          "sample_rmse": 0.028993424608536947,
+          "sample_p95_absolute": 0.06926998511775997,
+          "max_absolute": 0.12593089445696154,
+          "final_signed": -0.013632282266855566
+        }
+      },
+      "endpoint": {
+        "status": "last_paired_observation",
+        "stamp_ns": 42780000000,
+        "receive_sim_ns": 42782000000,
+        "requested_window_end_ns": 42790000000,
+        "sample_before_window_end_s": 0.01,
+        "correction_stamp_ns": 42700000000,
+        "truth_xy_yaw": [
+          4.193341666392251,
+          1.1898713334101028,
+          0.07184000486132808
+        ],
+        "original_xy_yaw": [
+          4.195685849239259,
+          1.1843682999887424,
+          0.06792560801268799
+        ],
+        "candidate_xy_yaw": [
+          4.1945838504878115,
+          1.1903266689817895,
+          0.07160207665121021
+        ],
+        "original_minus_truth": {
+          "xy_m": [
+            0.0023441828470076587,
+            -0.0055030334213603815
+          ],
+          "xy_norm_m": 0.005981519042585611,
+          "yaw_rad": -0.003914396848640089
+        },
+        "candidate_minus_truth": {
+          "xy_m": [
+            0.001242184095560539,
+            0.00045533557168675465
+          ],
+          "xy_norm_m": 0.001323008620571634,
+          "yaw_rad": -0.00023792821011786589
+        },
+        "target_xy_yaw": [
+          4.2,
+          1.2,
+          0.0
+        ],
+        "truth_minus_target": {
+          "xy_m": [
+            -0.006658333607749256,
+            -0.010128666589897195
+          ],
+          "xy_norm_m": 0.012121191910096255,
+          "yaw_rad": 0.07184000486132809
+        },
+        "original_minus_target": {
+          "xy_m": [
+            -0.004314150760741597,
+            -0.015631700011257577
+          ],
+          "xy_norm_m": 0.016216101320242097,
+          "yaw_rad": 0.06792560801268799
+        },
+        "candidate_minus_target": {
+          "xy_m": [
+            -0.005416149512188717,
+            -0.00967333101821044
+          ],
+          "xy_norm_m": 0.011086388434754318,
+          "yaw_rad": 0.07160207665121021
+        },
+        "target_interpretation": "Shadow estimates do not change actual endpoint or constitute a new successful action"
+      }
+    },
+    {
+      "window": {
+        "name": "fixed_outbound_settling",
+        "kind": "settling",
+        "start_ns": 42790000000,
+        "end_ns": 45790000000,
+        "record": "run.json + phase events",
+        "target": [
+          4.2,
+          1.2,
+          0.24,
+          0.0
+        ]
+      },
+      "window_duration_s": 3.0,
+      "event_count": 150,
+      "unique_stamps": 150,
+      "duplicate_measurement_stamps": 0,
+      "availability_counts": {
+        "available": 150
+      },
+      "availability_event_fractions": {
+        "available": 1.0
+      },
+      "measurement_receive_latency_s": {
+        "count": 150,
+        "minimum": 0.002,
+        "median": 0.002,
+        "p95": 0.012,
+        "maximum": 0.014,
+        "mean": 0.0029600000000000004
+      },
+      "negative_measurement_latency_fraction": 0.0,
+      "held_correction_age_at_receive_s": {
+        "count": 150,
+        "minimum": 0.024,
+        "median": 0.082,
+        "p95": 0.12200000000000001,
+        "maximum": 0.14200000000000002,
+        "mean": 0.08202666666666666
+      },
+      "candidate_available_event_fraction": 1.0,
+      "candidate_truth_paired_event_fraction": 1.0,
+      "baseline_truth_paired_unique_count": 150,
+      "candidate_truth_paired_unique_count": 150,
+      "original_all_truth_paired": {
+        "status": "scored",
+        "samples": 150,
+        "observed_duration_s": 2.979999999999997,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.005802520149382533,
+          "sample_rmse": 0.005802919208209432,
+          "sample_p95_absolute": 0.005869235764409089,
+          "max_absolute": 0.006003492851589772,
+          "final_signed": 0.005737078707945387
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.004916891655924577,
+          "sample_rmse": 0.004915045194024741,
+          "sample_p95_absolute": 0.005329649594341146,
+          "max_absolute": 0.005386320091963159,
+          "final_signed": -0.005231383416765989
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.28171714020756883,
+          "sample_rmse": 0.2816113457336765,
+          "sample_p95_absolute": 0.305366428039359,
+          "max_absolute": 0.3086134083760065,
+          "final_signed": -0.29973619079541935
+        }
+      },
+      "original_on_candidate_support": {
+        "status": "scored",
+        "samples": 150,
+        "observed_duration_s": 2.979999999999997,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.005802520149382533,
+          "sample_rmse": 0.005802919208209432,
+          "sample_p95_absolute": 0.005869235764409089,
+          "max_absolute": 0.006003492851589772,
+          "final_signed": 0.005737078707945387
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.004916891655924577,
+          "sample_rmse": 0.004915045194024741,
+          "sample_p95_absolute": 0.005329649594341146,
+          "max_absolute": 0.005386320091963159,
+          "final_signed": -0.005231383416765989
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.28171714020756883,
+          "sample_rmse": 0.2816113457336765,
+          "sample_p95_absolute": 0.305366428039359,
+          "max_absolute": 0.3086134083760065,
+          "final_signed": -0.29973619079541935
+        }
+      },
+      "candidate_on_same_support": {
+        "status": "scored",
+        "samples": 150,
+        "observed_duration_s": 2.979999999999997,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.0009918053353075637,
+          "sample_rmse": 0.0009936759517085304,
+          "sample_p95_absolute": 0.0013983837805767246,
+          "max_absolute": 0.001500798012263165,
+          "final_signed": 0.001128018691877918
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.00023774447709661614,
+          "sample_rmse": 0.0002457069836479493,
+          "sample_p95_absolute": 0.0005100596485747796,
+          "max_absolute": 0.0010212837044815126,
+          "final_signed": -0.0003070070256822738
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.013621755140180767,
+          "sample_rmse": 0.014077973159917427,
+          "sample_p95_absolute": 0.029224265163260824,
+          "max_absolute": 0.058515245952276675,
+          "final_signed": -0.01759020685245876
+        }
+      },
+      "endpoint": {
+        "status": "last_paired_observation",
+        "stamp_ns": 45780000000,
+        "receive_sim_ns": 45782000000,
+        "requested_window_end_ns": 45790000000,
+        "sample_before_window_end_s": 0.01,
+        "correction_stamp_ns": 45700000000,
+        "truth_xy_yaw": [
+          4.193432157476736,
+          1.190573093613955,
+          0.06862752860307386
+        ],
+        "original_xy_yaw": [
+          4.195821173626316,
+          1.1853570918944183,
+          0.06339614518630787
+        ],
+        "candidate_xy_yaw": [
+          4.194359658934874,
+          1.1912150961173595,
+          0.06832052157739159
+        ],
+        "original_minus_truth": {
+          "xy_m": [
+            0.002389016149579426,
+            -0.005216001719536623
+          ],
+          "xy_norm_m": 0.005737078707945387,
+          "yaw_rad": -0.005231383416765989
+        },
+        "candidate_minus_truth": {
+          "xy_m": [
+            0.0009275014581380248,
+            0.0006420025034046262
+          ],
+          "xy_norm_m": 0.001128018691877918,
+          "yaw_rad": -0.0003070070256822738
+        },
+        "target_xy_yaw": [
+          4.2,
+          1.2,
+          0.0
+        ],
+        "truth_minus_target": {
+          "xy_m": [
+            -0.006567842523264034,
+            -0.009426906386045042
+          ],
+          "xy_norm_m": 0.011489261047676306,
+          "yaw_rad": 0.06862752860307386
+        },
+        "original_minus_target": {
+          "xy_m": [
+            -0.004178826373684608,
+            -0.014642908105581665
+          ],
+          "xy_norm_m": 0.01522751941879935,
+          "yaw_rad": 0.06339614518630787
+        },
+        "candidate_minus_target": {
+          "xy_m": [
+            -0.005640341065126009,
+            -0.008784903882640416
+          ],
+          "xy_norm_m": 0.010439731009857364,
+          "yaw_rad": 0.06832052157739159
+        },
+        "target_interpretation": "Shadow estimates do not change actual endpoint or constitute a new successful action"
+      }
+    },
+    {
+      "window": {
+        "name": "first_alignment_0",
+        "kind": "alignment",
+        "start_ns": 46782000000,
+        "end_ns": 54844000000,
+        "record": "planned_execution.json",
+        "action_end_recorded": true,
+        "target": [
+          4.609056595595968,
+          1.2856383068461252,
+          0.24,
+          -2.728846733867194
+        ]
+      },
+      "window_duration_s": 8.062000000000001,
+      "event_count": 403,
+      "unique_stamps": 403,
+      "duplicate_measurement_stamps": 0,
+      "availability_counts": {
+        "available": 403
+      },
+      "availability_event_fractions": {
+        "available": 1.0
+      },
+      "measurement_receive_latency_s": {
+        "count": 403,
+        "minimum": 0.002,
+        "median": 0.002,
+        "p95": 0.012,
+        "maximum": 0.018000000000000002,
+        "mean": 0.0030124069478908197
+      },
+      "negative_measurement_latency_fraction": 0.0,
+      "held_correction_age_at_receive_s": {
+        "count": 403,
+        "minimum": 0.022000000000000002,
+        "median": 0.082,
+        "p95": 0.12200000000000001,
+        "maximum": 0.14200000000000002,
+        "mean": 0.08080397022332506
+      },
+      "candidate_available_event_fraction": 1.0,
+      "candidate_truth_paired_event_fraction": 1.0,
+      "baseline_truth_paired_unique_count": 403,
+      "candidate_truth_paired_unique_count": 403,
+      "original_all_truth_paired": {
+        "status": "scored",
+        "samples": 403,
+        "observed_duration_s": 8.04,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.006141519668584788,
+          "sample_rmse": 0.006142000319417921,
+          "sample_p95_absolute": 0.006779859225146639,
+          "max_absolute": 0.006929922557243385,
+          "final_signed": 0.00692983205518946
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.003032753009652661,
+          "sample_rmse": 0.0030393475160389715,
+          "sample_p95_absolute": 0.004499590698223716,
+          "max_absolute": 0.005361630006406214,
+          "final_signed": -0.003724113585269695
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.1737639477586957,
+          "sample_rmse": 0.17414178514260334,
+          "sample_p95_absolute": 0.2578075565445422,
+          "max_absolute": 0.3071987706777766,
+          "final_signed": -0.21337599086328696
+        }
+      },
+      "original_on_candidate_support": {
+        "status": "scored",
+        "samples": 403,
+        "observed_duration_s": 8.04,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.006141519668584788,
+          "sample_rmse": 0.006142000319417921,
+          "sample_p95_absolute": 0.006779859225146639,
+          "max_absolute": 0.006929922557243385,
+          "final_signed": 0.00692983205518946
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.003032753009652661,
+          "sample_rmse": 0.0030393475160389715,
+          "sample_p95_absolute": 0.004499590698223716,
+          "max_absolute": 0.005361630006406214,
+          "final_signed": -0.003724113585269695
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.1737639477586957,
+          "sample_rmse": 0.17414178514260334,
+          "sample_p95_absolute": 0.2578075565445422,
+          "max_absolute": 0.3071987706777766,
+          "final_signed": -0.21337599086328696
+        }
+      },
+      "candidate_on_same_support": {
+        "status": "scored",
+        "samples": 403,
+        "observed_duration_s": 8.04,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.0011537195467663374,
+          "sample_rmse": 0.0011505821222200284,
+          "sample_p95_absolute": 0.001610399556890781,
+          "max_absolute": 0.0022454120820732866,
+          "final_signed": 0.0011589088194354077
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.00020406558598823677,
+          "sample_rmse": 0.00020619510104187777,
+          "sample_p95_absolute": 0.00039515090118595326,
+          "max_absolute": 0.0006323124649600942,
+          "final_signed": -0.00021324939464939519
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.011692096820989956,
+          "sample_rmse": 0.01181410904597316,
+          "sample_p95_absolute": 0.022640478908746157,
+          "max_absolute": 0.03622883557572715,
+          "final_signed": -0.012218290297130023
+        }
+      },
+      "endpoint": {
+        "status": "last_paired_observation",
+        "stamp_ns": 54840000000,
+        "receive_sim_ns": 54842000000,
+        "requested_window_end_ns": 54844000000,
+        "sample_before_window_end_s": 0.004,
+        "correction_stamp_ns": 54800000000,
+        "truth_xy_yaw": [
+          4.600925676873961,
+          1.3029545015699453,
+          -2.6686014897075383
+        ],
+        "original_xy_yaw": [
+          4.603849118827976,
+          1.2966715039211607,
+          -2.672325603292808
+        ],
+        "candidate_xy_yaw": [
+          4.602084040171161,
+          1.3029900560839185,
+          -2.6688147391021877
+        ],
+        "original_minus_truth": {
+          "xy_m": [
+            0.0029234419540156154,
+            -0.006282997648784594
+          ],
+          "xy_norm_m": 0.00692983205518946,
+          "yaw_rad": -0.003724113585269695
+        },
+        "candidate_minus_truth": {
+          "xy_m": [
+            0.0011583632972005375,
+            3.555451397319054e-05
+          ],
+          "xy_norm_m": 0.0011589088194354077,
+          "yaw_rad": -0.00021324939464939519
+        },
+        "target_xy_yaw": [
+          4.609056595595968,
+          1.2856383068461252,
+          -2.728846733867194
+        ],
+        "truth_minus_target": {
+          "xy_m": [
+            -0.00813091872200733,
+            0.017316194723820066
+          ],
+          "xy_norm_m": 0.019130144771463263,
+          "yaw_rad": 0.06024524415965571
+        },
+        "original_minus_target": {
+          "xy_m": [
+            -0.0052074767679917144,
+            0.011033197075035472
+          ],
+          "xy_norm_m": 0.012200379173851309,
+          "yaw_rad": 0.056521130574386014
+        },
+        "candidate_minus_target": {
+          "xy_m": [
+            -0.006972555424806792,
+            0.017351749237793257
+          ],
+          "xy_norm_m": 0.01870026017902589,
+          "yaw_rad": 0.060031994765006313
+        },
+        "target_interpretation": "Shadow estimates do not change actual endpoint or constitute a new successful action"
+      }
+    },
+    {
+      "window": {
+        "name": "first_alignment_0_settling",
+        "kind": "settling",
+        "start_ns": 54844000000,
+        "end_ns": 57844000000,
+        "record": "planned_execution.json",
+        "target": [
+          4.609056595595968,
+          1.2856383068461252,
+          0.24,
+          -2.728846733867194
+        ]
+      },
+      "window_duration_s": 3.0,
+      "event_count": 150,
+      "unique_stamps": 150,
+      "duplicate_measurement_stamps": 0,
+      "availability_counts": {
+        "available": 150
+      },
+      "availability_event_fractions": {
+        "available": 1.0
+      },
+      "measurement_receive_latency_s": {
+        "count": 150,
+        "minimum": 0.002,
+        "median": 0.002,
+        "p95": 0.002,
+        "maximum": 0.012,
+        "mean": 0.0023600000000000006
+      },
+      "negative_measurement_latency_fraction": 0.0,
+      "held_correction_age_at_receive_s": {
+        "count": 150,
+        "minimum": 0.022000000000000002,
+        "median": 0.082,
+        "p95": 0.12200000000000001,
+        "maximum": 0.12400000000000001,
+        "mean": 0.07869333333333335
+      },
+      "candidate_available_event_fraction": 1.0,
+      "candidate_truth_paired_event_fraction": 1.0,
+      "baseline_truth_paired_unique_count": 150,
+      "candidate_truth_paired_unique_count": 150,
+      "original_all_truth_paired": {
+        "status": "scored",
+        "samples": 150,
+        "observed_duration_s": 2.979999999999997,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.007703138678884712,
+          "sample_rmse": 0.007701517682109344,
+          "sample_p95_absolute": 0.007965659946111254,
+          "max_absolute": 0.008010481723226028,
+          "final_signed": 0.008010481723226028
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.007338804225695729,
+          "sample_rmse": 0.007334103349561468,
+          "sample_p95_absolute": 0.008519083921386316,
+          "max_absolute": 0.008726688271092796,
+          "final_signed": -0.008726688271092796
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.4204825088051393,
+          "sample_rmse": 0.42021316844263246,
+          "sample_p95_absolute": 0.4881075540131951,
+          "max_absolute": 0.5000024070599344,
+          "final_signed": -0.5000024070599344
+        }
+      },
+      "original_on_candidate_support": {
+        "status": "scored",
+        "samples": 150,
+        "observed_duration_s": 2.979999999999997,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.007703138678884712,
+          "sample_rmse": 0.007701517682109344,
+          "sample_p95_absolute": 0.007965659946111254,
+          "max_absolute": 0.008010481723226028,
+          "final_signed": 0.008010481723226028
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.007338804225695729,
+          "sample_rmse": 0.007334103349561468,
+          "sample_p95_absolute": 0.008519083921386316,
+          "max_absolute": 0.008726688271092796,
+          "final_signed": -0.008726688271092796
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.4204825088051393,
+          "sample_rmse": 0.42021316844263246,
+          "sample_p95_absolute": 0.4881075540131951,
+          "max_absolute": 0.5000024070599344,
+          "final_signed": -0.5000024070599344
+        }
+      },
+      "candidate_on_same_support": {
+        "status": "scored",
+        "samples": 150,
+        "observed_duration_s": 2.979999999999997,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.001280627274679815,
+          "sample_rmse": 0.00127993445578227,
+          "sample_p95_absolute": 0.0017188710070055431,
+          "max_absolute": 0.002210958277407915,
+          "final_signed": 0.0010902665611556652
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.00036711138156556776,
+          "sample_rmse": 0.0003661858770529118,
+          "sample_p95_absolute": 0.0008504339046184969,
+          "max_absolute": 0.001954509794838799,
+          "final_signed": -0.00011820147500873901
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.0210339327749238,
+          "sample_rmse": 0.020980905272428307,
+          "sample_p95_absolute": 0.04872627348947108,
+          "max_absolute": 0.1119851622612436,
+          "final_signed": -0.006772445650221821
+        }
+      },
+      "endpoint": {
+        "status": "last_paired_observation",
+        "stamp_ns": 57840000000,
+        "receive_sim_ns": 57842000000,
+        "requested_window_end_ns": 57844000000,
+        "sample_before_window_end_s": 0.004,
+        "correction_stamp_ns": 57800000000,
+        "truth_xy_yaw": [
+          4.603851629028462,
+          1.297017031036438,
+          -2.6992617437637647
+        ],
+        "original_xy_yaw": [
+          4.607207949783467,
+          1.2897435911055894,
+          -2.7079884320348575
+        ],
+        "candidate_xy_yaw": [
+          4.604936845022929,
+          1.2971218519299959,
+          -2.6993799452387734
+        ],
+        "original_minus_truth": {
+          "xy_m": [
+            0.0033563207550049157,
+            -0.007273439930848502
+          ],
+          "xy_norm_m": 0.008010481723226028,
+          "yaw_rad": -0.008726688271092796
+        },
+        "candidate_minus_truth": {
+          "xy_m": [
+            0.0010852159944674256,
+            0.00010482089355789981
+          ],
+          "xy_norm_m": 0.0010902665611556652,
+          "yaw_rad": -0.00011820147500873901
+        },
+        "target_xy_yaw": [
+          4.609056595595968,
+          1.2856383068461252,
+          -2.728846733867194
+        ],
+        "truth_minus_target": {
+          "xy_m": [
+            -0.00520496656750602,
+            0.011378724190312717
+          ],
+          "xy_norm_m": 0.012512675220274168,
+          "yaw_rad": 0.0295849901034293
+        },
+        "original_minus_target": {
+          "xy_m": [
+            -0.001848645812501104,
+            0.004105284259464215
+          ],
+          "xy_norm_m": 0.004502316091866776,
+          "yaw_rad": 0.0208583018323365
+        },
+        "candidate_minus_target": {
+          "xy_m": [
+            -0.004119750573038594,
+            0.011483545083870617
+          ],
+          "xy_norm_m": 0.012200170182310607,
+          "yaw_rad": 0.02946678862842056
+        },
+        "target_interpretation": "Shadow estimates do not change actual endpoint or constitute a new successful action"
+      }
+    },
+    {
+      "window": {
+        "name": "return_1",
+        "kind": "return",
+        "start_ns": 57908000000,
+        "end_ns": 72942000000,
+        "record": "planned_execution.json",
+        "action_end_recorded": true,
+        "target": [
+          2.4,
+          0.4,
+          0.22826451931912695,
+          -2.587614810412718
+        ]
+      },
+      "window_duration_s": 15.034,
+      "event_count": 752,
+      "unique_stamps": 752,
+      "duplicate_measurement_stamps": 0,
+      "availability_counts": {
+        "available": 752
+      },
+      "availability_event_fractions": {
+        "available": 1.0
+      },
+      "measurement_receive_latency_s": {
+        "count": 752,
+        "minimum": -0.006,
+        "median": 0.002,
+        "p95": 0.012,
+        "maximum": 0.014,
+        "mean": 0.0029281914893617028
+      },
+      "negative_measurement_latency_fraction": 0.006648936170212766,
+      "held_correction_age_at_receive_s": {
+        "count": 752,
+        "minimum": 0.022000000000000002,
+        "median": 0.082,
+        "p95": 0.12200000000000001,
+        "maximum": 0.162,
+        "mean": 0.07980319148936171
+      },
+      "candidate_available_event_fraction": 1.0,
+      "candidate_truth_paired_event_fraction": 1.0,
+      "baseline_truth_paired_unique_count": 752,
+      "candidate_truth_paired_unique_count": 752,
+      "original_all_truth_paired": {
+        "status": "scored",
+        "samples": 752,
+        "observed_duration_s": 15.019999999999996,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.011905135650729237,
+          "sample_rmse": 0.011904800129675522,
+          "sample_p95_absolute": 0.016145590495517875,
+          "max_absolute": 0.01718601304331766,
+          "final_signed": 0.014929847707131867
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.013474172626971755,
+          "sample_rmse": 0.013471190940934921,
+          "sample_p95_absolute": 0.01639594763557235,
+          "max_absolute": 0.01697760663883185,
+          "final_signed": -0.015590146839545849
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.7720132239561829,
+          "sample_rmse": 0.7718423859304393,
+          "sample_p95_absolute": 0.9394186006357967,
+          "max_absolute": 0.9727452066383524,
+          "final_signed": -0.8932496158951961
+        }
+      },
+      "original_on_candidate_support": {
+        "status": "scored",
+        "samples": 752,
+        "observed_duration_s": 15.019999999999996,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.011905135650729237,
+          "sample_rmse": 0.011904800129675522,
+          "sample_p95_absolute": 0.016145590495517875,
+          "max_absolute": 0.01718601304331766,
+          "final_signed": 0.014929847707131867
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.013474172626971755,
+          "sample_rmse": 0.013471190940934921,
+          "sample_p95_absolute": 0.01639594763557235,
+          "max_absolute": 0.01697760663883185,
+          "final_signed": -0.015590146839545849
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.7720132239561829,
+          "sample_rmse": 0.7718423859304393,
+          "sample_p95_absolute": 0.9394186006357967,
+          "max_absolute": 0.9727452066383524,
+          "final_signed": -0.8932496158951961
+        }
+      },
+      "candidate_on_same_support": {
+        "status": "scored",
+        "samples": 752,
+        "observed_duration_s": 15.019999999999996,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.0009842802419874031,
+          "sample_rmse": 0.0009864852421519828,
+          "sample_p95_absolute": 0.0018606123516262353,
+          "max_absolute": 0.0034254938087802454,
+          "final_signed": 0.0002465555715449576
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.0005642688465232439,
+          "sample_rmse": 0.0005654274339837589,
+          "sample_p95_absolute": 0.0012727081919555955,
+          "max_absolute": 0.0021885737492182145,
+          "final_signed": -0.0002758352637566297
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.03233022341649707,
+          "sample_rmse": 0.03239660558818136,
+          "sample_p95_absolute": 0.07292080795078146,
+          "max_absolute": 0.12539603898332674,
+          "final_signed": -0.015804196454132762
+        }
+      },
+      "endpoint": {
+        "status": "last_paired_observation",
+        "stamp_ns": 72940000000,
+        "receive_sim_ns": 72942000000,
+        "requested_window_end_ns": 72942000000,
+        "sample_before_window_end_s": 0.002,
+        "correction_stamp_ns": 72900000000,
+        "truth_xy_yaw": [
+          2.421570604903579,
+          0.39854155257250473,
+          -2.562961688417866
+        ],
+        "original_xy_yaw": [
+          2.4158286729319536,
+          0.4123230825961044,
+          -2.5785518352574117
+        ],
+        "candidate_xy_yaw": [
+          2.4214613490787316,
+          0.398320525844264,
+          -2.5632375236816225
+        ],
+        "original_minus_truth": {
+          "xy_m": [
+            -0.005741931971625203,
+            0.013781530023599664
+          ],
+          "xy_norm_m": 0.014929847707131867,
+          "yaw_rad": -0.015590146839545849
+        },
+        "candidate_minus_truth": {
+          "xy_m": [
+            -0.00010925582484722085,
+            -0.00022102672824075853
+          ],
+          "xy_norm_m": 0.0002465555715449576,
+          "yaw_rad": -0.0002758352637566297
+        },
+        "target_xy_yaw": [
+          2.4,
+          0.4,
+          -2.587614810412718
+        ],
+        "truth_minus_target": {
+          "xy_m": [
+            0.02157060490357887,
+            -0.0014584474274952908
+          ],
+          "xy_norm_m": 0.021619853487132343,
+          "yaw_rad": 0.024653121994852256
+        },
+        "original_minus_target": {
+          "xy_m": [
+            0.01582867293195367,
+            0.012323082596104373
+          ],
+          "xy_norm_m": 0.02006004116289828,
+          "yaw_rad": 0.009062975155306408
+        },
+        "candidate_minus_target": {
+          "xy_m": [
+            0.02146134907873165,
+            -0.0016794741557360493
+          ],
+          "xy_norm_m": 0.02152696303984752,
+          "yaw_rad": 0.024377286731095626
+        },
+        "target_interpretation": "Shadow estimates do not change actual endpoint or constitute a new successful action"
+      }
+    },
+    {
+      "window": {
+        "name": "return_1_settling",
+        "kind": "settling",
+        "start_ns": 72942000000,
+        "end_ns": 75942000000,
+        "record": "planned_execution.json",
+        "target": [
+          2.4,
+          0.4,
+          0.22826451931912695,
+          -2.587614810412718
+        ]
+      },
+      "window_duration_s": 3.0,
+      "event_count": 150,
+      "unique_stamps": 150,
+      "duplicate_measurement_stamps": 0,
+      "availability_counts": {
+        "available": 150
+      },
+      "availability_event_fractions": {
+        "available": 1.0
+      },
+      "measurement_receive_latency_s": {
+        "count": 150,
+        "minimum": 0.0,
+        "median": 0.002,
+        "p95": 0.004,
+        "maximum": 0.014,
+        "mean": 0.0024400000000000008
+      },
+      "negative_measurement_latency_fraction": 0.0,
+      "held_correction_age_at_receive_s": {
+        "count": 150,
+        "minimum": 0.022000000000000002,
+        "median": 0.082,
+        "p95": 0.12200000000000001,
+        "maximum": 0.12400000000000001,
+        "mean": 0.08070666666666668
+      },
+      "candidate_available_event_fraction": 1.0,
+      "candidate_truth_paired_event_fraction": 1.0,
+      "baseline_truth_paired_unique_count": 150,
+      "candidate_truth_paired_unique_count": 150,
+      "original_all_truth_paired": {
+        "status": "scored",
+        "samples": 150,
+        "observed_duration_s": 2.9799999999999898,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.014636000498983424,
+          "sample_rmse": 0.01463649085312059,
+          "sample_p95_absolute": 0.014732327533106689,
+          "max_absolute": 0.014830815739112468,
+          "final_signed": 0.01456249229117404
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.0165249328092312,
+          "sample_rmse": 0.01652276511386628,
+          "sample_p95_absolute": 0.01722336609830044,
+          "max_absolute": 0.017382734723784488,
+          "final_signed": -0.01686550934999609
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.9468089067062108,
+          "sample_rmse": 0.946684706910531,
+          "sample_p95_absolute": 0.986826186441319,
+          "max_absolute": 0.9959573360683559,
+          "final_signed": -0.9663225050932043
+        }
+      },
+      "original_on_candidate_support": {
+        "status": "scored",
+        "samples": 150,
+        "observed_duration_s": 2.9799999999999898,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.014636000498983424,
+          "sample_rmse": 0.01463649085312059,
+          "sample_p95_absolute": 0.014732327533106689,
+          "max_absolute": 0.014830815739112468,
+          "final_signed": 0.01456249229117404
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.0165249328092312,
+          "sample_rmse": 0.01652276511386628,
+          "sample_p95_absolute": 0.01722336609830044,
+          "max_absolute": 0.017382734723784488,
+          "final_signed": -0.01686550934999609
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.9468089067062108,
+          "sample_rmse": 0.946684706910531,
+          "sample_p95_absolute": 0.986826186441319,
+          "max_absolute": 0.9959573360683559,
+          "final_signed": -0.9663225050932043
+        }
+      },
+      "candidate_on_same_support": {
+        "status": "scored",
+        "samples": 150,
+        "observed_duration_s": 2.9799999999999898,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.0004634668101463416,
+          "sample_rmse": 0.00046408498713251383,
+          "sample_p95_absolute": 0.0007634137692039698,
+          "max_absolute": 0.0010082587023572793,
+          "final_signed": 0.0007624130824772793
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.00019415200896011846,
+          "sample_rmse": 0.00019522099716068358,
+          "sample_p95_absolute": 0.00033355625463573615,
+          "max_absolute": 0.0010134716174960978,
+          "final_signed": -4.934897815589423e-05
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.011124090697400932,
+          "sample_rmse": 0.011185339209642597,
+          "sample_p95_absolute": 0.019111365620818683,
+          "max_absolute": 0.058067646338823324,
+          "final_signed": -0.0028274881716160317
+        }
+      },
+      "endpoint": {
+        "status": "last_paired_observation",
+        "stamp_ns": 75940000000,
+        "receive_sim_ns": 75944000000,
+        "requested_window_end_ns": 75942000000,
+        "sample_before_window_end_s": 0.002,
+        "correction_stamp_ns": 75900000000,
+        "truth_xy_yaw": [
+          2.4217156807566735,
+          0.39826030895790704,
+          -2.564856050883337
+        ],
+        "original_xy_yaw": [
+          2.4161527666372233,
+          0.411718398281066,
+          -2.581721560233333
+        ],
+        "candidate_xy_yaw": [
+          2.4210291823354955,
+          0.398591961827716,
+          -2.564905399861493
+        ],
+        "original_minus_truth": {
+          "xy_m": [
+            -0.005562914119450202,
+            0.01345808932315895
+          ],
+          "xy_norm_m": 0.01456249229117404,
+          "yaw_rad": -0.01686550934999609
+        },
+        "candidate_minus_truth": {
+          "xy_m": [
+            -0.0006864984211780722,
+            0.0003316528698089627
+          ],
+          "xy_norm_m": 0.0007624130824772793,
+          "yaw_rad": -4.934897815589423e-05
+        },
+        "target_xy_yaw": [
+          2.4,
+          0.4,
+          -2.587614810412718
+        ],
+        "truth_minus_target": {
+          "xy_m": [
+            0.021715680756673628,
+            -0.0017396910420929834
+          ],
+          "xy_norm_m": 0.02178525454631421,
+          "yaw_rad": 0.022758759529381223
+        },
+        "original_minus_target": {
+          "xy_m": [
+            0.016152766637223426,
+            0.011718398281065967
+          ],
+          "xy_norm_m": 0.01995576929888417,
+          "yaw_rad": 0.0058932501793851335
+        },
+        "candidate_minus_target": {
+          "xy_m": [
+            0.021029182335495555,
+            -0.0014080381722840207
+          ],
+          "xy_norm_m": 0.021076268198951333,
+          "yaw_rad": 0.02270941055122533
+        },
+        "target_interpretation": "Shadow estimates do not change actual endpoint or constitute a new successful action"
+      }
+    },
+    {
+      "window": {
+        "name": "return_2",
+        "kind": "return",
+        "start_ns": 79388000000,
+        "end_ns": 115988000000,
+        "record": "round2/planned_execution.json",
+        "action_end_recorded": true,
+        "target": [
+          -0.8,
+          2.3,
+          0.2372793271332999,
+          -4.779368078632647
+        ]
+      },
+      "window_duration_s": 36.6,
+      "event_count": 1830,
+      "unique_stamps": 1830,
+      "duplicate_measurement_stamps": 0,
+      "availability_counts": {
+        "available": 1830
+      },
+      "availability_event_fractions": {
+        "available": 1.0
+      },
+      "measurement_receive_latency_s": {
+        "count": 1830,
+        "minimum": -0.004,
+        "median": 0.002,
+        "p95": 0.012,
+        "maximum": 0.030000000000000002,
+        "mean": 0.003761748633879782
+      },
+      "negative_measurement_latency_fraction": 0.00273224043715847,
+      "held_correction_age_at_receive_s": {
+        "count": 1830,
+        "minimum": 0.02,
+        "median": 0.082,
+        "p95": 0.14200000000000002,
+        "maximum": 0.224,
+        "mean": 0.08940109289617489
+      },
+      "candidate_available_event_fraction": 1.0,
+      "candidate_truth_paired_event_fraction": 1.0,
+      "baseline_truth_paired_unique_count": 1830,
+      "candidate_truth_paired_unique_count": 1830,
+      "original_all_truth_paired": {
+        "status": "scored",
+        "samples": 1830,
+        "observed_duration_s": 36.58,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.054424260774630105,
+          "sample_rmse": 0.05442222617605045,
+          "sample_p95_absolute": 0.07732535923430808,
+          "max_absolute": 0.07752428902355363,
+          "final_signed": 0.07685369063199221
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.01948935823360328,
+          "sample_rmse": 0.019490945453594758,
+          "sample_p95_absolute": 0.025172658309404808,
+          "max_absolute": 0.026138922277257916,
+          "final_signed": -0.024776492117840186
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 1.116657972204009,
+          "sample_rmse": 1.1167489132106794,
+          "sample_p95_absolute": 1.4422870802538175,
+          "max_absolute": 1.4976499275073654,
+          "final_signed": -1.4195884294913934
+        }
+      },
+      "original_on_candidate_support": {
+        "status": "scored",
+        "samples": 1830,
+        "observed_duration_s": 36.58,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.054424260774630105,
+          "sample_rmse": 0.05442222617605045,
+          "sample_p95_absolute": 0.07732535923430808,
+          "max_absolute": 0.07752428902355363,
+          "final_signed": 0.07685369063199221
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.01948935823360328,
+          "sample_rmse": 0.019490945453594758,
+          "sample_p95_absolute": 0.025172658309404808,
+          "max_absolute": 0.026138922277257916,
+          "final_signed": -0.024776492117840186
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 1.116657972204009,
+          "sample_rmse": 1.1167489132106794,
+          "sample_p95_absolute": 1.4422870802538175,
+          "max_absolute": 1.4976499275073654,
+          "final_signed": -1.4195884294913934
+        }
+      },
+      "candidate_on_same_support": {
+        "status": "scored",
+        "samples": 1830,
+        "observed_duration_s": 36.58,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.0013054060543428961,
+          "sample_rmse": 0.00130506359642796,
+          "sample_p95_absolute": 0.002422386430874543,
+          "max_absolute": 0.0036459573687576304,
+          "final_signed": 0.0011765032263853104
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.0004864768155044183,
+          "sample_rmse": 0.0004877702235208681,
+          "sample_p95_absolute": 0.0012706761814863527,
+          "max_absolute": 0.002607702006999691,
+          "final_signed": -7.44811411503911e-06
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.027873068359367575,
+          "sample_rmse": 0.027947175179898545,
+          "sample_p95_absolute": 0.07280438232696744,
+          "max_absolute": 0.14941031922887657,
+          "final_signed": -0.0004267455041235571
+        }
+      },
+      "endpoint": {
+        "status": "last_paired_observation",
+        "stamp_ns": 115980000000,
+        "receive_sim_ns": 116010000000,
+        "requested_window_end_ns": 115988000000,
+        "sample_before_window_end_s": 0.008,
+        "correction_stamp_ns": 115900000000,
+        "truth_xy_yaw": [
+          -0.8483648041529954,
+          2.228760797259563,
+          -4.821405569788487
+        ],
+        "original_xy_yaw": [
+          -0.8158940757812086,
+          2.29841811247314,
+          1.437003245273259
+        ],
+        "candidate_xy_yaw": [
+          -0.8488584312767181,
+          2.229828735508911,
+          1.461772289276984
+        ],
+        "original_minus_truth": {
+          "xy_m": [
+            0.03247072837178677,
+            0.06965731521357688
+          ],
+          "xy_norm_m": 0.07685369063199221,
+          "yaw_rad": -0.024776492117840186
+        },
+        "candidate_minus_truth": {
+          "xy_m": [
+            -0.0004936271237226952,
+            0.0010679382493479217
+          ],
+          "xy_norm_m": 0.0011765032263853104,
+          "yaw_rad": -7.44811411503911e-06
+        },
+        "target_xy_yaw": [
+          -0.8,
+          2.3,
+          -4.779368078632647
+        ],
+        "truth_minus_target": {
+          "xy_m": [
+            -0.04836480415299538,
+            -0.07123920274043671
+          ],
+          "xy_norm_m": 0.08610562285850236,
+          "yaw_rad": -0.0420374911558401
+        },
+        "original_minus_target": {
+          "xy_m": [
+            -0.015894075781208605,
+            -0.0015818875268598376
+          ],
+          "xy_norm_m": 0.01597260195104219,
+          "yaw_rad": -0.06681398327368028
+        },
+        "candidate_minus_target": {
+          "xy_m": [
+            -0.04885843127671807,
+            -0.07017126449108879
+          ],
+          "xy_norm_m": 0.08550527859202683,
+          "yaw_rad": -0.042044939269955145
+        },
+        "target_interpretation": "Shadow estimates do not change actual endpoint or constitute a new successful action"
+      }
+    },
+    {
+      "window": {
+        "name": "return_2_settling",
+        "kind": "settling",
+        "start_ns": 115988000000,
+        "end_ns": 118988000000,
+        "record": "round2/planned_execution.json",
+        "target": [
+          -0.8,
+          2.3,
+          0.2372793271332999,
+          -4.779368078632647
+        ]
+      },
+      "window_duration_s": 3.0,
+      "event_count": 149,
+      "unique_stamps": 149,
+      "duplicate_measurement_stamps": 0,
+      "availability_counts": {
+        "available": 149
+      },
+      "availability_event_fractions": {
+        "available": 1.0
+      },
+      "measurement_receive_latency_s": {
+        "count": 149,
+        "minimum": 0.0,
+        "median": 0.002,
+        "p95": 0.012,
+        "maximum": 0.014,
+        "mean": 0.0035973154362416108
+      },
+      "negative_measurement_latency_fraction": 0.0,
+      "held_correction_age_at_receive_s": {
+        "count": 149,
+        "minimum": 0.060000000000000005,
+        "median": 0.10200000000000001,
+        "p95": 0.14200000000000002,
+        "maximum": 0.162,
+        "mean": 0.10319463087248323
+      },
+      "candidate_available_event_fraction": 1.0,
+      "candidate_truth_paired_event_fraction": 1.0,
+      "baseline_truth_paired_unique_count": 149,
+      "candidate_truth_paired_unique_count": 149,
+      "original_all_truth_paired": {
+        "status": "scored",
+        "samples": 149,
+        "observed_duration_s": 2.9799999999999898,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.07690947954506287,
+          "sample_rmse": 0.07690943714218647,
+          "sample_p95_absolute": 0.0769283702666737,
+          "max_absolute": 0.07693443543267789,
+          "final_signed": 0.07692340893912329
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.024216656827824864,
+          "sample_rmse": 0.024216469388166427,
+          "sample_p95_absolute": 0.024684033902815795,
+          "max_absolute": 0.024873800014621385,
+          "final_signed": -0.024007237082495327
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 1.3875122301510328,
+          "sample_rmse": 1.3875014906496912,
+          "sample_p95_absolute": 1.4142909639891825,
+          "max_absolute": 1.4251637612902508,
+          "final_signed": -1.375513362596946
+        }
+      },
+      "original_on_candidate_support": {
+        "status": "scored",
+        "samples": 149,
+        "observed_duration_s": 2.9799999999999898,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.07690947954506287,
+          "sample_rmse": 0.07690943714218647,
+          "sample_p95_absolute": 0.0769283702666737,
+          "max_absolute": 0.07693443543267789,
+          "final_signed": 0.07692340893912329
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.024216656827824864,
+          "sample_rmse": 0.024216469388166427,
+          "sample_p95_absolute": 0.024684033902815795,
+          "max_absolute": 0.024873800014621385,
+          "final_signed": -0.024007237082495327
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 1.3875122301510328,
+          "sample_rmse": 1.3875014906496912,
+          "sample_p95_absolute": 1.4142909639891825,
+          "max_absolute": 1.4251637612902508,
+          "final_signed": -1.375513362596946
+        }
+      },
+      "candidate_on_same_support": {
+        "status": "scored",
+        "samples": 149,
+        "observed_duration_s": 2.9799999999999898,
+        "unintegrated_span_s": 0.0,
+        "xy_m": {
+          "time_weighted_rmse": 0.0022480713876779418,
+          "sample_rmse": 0.0022496688704161977,
+          "sample_p95_absolute": 0.002903747916943612,
+          "max_absolute": 0.0029800210828755374,
+          "final_signed": 0.0026465337330687285
+        },
+        "yaw_rad": {
+          "time_weighted_rmse": 0.00039561797742369457,
+          "sample_rmse": 0.0003940992327283945,
+          "sample_p95_absolute": 0.0007231614217984689,
+          "max_absolute": 0.0008563003918966354,
+          "final_signed": 7.931500623147721e-06
+        },
+        "yaw_deg": {
+          "time_weighted_rmse": 0.02266724040587958,
+          "sample_rmse": 0.02258022274468101,
+          "sample_p95_absolute": 0.0414340973757322,
+          "max_absolute": 0.04906239845107561,
+          "final_signed": 0.00045444151091174686
+        }
+      },
+      "endpoint": {
+        "status": "last_paired_observation",
+        "stamp_ns": 118980000000,
+        "receive_sim_ns": 118982000000,
+        "requested_window_end_ns": 118988000000,
+        "sample_before_window_end_s": 0.008,
+        "correction_stamp_ns": 118900000000,
+        "truth_xy_yaw": [
+          -0.847526471156799,
+          2.2287642431248442,
+          -4.817546959818457
+        ],
+        "original_xy_yaw": [
+          -0.8148858159223819,
+          2.2984190955666053,
+          1.4416311102786343
+        ],
+        "candidate_xy_yaw": [
+          -0.8477162025343931,
+          2.231403967126445,
+          1.465646278861753
+        ],
+        "original_minus_truth": {
+          "xy_m": [
+            0.03264065523441717,
+            0.06965485244176106
+          ],
+          "xy_norm_m": 0.07692340893912329,
+          "yaw_rad": -0.024007237082495327
+        },
+        "candidate_minus_truth": {
+          "xy_m": [
+            -0.0001897313775940379,
+            0.0026397240016007295
+          ],
+          "xy_norm_m": 0.0026465337330687285,
+          "yaw_rad": 7.931500623147721e-06
+        },
+        "target_xy_yaw": [
+          -0.8,
+          2.3,
+          -4.779368078632647
+        ],
+        "truth_minus_target": {
+          "xy_m": [
+            -0.04752647115679898,
+            -0.0712357568751556
+          ],
+          "xy_norm_m": 0.08563468058090906,
+          "yaw_rad": -0.03817888118580992
+        },
+        "original_minus_target": {
+          "xy_m": [
+            -0.014885815922381807,
+            -0.0015809044333945366
+          ],
+          "xy_norm_m": 0.014969528199063664,
+          "yaw_rad": -0.06218611826830525
+        },
+        "candidate_minus_target": {
+          "xy_m": [
+            -0.047716202534393015,
+            -0.06859603287355487
+          ],
+          "xy_norm_m": 0.0835598690179265,
+          "yaw_rad": -0.03817094968518677
+        },
+        "target_interpretation": "Shadow estimates do not change actual endpoint or constitute a new successful action"
+      }
+    }
+  ],
+  "input_sha256": {
+    "run.json": "5a38c90ffd3ca0c47480c2ae399d8123f539b6886b1eaa12753386060f485ac8",
+    "events.jsonl": "8e56ef48fdcba2a5a34d2758e61d2b50cfc08ae87b6c31bd0bbf1140c18db1cd",
+    "planned_execution.json": "4f8ef787e833dbcadf95dda456e6a3563f53310f9bf468b4d970708db474a764",
+    "round2/planned_execution.json": "94aed1a0a919511d173130b5e2819f5db5d85091d3c0f3ad3cc2f3797cb38705"
+  },
+  "source_sha256": {
+    "experiments/estimated_mapping/analyze_icp_shadow.py": "2079454c65309770f27724c41e7697043788f542ed90046cbc37a51cba2b65ec",
+    "experiments/estimated_mapping/analyze_execution.py": "9cfa9b9c71637e26a9c03a7f4a892d526053deb81785ebd98723f204044ce443",
+    "experiments/state_estimation_shadow/analyze_trial.py": "972035ea8b48f7df29ce454200f6453be069dfb2d2ab97367ba554fb50e890db",
+    "experiments/state_estimation_shadow/analyze_followup.py": "57768c81d57f217c420e56a66c5109cb49ebc04942dc3a81a9dac0aaf84e8c85"
+  },
+  "figure": {
+    "path": "icp_shadow_analysis.png",
+    "sha256": "78fed0292f3d1667556871644a5fe28e1b7b41feb2ec31bc5a64ff5c4ca6f898"
+  }
+}

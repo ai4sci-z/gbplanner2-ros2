@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "checks": {
+    "both_returned_cleanly": true,
+    "same_map": true,
+    "response": true,
+    "metrics_except_timing": true,
+    "local_graph": true,
+    "global_graph": true
+  },
+  "baseline": "results/strict_terrain/cost_reuse.json",
+  "updated": "results/local_query_reuse/blocks_stencil.json",
+  "baseline_call_s": 58.205652777003706,
+  "updated_call_s": 18.589674467002624,
+  "baseline_phases": {
+    "local_core": {
+      "wall_s": 42.05392689400469,
+      "thread_cpu_s": 39.311002389
+    },
+    "local_absorb": {
+      "wall_s": 10.37913383799605,
+      "thread_cpu_s": 10.364653458999996
+    },
+    "absorb_shortest_paths": {
+      "wall_s": 0.060810041992226616,
+      "thread_cpu_s": 0.057592583000001696
+    },
+    "absorb_paths": {
+      "wall_s": 8.566720795992296,
+      "thread_cpu_s": 8.563631048999994
+    },
+    "local_reference": {
+      "wall_s": 5.646463752011186,
+      "thread_cpu_s": 5.644919231000003
+    }
+  },
+  "updated_phases": {
+    "local_core": {
+      "wall_s": 11.602775129998918,
+      "thread_cpu_s": 11.599075248
+    },
+    "local_absorb": {
+      "wall_s": 4.77894537699467,
+      "thread_cpu_s": 4.7605386450000005
+    },
+    "absorb_shortest_paths": {
+      "wall_s": 0.026980457987519912,
+      "thread_cpu_s": 0.02307645800000202
+    },
+    "absorb_paths": {
+      "wall_s": 3.3164736260077916,
+      "thread_cpu_s": 3.315618777000001
+    },
+    "local_reference": {
+      "wall_s": 2.0748840419983026,
+      "thread_cpu_s": 2.070952409
+    }
+  }
+}

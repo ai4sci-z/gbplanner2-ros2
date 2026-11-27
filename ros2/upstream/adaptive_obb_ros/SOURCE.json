@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/ntnu-arl/adaptive_obb_ros.git",
+  "commit": "7dc24c973d233f63d73f2a8548e6f5227bc422bb",
+  "commit_date": "2021-11-02T10:52:36-07:00",
+  "retrieved_branch": "master",
+  "upstream_dependency_reference": "../../../packages_https.rosinstall",
+  "checkout": "detached HEAD, shallow official repository clone",
+  "license_file": null,
+  "declared_license": "TODO",
+  "license_declaration": "adaptive_obb/package.xml",
+  "license_note": "The pinned upstream tree has no LICENSE or COPYING file and its package.xml declares TODO. Original files are preserved; no license has been invented or inherited from GBPlanner.",
+  "source_changes": "None. COLCON_IGNORE and SOURCE.json are local acquisition records."
+}

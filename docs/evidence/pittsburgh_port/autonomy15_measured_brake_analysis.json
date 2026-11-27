@@ -1,0 +1,2646 @@
+{
+  "schema_version": 1,
+  "status": "failed",
+  "scope": "Saved native run; no counterfactual replay or cross-route performance claim",
+  "stages": [
+    {
+      "task_mode": "search",
+      "report": {
+        "task_mode": "search",
+        "original_endpoint": [
+          2.4461660543249715,
+          -7.816066904684351e-08,
+          0.3946077885878436,
+          -1.237006012868768e-07
+        ],
+        "original_route_points": 4,
+        "original_route": [
+          [
+            1.7961660543249764,
+            2.244721789626209e-09,
+            0.3945485627561722,
+            -1.237006012868768e-07
+          ],
+          [
+            1.9961660534947503,
+            -2.2495398365049804e-08,
+            0.3944888941242013,
+            -1.237006012868768e-07
+          ],
+          [
+            2.196166052664524,
+            -4.723551851972582e-08,
+            0.3942815437096898,
+            -1.2370060128687684e-07
+          ],
+          [
+            2.4461660543249715,
+            -7.816066904684351e-08,
+            0.3946077885878436,
+            -1.237006012868768e-07
+          ]
+        ],
+        "candidate_rejections": [],
+        "committed": true,
+        "route_semantics": "new ordinary search endpoint route, proposed before dispatch",
+        "construction_status": "success",
+        "construction_time_s": 0.0009188340045511723,
+        "candidate_count": 2,
+        "start": [
+          1.7961660543249764,
+          2.244721789626209e-09,
+          0.4119296230683412,
+          -1.237006012868768e-07
+        ],
+        "candidate_index": 0,
+        "reference_duration_s": 3.1666666666666643,
+        "approved_duration_s": 30.0,
+        "reference_slack_s": 26.833333333333336,
+        "reference_duration_semantics": "kinematic_profile_only_not_completion_bound",
+        "control_offset": 0.2159,
+        "primitives": [
+          {
+            "kind": "straight",
+            "signed_amount": 0.65,
+            "start_index": 0,
+            "end_index": 64,
+            "duration": 3.1666666666666643,
+            "target_index": 0,
+            "expected_start": [
+              1.7961660543249764,
+              2.244721789626209e-09,
+              -1.237006012868768e-07
+            ],
+            "expected_end": [
+              2.446166054324975,
+              -7.816066904684353e-08,
+              -1.237006012868768e-07
+            ],
+            "stop_at_end": true
+          }
+        ],
+        "base_arc_length_m": 0.6499999999999999,
+        "reference_points": 65,
+        "directions": [
+          1
+        ],
+        "validated_revision": 27
+      },
+      "report_association": {
+        "method": "latest_preceding_committed_control_receipt",
+        "time_s": 31.842540264013223
+      },
+      "execution_outcome": {
+        "time_s": 35.31306764099281,
+        "sim_s": 31.394000000000002,
+        "phase": "autonomous_search",
+        "outcome": {
+          "goal_id": [
+            33,
+            156,
+            17,
+            171,
+            197,
+            246,
+            65,
+            61,
+            132,
+            141,
+            208,
+            194,
+            41,
+            220,
+            80,
+            60
+          ],
+          "generation": 0,
+          "action_status": 4,
+          "success": true,
+          "reason": "external_action_endpoint_observed",
+          "failure_map_revision": null,
+          "validated_revision": 30,
+          "dispatched": true,
+          "stop_confirmed": true,
+          "confirmation": "endpoint_observed",
+          "stop_stamp_s": 31.38,
+          "finished_ros_s": 31.394000000000002,
+          "output_type": "kAction",
+          "output_goal_id": [
+            38,
+            196,
+            133,
+            28,
+            47,
+            134,
+            79,
+            63,
+            182,
+            28,
+            189,
+            122,
+            203,
+            241,
+            253,
+            169
+          ],
+          "output_status": 4
+        }
+      },
+      "tracking_goal_id": "26c4851c2f864f3fb61cbd7acbf1fda9",
+      "tracking_events": [
+        {
+          "time_s": 31.85224647296127,
+          "sim_s": 27.932000000000002,
+          "phase": "autonomous_search",
+          "layer": "tracking",
+          "state": "MANEUVER_RUNNING",
+          "reason": "explicit_ground_maneuver_accepted",
+          "goal_id": "26c4851c2f864f3fb61cbd7acbf1fda9",
+          "active": true,
+          "remaining_waypoints": 65,
+          "dist_to_goal": 0,
+          "odometry_stamp_s": 27.92,
+          "yaw_error": 0,
+          "odom_age": 0.005176125,
+          "odometry_paused": false,
+          "odometry_freshness": {
+            "use_sim_time": true,
+            "source_age_s": 0.012,
+            "receipt_ros_age_s": 0.004,
+            "receipt_steady_age_s": 0.005176125,
+            "timeout_s": 0.5,
+            "clock_reversed": false,
+            "paused": false
+          },
+          "last_command": {
+            "linear_x": 0,
+            "angular_z": 0
+          },
+          "position_tolerance": 0.04,
+          "yaw_tolerance": 0.1,
+          "alignment_exit_distance": 0.06,
+          "position_correction_direction": null,
+          "position_correction_law": "latched_bearing_distance",
+          "terminal_position_gain": 2,
+          "terminal_velocity_damping": 0.5,
+          "terminal_velocity_integral_gain": 0,
+          "terminal_velocity_integral_mps": 0,
+          "terminal_linear_limit": 0.1,
+          "rotation_only_hold_active": false,
+          "rotation_only_hold_anchor_xy": null,
+          "preserve_corners": true,
+          "steering_curvature": "signed_geometric",
+          "rotation_hold_yaw_governor": true,
+          "speed": 0.3,
+          "bound_mode": 3,
+          "manual_path": false,
+          "execution_mode": 1,
+          "allow_ground_maneuver": true,
+          "ground_maneuver": {
+            "active": true,
+            "clock": "ros_motion_with_wall_watchdog",
+            "motion_time_s": 27.932,
+            "paused_transport_inhibit": false,
+            "segment_index": 0,
+            "terminal_capture_preparing": false,
+            "terminal_capture_active": false,
+            "terminal_capture_progress": 0,
+            "measured_brake_active": false,
+            "measured_brake_count": 0,
+            "measured_brake_stop_distance": 0,
+            "measured_brake_remaining": 0,
+            "pass_through_total": 0,
+            "pass_through_consumed": 0,
+            "segment_pass_through_total": 0,
+            "segment_pass_through_consumed": 0,
+            "pass_through_last_consumed_stamp_s": 0,
+            "pass_through_missed": false,
+            "pass_through_miss_stamp_s": 0,
+            "reference_error": 0,
+            "stop_confirmed": false,
+            "max_speed_cap": 0.3,
+            "max_yaw_rate_cap": 0.4,
+            "max_acceleration_cap": 0.3,
+            "max_yaw_acceleration_cap": 0.6,
+            "max_duration_cap": 30
+          },
+          "last_goal_rejection": "",
+          "accepted": 1,
+          "rejected": 0,
+          "succeeded": 0,
+          "cancelled": 0,
+          "aborted": 0
+        },
+        {
+          "time_s": 31.895003348006867,
+          "sim_s": 27.976000000000003,
+          "phase": "autonomous_search",
+          "layer": "tracking",
+          "state": "MANEUVER_RUNNING",
+          "reason": "tracking_planned_primitive",
+          "goal_id": "26c4851c2f864f3fb61cbd7acbf1fda9",
+          "active": true,
+          "remaining_waypoints": 65,
+          "dist_to_goal": 0.65,
+          "odometry_stamp_s": 27.96,
+          "yaw_error": 0,
+          "odom_age": 0.015839542,
+          "odometry_paused": false,
+          "odometry_freshness": {
+            "use_sim_time": true,
+            "source_age_s": 0.016,
+            "receipt_ros_age_s": 0.016,
+            "receipt_steady_age_s": 0.015839542,
+            "timeout_s": 0.5,
+            "clock_reversed": false,
+            "paused": false
+          },
+          "last_command": {
+            "linear_x": 0.0132,
+            "angular_z": 0
+          },
+          "position_tolerance": 0.04,
+          "yaw_tolerance": 0.1,
+          "alignment_exit_distance": 0.06,
+          "position_correction_direction": null,
+          "position_correction_law": "latched_bearing_distance",
+          "terminal_position_gain": 2,
+          "terminal_velocity_damping": 0.5,
+          "terminal_velocity_integral_gain": 0,
+          "terminal_velocity_integral_mps": 0,
+          "terminal_linear_limit": 0.1,
+          "rotation_only_hold_active": false,
+          "rotation_only_hold_anchor_xy": null,
+          "preserve_corners": true,
+          "steering_curvature": "signed_geometric",
+          "rotation_hold_yaw_governor": true,
+          "speed": 0.3,
+          "bound_mode": 3,
+          "manual_path": false,
+          "execution_mode": 1,
+          "allow_ground_maneuver": true,
+          "ground_maneuver": {
+            "active": true,
+            "clock": "ros_motion_with_wall_watchdog",
+            "motion_time_s": 27.976,
+            "paused_transport_inhibit": false,
+            "segment_index": 0,
+            "terminal_capture_preparing": false,
+            "terminal_capture_active": false,
+            "terminal_capture_progress": 0,
+            "measured_brake_active": false,
+            "measured_brake_count": 0,
+            "measured_brake_stop_distance": 0,
+            "measured_brake_remaining": 0,
+            "pass_through_total": 0,
+            "pass_through_consumed": 0,
+            "segment_pass_through_total": 0,
+            "segment_pass_through_consumed": 0,
+            "pass_through_last_consumed_stamp_s": 0,
+            "pass_through_missed": false,
+            "pass_through_miss_stamp_s": 0,
+            "reference_error": 0,
+            "stop_confirmed": false,
+            "max_speed_cap": 0.3,
+            "max_yaw_rate_cap": 0.4,
+            "max_acceleration_cap": 0.3,
+            "max_yaw_acceleration_cap": 0.6,
+            "max_duration_cap": 30
+          },
+          "last_goal_rejection": "",
+          "accepted": 1,
+          "rejected": 0,
+          "succeeded": 0,
+          "cancelled": 0,
+          "aborted": 0
+        },
+        {
+          "time_s": 34.59415551600978,
+          "sim_s": 30.676000000000002,
+          "phase": "autonomous_search",
+          "layer": "tracking",
+          "state": "MANEUVER_SETTLING",
+          "reason": "waiting_for_observed_stop",
+          "goal_id": "26c4851c2f864f3fb61cbd7acbf1fda9",
+          "active": true,
+          "remaining_waypoints": 65,
+          "dist_to_goal": 0.03607242138,
+          "odometry_stamp_s": 30.66,
+          "yaw_error": 1.897006533e-10,
+          "odom_age": 0.013570208,
+          "odometry_paused": false,
+          "odometry_freshness": {
+            "use_sim_time": true,
+            "source_age_s": 0.016,
+            "receipt_ros_age_s": 0.014,
+            "receipt_steady_age_s": 0.013570208,
+            "timeout_s": 0.5,
+            "clock_reversed": false,
+            "paused": false
+          },
+          "last_command": {
+            "linear_x": 0.1286,
+            "angular_z": 0
+          },
+          "position_tolerance": 0.04,
+          "yaw_tolerance": 0.1,
+          "alignment_exit_distance": 0.06,
+          "position_correction_direction": null,
+          "position_correction_law": "latched_bearing_distance",
+          "terminal_position_gain": 2,
+          "terminal_velocity_damping": 0.5,
+          "terminal_velocity_integral_gain": 0,
+          "terminal_velocity_integral_mps": 0,
+          "terminal_linear_limit": 0.1,
+          "rotation_only_hold_active": false,
+          "rotation_only_hold_anchor_xy": null,
+          "preserve_corners": true,
+          "steering_curvature": "signed_geometric",
+          "rotation_hold_yaw_governor": true,
+          "speed": 0.3,
+          "bound_mode": 3,
+          "manual_path": false,
+          "execution_mode": 1,
+          "allow_ground_maneuver": true,
+          "ground_maneuver": {
+            "active": true,
+            "clock": "ros_motion_with_wall_watchdog",
+            "motion_time_s": 30.676,
+            "paused_transport_inhibit": false,
+            "segment_index": 0,
+            "terminal_capture_preparing": false,
+            "terminal_capture_active": false,
+            "terminal_capture_progress": 0,
+            "measured_brake_active": false,
+            "measured_brake_count": 0,
+            "measured_brake_stop_distance": 0,
+            "measured_brake_remaining": 0,
+            "pass_through_total": 0,
+            "pass_through_consumed": 0,
+            "segment_pass_through_total": 0,
+            "segment_pass_through_consumed": 0,
+            "pass_through_last_consumed_stamp_s": 0,
+            "pass_through_missed": false,
+            "pass_through_miss_stamp_s": 0,
+            "reference_error": 3.623102593e-07,
+            "stop_confirmed": false,
+            "max_speed_cap": 0.3,
+            "max_yaw_rate_cap": 0.4,
+            "max_acceleration_cap": 0.3,
+            "max_yaw_acceleration_cap": 0.6,
+            "max_duration_cap": 30
+          },
+          "last_goal_rejection": "",
+          "accepted": 1,
+          "rejected": 0,
+          "succeeded": 0,
+          "cancelled": 0,
+          "aborted": 0
+        },
+        {
+          "time_s": 35.19417901599081,
+          "sim_s": 31.276000000000003,
+          "phase": "autonomous_search",
+          "layer": "tracking",
+          "state": "SUCCEEDED",
+          "reason": "final_pose_and_stop_observed",
+          "goal_id": "26c4851c2f864f3fb61cbd7acbf1fda9",
+          "active": false,
+          "remaining_waypoints": 0,
+          "dist_to_goal": 0.0001555861474,
+          "odometry_stamp_s": 31.26,
+          "yaw_error": 7.551202113e-10,
+          "odom_age": 0.013792333,
+          "odometry_paused": false,
+          "odometry_freshness": {
+            "use_sim_time": true,
+            "source_age_s": 0.014,
+            "receipt_ros_age_s": 0.012,
+            "receipt_steady_age_s": 0.013792333,
+            "timeout_s": 0.5,
+            "clock_reversed": false,
+            "paused": false
+          },
+          "last_command": {
+            "linear_x": 0,
+            "angular_z": 0
+          },
+          "position_tolerance": 0.04,
+          "yaw_tolerance": 0.1,
+          "alignment_exit_distance": 0.06,
+          "position_correction_direction": null,
+          "position_correction_law": "latched_bearing_distance",
+          "terminal_position_gain": 2,
+          "terminal_velocity_damping": 0.5,
+          "terminal_velocity_integral_gain": 0,
+          "terminal_velocity_integral_mps": 0,
+          "terminal_linear_limit": 0.1,
+          "rotation_only_hold_active": false,
+          "rotation_only_hold_anchor_xy": null,
+          "preserve_corners": true,
+          "steering_curvature": "signed_geometric",
+          "rotation_hold_yaw_governor": true,
+          "speed": 0.3,
+          "bound_mode": 3,
+          "manual_path": false,
+          "execution_mode": 1,
+          "allow_ground_maneuver": true,
+          "ground_maneuver": {
+            "active": false,
+            "clock": "ros_motion_with_wall_watchdog",
+            "motion_time_s": 31.274,
+            "paused_transport_inhibit": false,
+            "segment_index": 0,
+            "terminal_capture_preparing": false,
+            "terminal_capture_active": false,
+            "terminal_capture_progress": 0,
+            "measured_brake_active": false,
+            "measured_brake_count": 0,
+            "measured_brake_stop_distance": 0,
+            "measured_brake_remaining": 0,
+            "pass_through_total": 0,
+            "pass_through_consumed": 0,
+            "segment_pass_through_total": 0,
+            "segment_pass_through_consumed": 0,
+            "pass_through_last_consumed_stamp_s": 0,
+            "pass_through_missed": false,
+            "pass_through_miss_stamp_s": 0,
+            "reference_error": 0.0001555865692,
+            "stop_confirmed": true,
+            "max_speed_cap": 0.3,
+            "max_yaw_rate_cap": 0.4,
+            "max_acceleration_cap": 0.3,
+            "max_yaw_acceleration_cap": 0.6,
+            "max_duration_cap": 30
+          },
+          "last_goal_rejection": "",
+          "accepted": 1,
+          "rejected": 0,
+          "succeeded": 1,
+          "cancelled": 0,
+          "aborted": 0
+        }
+      ],
+      "primitive_transitions": [
+        {
+          "from_index": null,
+          "to_index": 0,
+          "event": {
+            "time_s": 31.85224647296127,
+            "sim_s": 27.932000000000002,
+            "phase": "autonomous_search",
+            "layer": "tracking",
+            "state": "MANEUVER_RUNNING",
+            "reason": "explicit_ground_maneuver_accepted",
+            "goal_id": "26c4851c2f864f3fb61cbd7acbf1fda9",
+            "active": true,
+            "remaining_waypoints": 65,
+            "dist_to_goal": 0,
+            "odometry_stamp_s": 27.92,
+            "yaw_error": 0,
+            "odom_age": 0.005176125,
+            "odometry_paused": false,
+            "odometry_freshness": {
+              "use_sim_time": true,
+              "source_age_s": 0.012,
+              "receipt_ros_age_s": 0.004,
+              "receipt_steady_age_s": 0.005176125,
+              "timeout_s": 0.5,
+              "clock_reversed": false,
+              "paused": false
+            },
+            "last_command": {
+              "linear_x": 0,
+              "angular_z": 0
+            },
+            "position_tolerance": 0.04,
+            "yaw_tolerance": 0.1,
+            "alignment_exit_distance": 0.06,
+            "position_correction_direction": null,
+            "position_correction_law": "latched_bearing_distance",
+            "terminal_position_gain": 2,
+            "terminal_velocity_damping": 0.5,
+            "terminal_velocity_integral_gain": 0,
+            "terminal_velocity_integral_mps": 0,
+            "terminal_linear_limit": 0.1,
+            "rotation_only_hold_active": false,
+            "rotation_only_hold_anchor_xy": null,
+            "preserve_corners": true,
+            "steering_curvature": "signed_geometric",
+            "rotation_hold_yaw_governor": true,
+            "speed": 0.3,
+            "bound_mode": 3,
+            "manual_path": false,
+            "execution_mode": 1,
+            "allow_ground_maneuver": true,
+            "ground_maneuver": {
+              "active": true,
+              "clock": "ros_motion_with_wall_watchdog",
+              "motion_time_s": 27.932,
+              "paused_transport_inhibit": false,
+              "segment_index": 0,
+              "terminal_capture_preparing": false,
+              "terminal_capture_active": false,
+              "terminal_capture_progress": 0,
+              "measured_brake_active": false,
+              "measured_brake_count": 0,
+              "measured_brake_stop_distance": 0,
+              "measured_brake_remaining": 0,
+              "pass_through_total": 0,
+              "pass_through_consumed": 0,
+              "segment_pass_through_total": 0,
+              "segment_pass_through_consumed": 0,
+              "pass_through_last_consumed_stamp_s": 0,
+              "pass_through_missed": false,
+              "pass_through_miss_stamp_s": 0,
+              "reference_error": 0,
+              "stop_confirmed": false,
+              "max_speed_cap": 0.3,
+              "max_yaw_rate_cap": 0.4,
+              "max_acceleration_cap": 0.3,
+              "max_yaw_acceleration_cap": 0.6,
+              "max_duration_cap": 30
+            },
+            "last_goal_rejection": "",
+            "accepted": 1,
+            "rejected": 0,
+            "succeeded": 0,
+            "cancelled": 0,
+            "aborted": 0
+          },
+          "source_observation": {
+            "time_s": 31.845010138989892,
+            "sim_s": 27.926000000000002,
+            "phase": "autonomous_search",
+            "pose": [
+              1.7961660543249764,
+              2.244721789626209e-09,
+              0.4119296230683412,
+              -1.237006012868768e-07
+            ],
+            "stamp_ns": 27920000000,
+            "speed_mps": 0.0,
+            "yaw_rate": 0.0,
+            "body_linear_velocity": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "body_angular_velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "measured_brake_events": [],
+      "stop_source_observation": {
+        "time_s": 35.29874430800555,
+        "sim_s": 31.380000000000003,
+        "phase": "autonomous_search",
+        "pose": [
+          2.446321640472385,
+          -7.779526969411766e-08,
+          0.4119299853604047,
+          -1.2445572149813368e-07
+        ],
+        "stamp_ns": 31380000000,
+        "speed_mps": 0.0,
+        "yaw_rate": 0.0,
+        "body_linear_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body_angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "original_endpoint_error": {
+        "xy_m": 0.00015558614741405127,
+        "xyz_m": 0.01732289548766582,
+        "signed_yaw_rad": -7.551202112568671e-10
+      },
+      "last_observed_primitive_error": {
+        "xy_m": 0.00015558614741049856,
+        "xyz_m": 0.0001555865692197777,
+        "signed_yaw_rad": -7.551202112568671e-10
+      }
+    },
+    {
+      "task_mode": "local",
+      "report": {
+        "task_mode": "local",
+        "original_endpoint": [
+          1.8548916884664624,
+          0.5031892924034946,
+          0.39696211640509205,
+          1.1519742700598712
+        ],
+        "original_route_points": 8,
+        "original_route": [
+          [
+            2.446321640472385,
+            -7.779526969411766e-08,
+            0.3946075591516336,
+            -1.244557214981337e-07
+          ],
+          [
+            2.2469683834836647,
+            -0.016071009357436394,
+            0.3946699979651431,
+            -3.0611512661577684
+          ],
+          [
+            2.0476151264949443,
+            -0.032141940919603096,
+            0.39432139097224383,
+            -3.0611512661577684
+          ],
+          [
+            1.8482618695062238,
+            -0.0482128724817698,
+            0.3948145870740971,
+            -3.0611512661577684
+          ],
+          [
+            1.6005393020967613,
+            -0.06818311268440144,
+            0.3943363387433403,
+            -3.0611512661577684
+          ],
+          [
+            1.681875505963455,
+            0.1145290021391778,
+            0.3951291425739223,
+            1.1519742700598716
+          ],
+          [
+            1.7632117098301487,
+            0.29724111696275707,
+            0.39615679045174756,
+            1.1519742700598703
+          ],
+          [
+            1.8548916884664624,
+            0.5031892924034946,
+            0.39696211640509205,
+            1.1519742700598712
+          ]
+        ],
+        "candidate_rejections": [],
+        "committed": true,
+        "route_semantics": "complete ordered local graph poses with explicit straight crossings",
+        "ordered_route": {
+          "start": [
+            2.446321640472385,
+            -7.779526969411766e-08,
+            0.4119299853604047,
+            -1.2445572149813368e-07
+          ],
+          "fixed_base_z": 0.4119299853604047,
+          "input_points": 8,
+          "max_targets": 16,
+          "height_limit_m": 0.04,
+          "roundoff_tolerance": 1e-08,
+          "zero_motion_root_indices": [],
+          "obligation_rejections": {},
+          "policy": "same-yaw forward-collinear interior points pass; heading stations/turns/repeats stop",
+          "map_validation": "external_native_validation_required",
+          "original_endpoint": [
+            1.8548916884664624,
+            0.5031892924034946,
+            0.39696211640509205,
+            1.1519742700598712
+          ],
+          "max_height_difference_m": 0.01760859438816087,
+          "height_rejection_indices": [],
+          "construction": {
+            "route_source": "complete_graph_route_stopped_anchor_subset",
+            "input_points": 5,
+            "max_targets": 16,
+            "start": [
+              2.446321640472385,
+              -7.779526969411766e-08,
+              0.4119299853604047,
+              -1.2445572149813368e-07
+            ],
+            "fixed_base_z": 0.4119299853604047,
+            "height_limit_m": 0.04,
+            "interior_policy": "retain_ordered_pose_and_stop",
+            "zero_motion_root_indices": [],
+            "original_home_endpoint": [
+              1.8548916884664624,
+              0.5031892924034946,
+              0.39696211640509205,
+              1.1519742700598712
+            ],
+            "reference_home_endpoint": [
+              1.8548916884664624,
+              0.5031892924034946,
+              0.4119299853604047,
+              1.1519742700598712
+            ],
+            "construction_rejections": {},
+            "transport_rejections": {},
+            "map_validation": "caller_and_native_validator_required",
+            "max_height_difference_m": 0.017593646617064418,
+            "height_rejection_indices": [],
+            "target_route_indices": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "targets": [
+              [
+                2.446321640472385,
+                -7.779526969411766e-08,
+                -1.244557214981337e-07
+              ],
+              [
+                2.2469683834836647,
+                -0.016071009357436394,
+                -3.0611512661577684
+              ],
+              [
+                1.6005393020967613,
+                -0.06818311268440144,
+                -3.0611512661577684
+              ],
+              [
+                1.681875505963455,
+                0.1145290021391778,
+                1.1519742700598716
+              ],
+              [
+                1.8548916884664624,
+                0.5031892924034946,
+                1.1519742700598712
+              ]
+            ],
+            "construction_status": "candidate_limit",
+            "examined_combinations": 2,
+            "candidate_durations_s": [
+              28.601688218670876,
+              28.83153068351704
+            ],
+            "candidate_path_lengths_m": [
+              3.5289019427780706,
+              3.5399027361204993
+            ],
+            "reason": "ordered_homing_candidates_ready",
+            "elapsed_s": 0.0043908749939873815,
+            "candidate_count": 2
+          },
+          "reason": "ordered_route_obligations_ready",
+          "elapsed_s": 0.009179457963909954,
+          "anchor_route_indices": [
+            0,
+            1,
+            4,
+            5,
+            7
+          ],
+          "pass_route_indices": [
+            2,
+            3,
+            6
+          ],
+          "candidate_count": 2,
+          "candidate_durations_s": [
+            28.601688218670876,
+            28.83153068351704
+          ]
+        },
+        "construction_status": "candidate_limit",
+        "construction_time_s": 0.009179457963909954,
+        "candidate_count": 2,
+        "start": [
+          2.446321640472385,
+          -7.779526969411766e-08,
+          0.4119299853604047,
+          -1.2445572149813368e-07
+        ],
+        "candidate_index": 0,
+        "reference_duration_s": 28.601688218670876,
+        "approved_duration_s": 30.0,
+        "reference_slack_s": 1.3983117813291237,
+        "reference_duration_semantics": "kinematic_profile_only_not_completion_bound",
+        "control_offset": 0.2159,
+        "primitives": [
+          {
+            "kind": "pivot",
+            "signed_amount": -2.6469779601696886e-23,
+            "start_index": 0,
+            "end_index": 2,
+            "duration": 1.328402037579911e-11,
+            "target_index": 0,
+            "expected_start": [
+              2.446321640472385,
+              -7.779526969411766e-08,
+              -1.2445572149813368e-07
+            ],
+            "expected_end": [
+              2.446321640472385,
+              -7.779526969411766e-08,
+              -1.244557214981337e-07
+            ],
+            "stop_at_end": true
+          },
+          {
+            "kind": "pivot",
+            "signed_amount": -3.088633600584286,
+            "start_index": 2,
+            "end_index": 172,
+            "duration": 8.388250668127379,
+            "target_index": 1,
+            "expected_start": [
+              2.446321640472385,
+              -7.779526969411766e-08,
+              -1.244557214981337e-07
+            ],
+            "expected_end": [
+              2.877818949463639,
+              0.011428384111876988,
+              -3.088633725040001
+            ],
+            "stop_at_end": true
+          },
+          {
+            "kind": "straight",
+            "signed_amount": 0.6313402456119346,
+            "start_index": 172,
+            "end_index": 235,
+            "duration": 3.104467485373158,
+            "target_index": 1,
+            "expected_start": [
+              2.877818949463639,
+              0.011428384111876988,
+              -3.088633725040001
+            ],
+            "expected_end": [
+              2.2473638405622425,
+              -0.021991092087895237,
+              -3.088633725040001
+            ],
+            "stop_at_end": true
+          },
+          {
+            "kind": "pivot",
+            "signed_amount": 0.02748245888223888,
+            "start_index": 235,
+            "end_index": 245,
+            "duration": 0.42803784008922996,
+            "target_index": 1,
+            "expected_start": [
+              2.2473638405622425,
+              -0.021991092087895237,
+              -3.088633725040001
+            ],
+            "expected_end": [
+              2.2469683834836647,
+              -0.016071009357438767,
+              -3.0611512661577622
+            ],
+            "stop_at_end": true
+          },
+          {
+            "kind": "straight",
+            "signed_amount": 0.6485261972934295,
+            "start_index": 245,
+            "end_index": 309,
+            "duration": 3.1617539909781414,
+            "target_index": 2,
+            "expected_start": [
+              2.2469683834836647,
+              -0.016071009357438767,
+              -3.0611512661577622
+            ],
+            "expected_end": [
+              1.6005393020967613,
+              -0.06818311268440792,
+              -3.0611512661577622
+            ],
+            "stop_at_end": true
+          },
+          {
+            "kind": "pivot",
+            "signed_amount": -2.4200583223235936,
+            "start_index": 309,
+            "end_index": 445,
+            "duration": 6.716812472475626,
+            "target_index": 3,
+            "expected_start": [
+              1.6005393020967613,
+              -0.06818311268440792,
+              -3.0611512661577622
+            ],
+            "expected_end": [
+              1.2352247587549314,
+              -0.24070574733367356,
+              0.8019757186982336
+            ],
+            "stop_at_end": true
+          },
+          {
+            "kind": "straight",
+            "signed_amount": 0.5527798989089077,
+            "start_index": 445,
+            "end_index": 502,
+            "duration": 2.8425996630297234,
+            "target_index": 3,
+            "expected_start": [
+              1.2352247587549314,
+              -0.24070574733367356,
+              0.8019757186982336
+            ],
+            "expected_end": [
+              1.6195660204184406,
+              0.1565944052218526,
+              0.8019757186982336
+            ],
+            "stop_at_end": true
+          },
+          {
+            "kind": "pivot",
+            "signed_amount": 0.3499985513616476,
+            "start_index": 502,
+            "end_index": 535,
+            "duration": 1.5416630450707736,
+            "target_index": 3,
+            "expected_start": [
+              1.6195660204184406,
+              0.1565944052218526,
+              0.8019757186982336
+            ],
+            "expected_end": [
+              1.6818755059634538,
+              0.11452900213917287,
+              1.1519742700598807
+            ],
+            "stop_at_end": true
+          },
+          {
+            "kind": "pivot",
+            "signed_amount": -1.3322676295501878e-15,
+            "start_index": 535,
+            "end_index": 537,
+            "duration": 9.42432194506182e-08,
+            "target_index": 4,
+            "expected_start": [
+              1.6818755059634538,
+              0.11452900213917287,
+              1.1519742700598807
+            ],
+            "expected_end": [
+              1.6818755059634534,
+              0.11452900213917298,
+              1.1519742700598794
+            ],
+            "stop_at_end": true
+          },
+          {
+            "kind": "straight",
+            "signed_amount": 0.42543086469631824,
+            "start_index": 537,
+            "end_index": 586,
+            "duration": 2.4181028823210795,
+            "target_index": 4,
+            "expected_start": [
+              1.6818755059634534,
+              0.11452900213917298,
+              1.1519742700598794
+            ],
+            "expected_end": [
+              1.8548916884664572,
+              0.5031892924034914,
+              1.1519742700598794
+            ],
+            "stop_at_end": true
+          },
+          {
+            "kind": "pivot",
+            "signed_amount": 8.881784197001252e-16,
+            "start_index": 586,
+            "end_index": 588,
+            "duration": 7.694926296153426e-08,
+            "target_index": 4,
+            "expected_start": [
+              1.8548916884664572,
+              0.5031892924034914,
+              1.1519742700598794
+            ],
+            "expected_end": [
+              1.8548916884664572,
+              0.5031892924034914,
+              1.1519742700598803
+            ],
+            "stop_at_end": true
+          }
+        ],
+        "base_arc_length_m": 3.5289019427780706,
+        "reference_points": 589,
+        "directions": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "route_obligations": {
+          "pass_through_distances": [
+            [],
+            [],
+            [],
+            [],
+            [
+              0.19999998978321618,
+              0.3999999795664325
+            ],
+            [],
+            [],
+            [],
+            [],
+            [
+              0.1999982373991111
+            ],
+            []
+          ],
+          "points": [
+            {
+              "original_index": 0,
+              "primitive_index": 0,
+              "progress": 2.6469779601696886e-23,
+              "stop": true,
+              "at_start": false,
+              "zero_motion": false,
+              "original_pose": [
+                2.446321640472385,
+                -7.779526969411766e-08,
+                0.3946075591516336,
+                -1.244557214981337e-07
+              ],
+              "reference_pose": [
+                2.446321640472385,
+                -7.779526969411766e-08,
+                0.4119299853604047,
+                -1.244557214981337e-07
+              ],
+              "base_path_length": 5.714825416006358e-24
+            },
+            {
+              "original_index": 1,
+              "primitive_index": 3,
+              "progress": 0.02748245888223888,
+              "stop": true,
+              "at_start": false,
+              "zero_motion": false,
+              "original_pose": [
+                2.2469683834836647,
+                -0.016071009357436394,
+                0.3946699979651431,
+                -3.0611512661577684
+              ],
+              "reference_pose": [
+                2.2469683834836647,
+                -0.016071009357438767,
+                0.4119299853604047,
+                -3.0611512661577622
+              ],
+              "base_path_length": 1.3041097028507584
+            },
+            {
+              "original_index": 2,
+              "primitive_index": 4,
+              "progress": 0.19999998978321618,
+              "stop": false,
+              "at_start": false,
+              "zero_motion": false,
+              "original_pose": [
+                2.0476151264949443,
+                -0.032141940919603096,
+                0.39432139097224383,
+                -3.0611512661577684
+              ],
+              "reference_pose": [
+                2.0476151264949447,
+                -0.03214194091960672,
+                0.4119299853604047,
+                -3.0611512661577622
+              ],
+              "base_path_length": 1.5041096926339745
+            },
+            {
+              "original_index": 3,
+              "primitive_index": 4,
+              "progress": 0.3999999795664325,
+              "stop": false,
+              "at_start": false,
+              "zero_motion": false,
+              "original_pose": [
+                1.8482618695062238,
+                -0.0482128724817698,
+                0.3948145870740971,
+                -3.0611512661577684
+              ],
+              "reference_pose": [
+                1.8482618695062243,
+                -0.04821287248177468,
+                0.4119299853604047,
+                -3.0611512661577622
+              ],
+              "base_path_length": 1.704109682417191
+            },
+            {
+              "original_index": 4,
+              "primitive_index": 4,
+              "progress": 0.6485261972934295,
+              "stop": true,
+              "at_start": false,
+              "zero_motion": false,
+              "original_pose": [
+                1.6005393020967613,
+                -0.06818311268440144,
+                0.3943363387433403,
+                -3.0611512661577684
+              ],
+              "reference_pose": [
+                1.6005393020967613,
+                -0.06818311268440792,
+                0.4119299853604047,
+                -3.0611512661577622
+              ],
+              "base_path_length": 1.9526359001441866
+            },
+            {
+              "original_index": 5,
+              "primitive_index": 7,
+              "progress": 0.3499985513616476,
+              "stop": true,
+              "at_start": false,
+              "zero_motion": false,
+              "original_pose": [
+                1.681875505963455,
+                0.1145290021391778,
+                0.3951291425739223,
+                1.1519742700598716
+              ],
+              "reference_pose": [
+                1.6818755059634538,
+                0.11452900213917287,
+                0.4119299853604047,
+                1.1519742700598807
+              ],
+              "base_path_length": 3.103471078081753
+            },
+            {
+              "original_index": 6,
+              "primitive_index": 9,
+              "progress": 0.1999982373991111,
+              "stop": false,
+              "at_start": false,
+              "zero_motion": false,
+              "original_pose": [
+                1.7632117098301487,
+                0.29724111696275707,
+                0.39615679045174756,
+                1.1519742700598703
+              ],
+              "reference_pose": [
+                1.7632117098301476,
+                0.29724111696275757,
+                0.4119299853604047,
+                1.1519742700598794
+              ],
+              "base_path_length": 3.303469315480864
+            },
+            {
+              "original_index": 7,
+              "primitive_index": 10,
+              "progress": 8.881784197001252e-16,
+              "stop": true,
+              "at_start": false,
+              "zero_motion": false,
+              "original_pose": [
+                1.8548916884664624,
+                0.5031892924034946,
+                0.39696211640509205,
+                1.1519742700598712
+              ],
+              "reference_pose": [
+                1.8548916884664572,
+                0.5031892924034914,
+                0.4119299853604047,
+                1.1519742700598803
+              ],
+              "base_path_length": 3.5289019427780706
+            }
+          ]
+        },
+        "validated_revision": 31
+      },
+      "report_association": {
+        "method": "latest_preceding_committed_control_receipt",
+        "time_s": 38.490495142992586
+      },
+      "execution_outcome": {
+        "time_s": 68.81436773901805,
+        "sim_s": 64.82000000000001,
+        "phase": "automatic_exploration",
+        "outcome": {
+          "goal_id": [
+            100,
+            112,
+            77,
+            95,
+            60,
+            99,
+            72,
+            40,
+            137,
+            191,
+            237,
+            89,
+            141,
+            68,
+            245,
+            112
+          ],
+          "generation": 0,
+          "action_status": 6,
+          "success": false,
+          "reason": "ground_maneuver_timeout",
+          "failure_map_revision": null,
+          "validated_revision": 61,
+          "dispatched": true,
+          "stop_confirmed": true,
+          "confirmation": "action_terminal_and_stationary_odometry",
+          "stop_stamp_s": 64.8,
+          "finished_ros_s": 64.818,
+          "output_type": "kAction",
+          "output_goal_id": [
+            3,
+            61,
+            187,
+            177,
+            183,
+            56,
+            64,
+            69,
+            138,
+            40,
+            170,
+            82,
+            245,
+            188,
+            6,
+            156
+          ],
+          "output_status": 5
+        }
+      },
+      "tracking_goal_id": "033dbbb1b73840458a28aa52f5bc069c",
+      "tracking_events": [
+        {
+          "time_s": 38.50656726799207,
+          "sim_s": 34.574000000000005,
+          "phase": "automatic_exploration",
+          "layer": "tracking",
+          "state": "MANEUVER_RUNNING",
+          "reason": "explicit_ground_maneuver_accepted",
+          "goal_id": "033dbbb1b73840458a28aa52f5bc069c",
+          "active": true,
+          "remaining_waypoints": 589,
+          "dist_to_goal": 0.0001555861474,
+          "odometry_stamp_s": 34.56,
+          "yaw_error": 7.551202113e-10,
+          "odom_age": 0.012228375,
+          "odometry_paused": false,
+          "odometry_freshness": {
+            "use_sim_time": true,
+            "source_age_s": 0.014,
+            "receipt_ros_age_s": 0.012,
+            "receipt_steady_age_s": 0.012228375,
+            "timeout_s": 0.5,
+            "clock_reversed": false,
+            "paused": false
+          },
+          "last_command": {
+            "linear_x": 0,
+            "angular_z": 0
+          },
+          "position_tolerance": 0.04,
+          "yaw_tolerance": 0.1,
+          "alignment_exit_distance": 0.06,
+          "position_correction_direction": null,
+          "position_correction_law": "latched_bearing_distance",
+          "terminal_position_gain": 2,
+          "terminal_velocity_damping": 0.5,
+          "terminal_velocity_integral_gain": 0,
+          "terminal_velocity_integral_mps": 0,
+          "terminal_linear_limit": 0.1,
+          "rotation_only_hold_active": false,
+          "rotation_only_hold_anchor_xy": null,
+          "preserve_corners": true,
+          "steering_curvature": "signed_geometric",
+          "rotation_hold_yaw_governor": true,
+          "speed": 0.3,
+          "bound_mode": 3,
+          "manual_path": false,
+          "execution_mode": 1,
+          "allow_ground_maneuver": true,
+          "ground_maneuver": {
+            "active": true,
+            "clock": "ros_motion_with_wall_watchdog",
+            "motion_time_s": 34.574,
+            "paused_transport_inhibit": false,
+            "segment_index": 0,
+            "terminal_capture_preparing": false,
+            "terminal_capture_active": false,
+            "terminal_capture_progress": 0,
+            "measured_brake_active": false,
+            "measured_brake_count": 0,
+            "measured_brake_stop_distance": 0,
+            "measured_brake_remaining": 0,
+            "pass_through_total": 3,
+            "pass_through_consumed": 0,
+            "segment_pass_through_total": 0,
+            "segment_pass_through_consumed": 0,
+            "pass_through_last_consumed_stamp_s": 0,
+            "pass_through_missed": false,
+            "pass_through_miss_stamp_s": 0,
+            "reference_error": 0,
+            "stop_confirmed": false,
+            "max_speed_cap": 0.3,
+            "max_yaw_rate_cap": 0.4,
+            "max_acceleration_cap": 0.3,
+            "max_yaw_acceleration_cap": 0.6,
+            "max_duration_cap": 30
+          },
+          "last_goal_rejection": "",
+          "accepted": 2,
+          "rejected": 0,
+          "succeeded": 1,
+          "cancelled": 0,
+          "aborted": 0
+        },
+        {
+          "time_s": 38.54516060097376,
+          "sim_s": 34.612,
+          "phase": "automatic_exploration",
+          "layer": "tracking",
+          "state": "MANEUVER_SETTLING",
+          "reason": "waiting_for_observed_stop",
+          "goal_id": "033dbbb1b73840458a28aa52f5bc069c",
+          "active": true,
+          "remaining_waypoints": 589,
+          "dist_to_goal": 0.7765236187,
+          "odometry_stamp_s": 34.6,
+          "yaw_error": 1.151974395,
+          "odom_age": 0.0068,
+          "odometry_paused": false,
+          "odometry_freshness": {
+            "use_sim_time": true,
+            "source_age_s": 0.012,
+            "receipt_ros_age_s": 0.006,
+            "receipt_steady_age_s": 0.0068,
+            "timeout_s": 0.5,
+            "clock_reversed": false,
+            "paused": false
+          },
+          "last_command": {
+            "linear_x": 0,
+            "angular_z": 0
+          },
+          "position_tolerance": 0.04,
+          "yaw_tolerance": 0.1,
+          "alignment_exit_distance": 0.06,
+          "position_correction_direction": null,
+          "position_correction_law": "latched_bearing_distance",
+          "terminal_position_gain": 2,
+          "terminal_velocity_damping": 0.5,
+          "terminal_velocity_integral_gain": 0,
+          "terminal_velocity_integral_mps": 0,
+          "terminal_linear_limit": 0.1,
+          "rotation_only_hold_active": false,
+          "rotation_only_hold_anchor_xy": null,
+          "preserve_corners": true,
+          "steering_curvature": "signed_geometric",
+          "rotation_hold_yaw_governor": true,
+          "speed": 0.3,
+          "bound_mode": 3,
+          "manual_path": false,
+          "execution_mode": 1,
+          "allow_ground_maneuver": true,
+          "ground_maneuver": {
+            "active": true,
+            "clock": "ros_motion_with_wall_watchdog",
+            "motion_time_s": 34.612,
+            "paused_transport_inhibit": false,
+            "segment_index": 0,
+            "terminal_capture_preparing": false,
+            "terminal_capture_active": false,
+            "terminal_capture_progress": 0,
+            "measured_brake_active": false,
+            "measured_brake_count": 0,
+            "measured_brake_stop_distance": 0,
+            "measured_brake_remaining": 0,
+            "pass_through_total": 3,
+            "pass_through_consumed": 0,
+            "segment_pass_through_total": 0,
+            "segment_pass_through_consumed": 0,
+            "pass_through_last_consumed_stamp_s": 0,
+            "pass_through_missed": false,
+            "pass_through_miss_stamp_s": 0,
+            "reference_error": 0,
+            "stop_confirmed": false,
+            "max_speed_cap": 0.3,
+            "max_yaw_rate_cap": 0.4,
+            "max_acceleration_cap": 0.3,
+            "max_yaw_acceleration_cap": 0.6,
+            "max_duration_cap": 30
+          },
+          "last_goal_rejection": "",
+          "accepted": 2,
+          "rejected": 0,
+          "succeeded": 1,
+          "cancelled": 0,
+          "aborted": 0
+        },
+        {
+          "time_s": 38.64315043401439,
+          "sim_s": 34.71,
+          "phase": "automatic_exploration",
+          "layer": "tracking",
+          "state": "MANEUVER_RUNNING",
+          "reason": "tracking_planned_primitive",
+          "goal_id": "033dbbb1b73840458a28aa52f5bc069c",
+          "active": true,
+          "remaining_waypoints": 587,
+          "dist_to_goal": 0.7765236187,
+          "odometry_stamp_s": 34.7,
+          "yaw_error": 1.151974395,
+          "odom_age": 0.008798166,
+          "odometry_paused": false,
+          "odometry_freshness": {
+            "use_sim_time": true,
+            "source_age_s": 0.01,
+            "receipt_ros_age_s": 0.008,
+            "receipt_steady_age_s": 0.008798166,
+            "timeout_s": 0.5,
+            "clock_reversed": false,
+            "paused": false
+          },
+          "last_command": {
+            "linear_x": 0,
+            "angular_z": 0
+          },
+          "position_tolerance": 0.04,
+          "yaw_tolerance": 0.1,
+          "alignment_exit_distance": 0.06,
+          "position_correction_direction": null,
+          "position_correction_law": "latched_bearing_distance",
+          "terminal_position_gain": 2,
+          "terminal_velocity_damping": 0.5,
+          "terminal_velocity_integral_gain": 0,
+          "terminal_velocity_integral_mps": 0,
+          "terminal_linear_limit": 0.1,
+          "rotation_only_hold_active": false,
+          "rotation_only_hold_anchor_xy": null,
+          "preserve_corners": true,
+          "steering_curvature": "signed_geometric",
+          "rotation_hold_yaw_governor": true,
+          "speed": 0.3,
+          "bound_mode": 3,
+          "manual_path": false,
+          "execution_mode": 1,
+          "allow_ground_maneuver": true,
+          "ground_maneuver": {
+            "active": true,
+            "clock": "ros_motion_with_wall_watchdog",
+            "motion_time_s": 34.71,
+            "paused_transport_inhibit": false,
+            "segment_index": 1,
+            "terminal_capture_preparing": false,
+            "terminal_capture_active": false,
+            "terminal_capture_progress": 0,
+            "measured_brake_active": false,
+            "measured_brake_count": 0,
+            "measured_brake_stop_distance": 0,
+            "measured_brake_remaining": 0,
+            "pass_through_total": 3,
+            "pass_through_consumed": 0,
+            "segment_pass_through_total": 0,
+            "segment_pass_through_consumed": 0,
+            "pass_through_last_consumed_stamp_s": 0,
+            "pass_through_missed": false,
+            "pass_through_miss_stamp_s": 0,
+            "reference_error": 0,
+            "stop_confirmed": false,
+            "max_speed_cap": 0.3,
+            "max_yaw_rate_cap": 0.4,
+            "max_acceleration_cap": 0.3,
+            "max_yaw_acceleration_cap": 0.6,
+            "max_duration_cap": 30
+          },
+          "last_goal_rejection": "",
+          "accepted": 2,
+          "rejected": 0,
+          "succeeded": 1,
+          "cancelled": 0,
+          "aborted": 0
+        },
+        {
+          "time_s": 46.0941991879954,
+          "sim_s": 42.148,
+          "phase": "automatic_exploration",
+          "layer": "tracking",
+          "state": "MANEUVER_RUNNING",
+          "reason": "braking_measured_pivot_speed",
+          "goal_id": "033dbbb1b73840458a28aa52f5bc069c",
+          "active": true,
+          "remaining_waypoints": 587,
+          "dist_to_goal": 1.101493732,
+          "odometry_stamp_s": 42.14,
+          "yaw_error": -2.191305854,
+          "odom_age": 0.006574209,
+          "odometry_paused": false,
+          "odometry_freshness": {
+            "use_sim_time": true,
+            "source_age_s": 0.008,
+            "receipt_ros_age_s": 0.006,
+            "receipt_steady_age_s": 0.006574209,
+            "timeout_s": 0.5,
+            "clock_reversed": false,
+            "paused": false
+          },
+          "last_command": {
+            "linear_x": 0,
+            "angular_z": -0.37
+          },
+          "position_tolerance": 0.04,
+          "yaw_tolerance": 0.1,
+          "alignment_exit_distance": 0.06,
+          "position_correction_direction": null,
+          "position_correction_law": "latched_bearing_distance",
+          "terminal_position_gain": 2,
+          "terminal_velocity_damping": 0.5,
+          "terminal_velocity_integral_gain": 0,
+          "terminal_velocity_integral_mps": 0,
+          "terminal_linear_limit": 0.1,
+          "rotation_only_hold_active": false,
+          "rotation_only_hold_anchor_xy": null,
+          "preserve_corners": true,
+          "steering_curvature": "signed_geometric",
+          "rotation_hold_yaw_governor": true,
+          "speed": 0.3,
+          "bound_mode": 3,
+          "manual_path": false,
+          "execution_mode": 1,
+          "allow_ground_maneuver": true,
+          "ground_maneuver": {
+            "active": true,
+            "clock": "ros_motion_with_wall_watchdog",
+            "motion_time_s": 42.148,
+            "paused_transport_inhibit": false,
+            "segment_index": 1,
+            "terminal_capture_preparing": false,
+            "terminal_capture_active": false,
+            "terminal_capture_progress": 0,
+            "measured_brake_active": true,
+            "measured_brake_count": 1,
+            "measured_brake_stop_distance": 0.1532192345,
+            "measured_brake_remaining": 0.1487285416,
+            "pass_through_total": 3,
+            "pass_through_consumed": 0,
+            "segment_pass_through_total": 0,
+            "segment_pass_through_consumed": 0,
+            "pass_through_last_consumed_stamp_s": 0,
+            "pass_through_missed": false,
+            "pass_through_miss_stamp_s": 0,
+            "reference_error": 0.02206640557,
+            "stop_confirmed": false,
+            "max_speed_cap": 0.3,
+            "max_yaw_rate_cap": 0.4,
+            "max_acceleration_cap": 0.3,
+            "max_yaw_acceleration_cap": 0.6,
+            "max_duration_cap": 30
+          },
+          "last_goal_rejection": "",
+          "accepted": 2,
+          "rejected": 0,
+          "succeeded": 1,
+          "cancelled": 0,
+          "aborted": 0
+        },
+        {
+          "time_s": 46.89357835496776,
+          "sim_s": 42.948,
+          "phase": "automatic_exploration",
+          "layer": "tracking",
+          "state": "MANEUVER_RUNNING",
+          "reason": "measured_pivot_stop_observed",
+          "goal_id": "033dbbb1b73840458a28aa52f5bc069c",
+          "active": true,
+          "remaining_waypoints": 587,
+          "dist_to_goal": 1.117374068,
+          "odometry_stamp_s": 42.94,
+          "yaw_error": -2.052984403,
+          "odom_age": 0.0065075,
+          "odometry_paused": false,
+          "odometry_freshness": {
+            "use_sim_time": true,
+            "source_age_s": 0.008,
+            "receipt_ros_age_s": 0.006,
+            "receipt_steady_age_s": 0.0065075,
+            "timeout_s": 0.5,
+            "clock_reversed": false,
+            "paused": false
+          },
+          "last_command": {
+            "linear_x": 0,
+            "angular_z": 0
+          },
+          "position_tolerance": 0.04,
+          "yaw_tolerance": 0.1,
+          "alignment_exit_distance": 0.06,
+          "position_correction_direction": null,
+          "position_correction_law": "latched_bearing_distance",
+          "terminal_position_gain": 2,
+          "terminal_velocity_damping": 0.5,
+          "terminal_velocity_integral_gain": 0,
+          "terminal_velocity_integral_mps": 0,
+          "terminal_linear_limit": 0.1,
+          "rotation_only_hold_active": false,
+          "rotation_only_hold_anchor_xy": null,
+          "preserve_corners": true,
+          "steering_curvature": "signed_geometric",
+          "rotation_hold_yaw_governor": true,
+          "speed": 0.3,
+          "bound_mode": 3,
+          "manual_path": false,
+          "execution_mode": 1,
+          "allow_ground_maneuver": true,
+          "ground_maneuver": {
+            "active": true,
+            "clock": "ros_motion_with_wall_watchdog",
+            "motion_time_s": 42.948,
+            "paused_transport_inhibit": false,
+            "segment_index": 1,
+            "terminal_capture_preparing": false,
+            "terminal_capture_active": false,
+            "terminal_capture_progress": 0,
+            "measured_brake_active": false,
+            "measured_brake_count": 1,
+            "measured_brake_stop_distance": 0.1532192345,
+            "measured_brake_remaining": 0.1487285416,
+            "pass_through_total": 3,
+            "pass_through_consumed": 0,
+            "segment_pass_through_total": 0,
+            "segment_pass_through_consumed": 0,
+            "pass_through_last_consumed_stamp_s": 0,
+            "pass_through_missed": false,
+            "pass_through_miss_stamp_s": 0,
+            "reference_error": 0.02202423333,
+            "stop_confirmed": false,
+            "max_speed_cap": 0.3,
+            "max_yaw_rate_cap": 0.4,
+            "max_acceleration_cap": 0.3,
+            "max_yaw_acceleration_cap": 0.6,
+            "max_duration_cap": 30
+          },
+          "last_goal_rejection": "",
+          "accepted": 2,
+          "rejected": 0,
+          "succeeded": 1,
+          "cancelled": 0,
+          "aborted": 0
+        },
+        {
+          "time_s": 46.94365018798271,
+          "sim_s": 42.998000000000005,
+          "phase": "automatic_exploration",
+          "layer": "tracking",
+          "state": "MANEUVER_RUNNING",
+          "reason": "tracking_planned_primitive",
+          "goal_id": "033dbbb1b73840458a28aa52f5bc069c",
+          "active": true,
+          "remaining_waypoints": 587,
+          "dist_to_goal": 1.117374068,
+          "odometry_stamp_s": 42.98,
+          "yaw_error": -2.052984403,
+          "odom_age": 0.0182425,
+          "odometry_paused": false,
+          "odometry_freshness": {
+            "use_sim_time": true,
+            "source_age_s": 0.018,
+            "receipt_ros_age_s": 0.018,
+            "receipt_steady_age_s": 0.0182425,
+            "timeout_s": 0.5,
+            "clock_reversed": false,
+            "paused": false
+          },
+          "last_command": {
+            "linear_x": -0.01119236807,
+            "angular_z": -0.03
+          },
+          "position_tolerance": 0.04,
+          "yaw_tolerance": 0.1,
+          "alignment_exit_distance": 0.06,
+          "position_correction_direction": null,
+          "position_correction_law": "latched_bearing_distance",
+          "terminal_position_gain": 2,
+          "terminal_velocity_damping": 0.5,
+          "terminal_velocity_integral_gain": 0,
+          "terminal_velocity_integral_mps": 0,
+          "terminal_linear_limit": 0.1,
+          "rotation_only_hold_active": false,
+          "rotation_only_hold_anchor_xy": null,
+          "preserve_corners": true,
+          "steering_curvature": "signed_geometric",
+          "rotation_hold_yaw_governor": true,
+          "speed": 0.3,
+          "bound_mode": 3,
+          "manual_path": false,
+          "execution_mode": 1,
+          "allow_ground_maneuver": true,
+          "ground_maneuver": {
+            "active": true,
+            "clock": "ros_motion_with_wall_watchdog",
+            "motion_time_s": 42.998,
+            "paused_transport_inhibit": false,
+            "segment_index": 1,
+            "terminal_capture_preparing": false,
+            "terminal_capture_active": false,
+            "terminal_capture_progress": 0,
+            "measured_brake_active": false,
+            "measured_brake_count": 1,
+            "measured_brake_stop_distance": 0.1532192345,
+            "measured_brake_remaining": 0.1487285416,
+            "pass_through_total": 3,
+            "pass_through_consumed": 0,
+            "segment_pass_through_total": 0,
+            "segment_pass_through_consumed": 0,
+            "pass_through_last_consumed_stamp_s": 0,
+            "pass_through_missed": false,
+            "pass_through_miss_stamp_s": 0,
+            "reference_error": 0.02202423333,
+            "stop_confirmed": false,
+            "max_speed_cap": 0.3,
+            "max_yaw_rate_cap": 0.4,
+            "max_acceleration_cap": 0.3,
+            "max_yaw_acceleration_cap": 0.6,
+            "max_duration_cap": 30
+          },
+          "last_goal_rejection": "",
+          "accepted": 2,
+          "rejected": 0,
+          "succeeded": 1,
+          "cancelled": 0,
+          "aborted": 0
+        },
+        {
+          "time_s": 68.59408803097904,
+          "sim_s": 64.60000000000001,
+          "phase": "automatic_exploration",
+          "layer": "tracking",
+          "state": "MANEUVER_BRAKING",
+          "reason": "cancelled",
+          "goal_id": "033dbbb1b73840458a28aa52f5bc069c",
+          "active": true,
+          "remaining_waypoints": 587,
+          "dist_to_goal": 1.125153441,
+          "odometry_stamp_s": 64.58,
+          "yaw_error": -2.042577485,
+          "odom_age": 0.017822041,
+          "odometry_paused": false,
+          "odometry_freshness": {
+            "use_sim_time": true,
+            "source_age_s": 0.02,
+            "receipt_ros_age_s": 0.018,
+            "receipt_steady_age_s": 0.017822041,
+            "timeout_s": 0.5,
+            "clock_reversed": false,
+            "paused": false
+          },
+          "last_command": {
+            "linear_x": 0,
+            "angular_z": 0
+          },
+          "position_tolerance": 0.04,
+          "yaw_tolerance": 0.1,
+          "alignment_exit_distance": 0.06,
+          "position_correction_direction": null,
+          "position_correction_law": "latched_bearing_distance",
+          "terminal_position_gain": 2,
+          "terminal_velocity_damping": 0.5,
+          "terminal_velocity_integral_gain": 0,
+          "terminal_velocity_integral_mps": 0,
+          "terminal_linear_limit": 0.1,
+          "rotation_only_hold_active": false,
+          "rotation_only_hold_anchor_xy": null,
+          "preserve_corners": true,
+          "steering_curvature": "signed_geometric",
+          "rotation_hold_yaw_governor": true,
+          "speed": 0.3,
+          "bound_mode": 3,
+          "manual_path": false,
+          "execution_mode": 1,
+          "allow_ground_maneuver": true,
+          "ground_maneuver": {
+            "active": true,
+            "clock": "ros_motion_with_wall_watchdog",
+            "motion_time_s": 64.6,
+            "paused_transport_inhibit": false,
+            "segment_index": 1,
+            "terminal_capture_preparing": false,
+            "terminal_capture_active": false,
+            "terminal_capture_progress": 0,
+            "measured_brake_active": false,
+            "measured_brake_count": 1,
+            "measured_brake_stop_distance": 0.1532192345,
+            "measured_brake_remaining": 0.1487285416,
+            "pass_through_total": 3,
+            "pass_through_consumed": 0,
+            "segment_pass_through_total": 0,
+            "segment_pass_through_consumed": 0,
+            "pass_through_last_consumed_stamp_s": 0,
+            "pass_through_missed": false,
+            "pass_through_miss_stamp_s": 0,
+            "reference_error": 0.02079052862,
+            "stop_confirmed": false,
+            "max_speed_cap": 0.3,
+            "max_yaw_rate_cap": 0.4,
+            "max_acceleration_cap": 0.3,
+            "max_yaw_acceleration_cap": 0.6,
+            "max_duration_cap": 30
+          },
+          "last_goal_rejection": "",
+          "accepted": 2,
+          "rejected": 0,
+          "succeeded": 1,
+          "cancelled": 0,
+          "aborted": 0
+        },
+        {
+          "time_s": 68.69300948898308,
+          "sim_s": 64.69800000000001,
+          "phase": "automatic_exploration",
+          "layer": "tracking",
+          "state": "CANCELED",
+          "reason": "cancelled",
+          "goal_id": "033dbbb1b73840458a28aa52f5bc069c",
+          "active": false,
+          "remaining_waypoints": 587,
+          "dist_to_goal": 1.125153441,
+          "odometry_stamp_s": 64.68,
+          "yaw_error": -2.042577485,
+          "odom_age": 0.018162958,
+          "odometry_paused": false,
+          "odometry_freshness": {
+            "use_sim_time": true,
+            "source_age_s": 0.018,
+            "receipt_ros_age_s": 0.018,
+            "receipt_steady_age_s": 0.018162958,
+            "timeout_s": 0.5,
+            "clock_reversed": false,
+            "paused": false
+          },
+          "last_command": {
+            "linear_x": 0,
+            "angular_z": 0
+          },
+          "position_tolerance": 0.04,
+          "yaw_tolerance": 0.1,
+          "alignment_exit_distance": 0.06,
+          "position_correction_direction": null,
+          "position_correction_law": "latched_bearing_distance",
+          "terminal_position_gain": 2,
+          "terminal_velocity_damping": 0.5,
+          "terminal_velocity_integral_gain": 0,
+          "terminal_velocity_integral_mps": 0,
+          "terminal_linear_limit": 0.1,
+          "rotation_only_hold_active": false,
+          "rotation_only_hold_anchor_xy": null,
+          "preserve_corners": true,
+          "steering_curvature": "signed_geometric",
+          "rotation_hold_yaw_governor": true,
+          "speed": 0.3,
+          "bound_mode": 3,
+          "manual_path": false,
+          "execution_mode": 1,
+          "allow_ground_maneuver": true,
+          "ground_maneuver": {
+            "active": false,
+            "clock": "ros_motion_with_wall_watchdog",
+            "motion_time_s": 64.698,
+            "paused_transport_inhibit": false,
+            "segment_index": 1,
+            "terminal_capture_preparing": false,
+            "terminal_capture_active": false,
+            "terminal_capture_progress": 0,
+            "measured_brake_active": false,
+            "measured_brake_count": 1,
+            "measured_brake_stop_distance": 0.1532192345,
+            "measured_brake_remaining": 0.1487285416,
+            "pass_through_total": 3,
+            "pass_through_consumed": 0,
+            "segment_pass_through_total": 0,
+            "segment_pass_through_consumed": 0,
+            "pass_through_last_consumed_stamp_s": 0,
+            "pass_through_missed": false,
+            "pass_through_miss_stamp_s": 0,
+            "reference_error": 0.02079052862,
+            "stop_confirmed": true,
+            "max_speed_cap": 0.3,
+            "max_yaw_rate_cap": 0.4,
+            "max_acceleration_cap": 0.3,
+            "max_yaw_acceleration_cap": 0.6,
+            "max_duration_cap": 30
+          },
+          "last_goal_rejection": "",
+          "accepted": 2,
+          "rejected": 0,
+          "succeeded": 1,
+          "cancelled": 1,
+          "aborted": 0
+        }
+      ],
+      "primitive_transitions": [
+        {
+          "from_index": null,
+          "to_index": 0,
+          "event": {
+            "time_s": 38.50656726799207,
+            "sim_s": 34.574000000000005,
+            "phase": "automatic_exploration",
+            "layer": "tracking",
+            "state": "MANEUVER_RUNNING",
+            "reason": "explicit_ground_maneuver_accepted",
+            "goal_id": "033dbbb1b73840458a28aa52f5bc069c",
+            "active": true,
+            "remaining_waypoints": 589,
+            "dist_to_goal": 0.0001555861474,
+            "odometry_stamp_s": 34.56,
+            "yaw_error": 7.551202113e-10,
+            "odom_age": 0.012228375,
+            "odometry_paused": false,
+            "odometry_freshness": {
+              "use_sim_time": true,
+              "source_age_s": 0.014,
+              "receipt_ros_age_s": 0.012,
+              "receipt_steady_age_s": 0.012228375,
+              "timeout_s": 0.5,
+              "clock_reversed": false,
+              "paused": false
+            },
+            "last_command": {
+              "linear_x": 0,
+              "angular_z": 0
+            },
+            "position_tolerance": 0.04,
+            "yaw_tolerance": 0.1,
+            "alignment_exit_distance": 0.06,
+            "position_correction_direction": null,
+            "position_correction_law": "latched_bearing_distance",
+            "terminal_position_gain": 2,
+            "terminal_velocity_damping": 0.5,
+            "terminal_velocity_integral_gain": 0,
+            "terminal_velocity_integral_mps": 0,
+            "terminal_linear_limit": 0.1,
+            "rotation_only_hold_active": false,
+            "rotation_only_hold_anchor_xy": null,
+            "preserve_corners": true,
+            "steering_curvature": "signed_geometric",
+            "rotation_hold_yaw_governor": true,
+            "speed": 0.3,
+            "bound_mode": 3,
+            "manual_path": false,
+            "execution_mode": 1,
+            "allow_ground_maneuver": true,
+            "ground_maneuver": {
+              "active": true,
+              "clock": "ros_motion_with_wall_watchdog",
+              "motion_time_s": 34.574,
+              "paused_transport_inhibit": false,
+              "segment_index": 0,
+              "terminal_capture_preparing": false,
+              "terminal_capture_active": false,
+              "terminal_capture_progress": 0,
+              "measured_brake_active": false,
+              "measured_brake_count": 0,
+              "measured_brake_stop_distance": 0,
+              "measured_brake_remaining": 0,
+              "pass_through_total": 3,
+              "pass_through_consumed": 0,
+              "segment_pass_through_total": 0,
+              "segment_pass_through_consumed": 0,
+              "pass_through_last_consumed_stamp_s": 0,
+              "pass_through_missed": false,
+              "pass_through_miss_stamp_s": 0,
+              "reference_error": 0,
+              "stop_confirmed": false,
+              "max_speed_cap": 0.3,
+              "max_yaw_rate_cap": 0.4,
+              "max_acceleration_cap": 0.3,
+              "max_yaw_acceleration_cap": 0.6,
+              "max_duration_cap": 30
+            },
+            "last_goal_rejection": "",
+            "accepted": 2,
+            "rejected": 0,
+            "succeeded": 1,
+            "cancelled": 0,
+            "aborted": 0
+          },
+          "source_observation": {
+            "time_s": 38.49366039299639,
+            "sim_s": 34.56,
+            "phase": "automatic_exploration",
+            "pose": [
+              2.446321640472385,
+              -7.779526969411766e-08,
+              0.4119299853604047,
+              -1.2445572149813368e-07
+            ],
+            "stamp_ns": 34560000000,
+            "speed_mps": 0.0,
+            "yaw_rate": 0.0,
+            "body_linear_velocity": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "body_angular_velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "from_index": 0,
+          "to_index": 1,
+          "event": {
+            "time_s": 38.64315043401439,
+            "sim_s": 34.71,
+            "phase": "automatic_exploration",
+            "layer": "tracking",
+            "state": "MANEUVER_RUNNING",
+            "reason": "tracking_planned_primitive",
+            "goal_id": "033dbbb1b73840458a28aa52f5bc069c",
+            "active": true,
+            "remaining_waypoints": 587,
+            "dist_to_goal": 0.7765236187,
+            "odometry_stamp_s": 34.7,
+            "yaw_error": 1.151974395,
+            "odom_age": 0.008798166,
+            "odometry_paused": false,
+            "odometry_freshness": {
+              "use_sim_time": true,
+              "source_age_s": 0.01,
+              "receipt_ros_age_s": 0.008,
+              "receipt_steady_age_s": 0.008798166,
+              "timeout_s": 0.5,
+              "clock_reversed": false,
+              "paused": false
+            },
+            "last_command": {
+              "linear_x": 0,
+              "angular_z": 0
+            },
+            "position_tolerance": 0.04,
+            "yaw_tolerance": 0.1,
+            "alignment_exit_distance": 0.06,
+            "position_correction_direction": null,
+            "position_correction_law": "latched_bearing_distance",
+            "terminal_position_gain": 2,
+            "terminal_velocity_damping": 0.5,
+            "terminal_velocity_integral_gain": 0,
+            "terminal_velocity_integral_mps": 0,
+            "terminal_linear_limit": 0.1,
+            "rotation_only_hold_active": false,
+            "rotation_only_hold_anchor_xy": null,
+            "preserve_corners": true,
+            "steering_curvature": "signed_geometric",
+            "rotation_hold_yaw_governor": true,
+            "speed": 0.3,
+            "bound_mode": 3,
+            "manual_path": false,
+            "execution_mode": 1,
+            "allow_ground_maneuver": true,
+            "ground_maneuver": {
+              "active": true,
+              "clock": "ros_motion_with_wall_watchdog",
+              "motion_time_s": 34.71,
+              "paused_transport_inhibit": false,
+              "segment_index": 1,
+              "terminal_capture_preparing": false,
+              "terminal_capture_active": false,
+              "terminal_capture_progress": 0,
+              "measured_brake_active": false,
+              "measured_brake_count": 0,
+              "measured_brake_stop_distance": 0,
+              "measured_brake_remaining": 0,
+              "pass_through_total": 3,
+              "pass_through_consumed": 0,
+              "segment_pass_through_total": 0,
+              "segment_pass_through_consumed": 0,
+              "pass_through_last_consumed_stamp_s": 0,
+              "pass_through_missed": false,
+              "pass_through_miss_stamp_s": 0,
+              "reference_error": 0,
+              "stop_confirmed": false,
+              "max_speed_cap": 0.3,
+              "max_yaw_rate_cap": 0.4,
+              "max_acceleration_cap": 0.3,
+              "max_yaw_acceleration_cap": 0.6,
+              "max_duration_cap": 30
+            },
+            "last_goal_rejection": "",
+            "accepted": 2,
+            "rejected": 0,
+            "succeeded": 1,
+            "cancelled": 0,
+            "aborted": 0
+          },
+          "source_observation": {
+            "time_s": 38.63245235098293,
+            "sim_s": 34.7,
+            "phase": "automatic_exploration",
+            "pose": [
+              2.446321640472385,
+              -7.779526969411766e-08,
+              0.4119299853604047,
+              -1.2445572149813368e-07
+            ],
+            "stamp_ns": 34700000000,
+            "speed_mps": 0.0,
+            "yaw_rate": 0.0,
+            "body_linear_velocity": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "body_angular_velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "previous_primitive_error": {
+            "xy_m": 0.0,
+            "xyz_m": 0.0,
+            "signed_yaw_rad": 2.6469779601696886e-23
+          }
+        }
+      ],
+      "measured_brake_events": [
+        {
+          "event": {
+            "time_s": 46.0941991879954,
+            "sim_s": 42.148,
+            "phase": "automatic_exploration",
+            "layer": "tracking",
+            "state": "MANEUVER_RUNNING",
+            "reason": "braking_measured_pivot_speed",
+            "goal_id": "033dbbb1b73840458a28aa52f5bc069c",
+            "active": true,
+            "remaining_waypoints": 587,
+            "dist_to_goal": 1.101493732,
+            "odometry_stamp_s": 42.14,
+            "yaw_error": -2.191305854,
+            "odom_age": 0.006574209,
+            "odometry_paused": false,
+            "odometry_freshness": {
+              "use_sim_time": true,
+              "source_age_s": 0.008,
+              "receipt_ros_age_s": 0.006,
+              "receipt_steady_age_s": 0.006574209,
+              "timeout_s": 0.5,
+              "clock_reversed": false,
+              "paused": false
+            },
+            "last_command": {
+              "linear_x": 0,
+              "angular_z": -0.37
+            },
+            "position_tolerance": 0.04,
+            "yaw_tolerance": 0.1,
+            "alignment_exit_distance": 0.06,
+            "position_correction_direction": null,
+            "position_correction_law": "latched_bearing_distance",
+            "terminal_position_gain": 2,
+            "terminal_velocity_damping": 0.5,
+            "terminal_velocity_integral_gain": 0,
+            "terminal_velocity_integral_mps": 0,
+            "terminal_linear_limit": 0.1,
+            "rotation_only_hold_active": false,
+            "rotation_only_hold_anchor_xy": null,
+            "preserve_corners": true,
+            "steering_curvature": "signed_geometric",
+            "rotation_hold_yaw_governor": true,
+            "speed": 0.3,
+            "bound_mode": 3,
+            "manual_path": false,
+            "execution_mode": 1,
+            "allow_ground_maneuver": true,
+            "ground_maneuver": {
+              "active": true,
+              "clock": "ros_motion_with_wall_watchdog",
+              "motion_time_s": 42.148,
+              "paused_transport_inhibit": false,
+              "segment_index": 1,
+              "terminal_capture_preparing": false,
+              "terminal_capture_active": false,
+              "terminal_capture_progress": 0,
+              "measured_brake_active": true,
+              "measured_brake_count": 1,
+              "measured_brake_stop_distance": 0.1532192345,
+              "measured_brake_remaining": 0.1487285416,
+              "pass_through_total": 3,
+              "pass_through_consumed": 0,
+              "segment_pass_through_total": 0,
+              "segment_pass_through_consumed": 0,
+              "pass_through_last_consumed_stamp_s": 0,
+              "pass_through_missed": false,
+              "pass_through_miss_stamp_s": 0,
+              "reference_error": 0.02206640557,
+              "stop_confirmed": false,
+              "max_speed_cap": 0.3,
+              "max_yaw_rate_cap": 0.4,
+              "max_acceleration_cap": 0.3,
+              "max_yaw_acceleration_cap": 0.6,
+              "max_duration_cap": 30
+            },
+            "last_goal_rejection": "",
+            "accepted": 2,
+            "rejected": 0,
+            "succeeded": 1,
+            "cancelled": 0,
+            "aborted": 0
+          },
+          "source_observation": {
+            "time_s": 46.08647372899577,
+            "sim_s": 42.142,
+            "phase": "automatic_exploration",
+            "pose": [
+              2.8647864822396163,
+              0.06341554784495178,
+              0.4119299838781255,
+              -2.939905183464085
+            ],
+            "stamp_ns": 42140000000,
+            "speed_mps": 0.08650213300492919,
+            "yaw_rate": -0.3998407628387212,
+            "body_linear_velocity": [
+              -0.005593446654678212,
+              0.08632110036905072,
+              -1.415539448016065e-09
+            ],
+            "body_angular_velocity": [
+              -5.017697339805652e-09,
+              -9.495776403466518e-09,
+              -0.3998407628387212
+            ]
+          }
+        },
+        {
+          "event": {
+            "time_s": 46.89357835496776,
+            "sim_s": 42.948,
+            "phase": "automatic_exploration",
+            "layer": "tracking",
+            "state": "MANEUVER_RUNNING",
+            "reason": "measured_pivot_stop_observed",
+            "goal_id": "033dbbb1b73840458a28aa52f5bc069c",
+            "active": true,
+            "remaining_waypoints": 587,
+            "dist_to_goal": 1.117374068,
+            "odometry_stamp_s": 42.94,
+            "yaw_error": -2.052984403,
+            "odom_age": 0.0065075,
+            "odometry_paused": false,
+            "odometry_freshness": {
+              "use_sim_time": true,
+              "source_age_s": 0.008,
+              "receipt_ros_age_s": 0.006,
+              "receipt_steady_age_s": 0.0065075,
+              "timeout_s": 0.5,
+              "clock_reversed": false,
+              "paused": false
+            },
+            "last_command": {
+              "linear_x": 0,
+              "angular_z": 0
+            },
+            "position_tolerance": 0.04,
+            "yaw_tolerance": 0.1,
+            "alignment_exit_distance": 0.06,
+            "position_correction_direction": null,
+            "position_correction_law": "latched_bearing_distance",
+            "terminal_position_gain": 2,
+            "terminal_velocity_damping": 0.5,
+            "terminal_velocity_integral_gain": 0,
+            "terminal_velocity_integral_mps": 0,
+            "terminal_linear_limit": 0.1,
+            "rotation_only_hold_active": false,
+            "rotation_only_hold_anchor_xy": null,
+            "preserve_corners": true,
+            "steering_curvature": "signed_geometric",
+            "rotation_hold_yaw_governor": true,
+            "speed": 0.3,
+            "bound_mode": 3,
+            "manual_path": false,
+            "execution_mode": 1,
+            "allow_ground_maneuver": true,
+            "ground_maneuver": {
+              "active": true,
+              "clock": "ros_motion_with_wall_watchdog",
+              "motion_time_s": 42.948,
+              "paused_transport_inhibit": false,
+              "segment_index": 1,
+              "terminal_capture_preparing": false,
+              "terminal_capture_active": false,
+              "terminal_capture_progress": 0,
+              "measured_brake_active": false,
+              "measured_brake_count": 1,
+              "measured_brake_stop_distance": 0.1532192345,
+              "measured_brake_remaining": 0.1487285416,
+              "pass_through_total": 3,
+              "pass_through_consumed": 0,
+              "segment_pass_through_total": 0,
+              "segment_pass_through_consumed": 0,
+              "pass_through_last_consumed_stamp_s": 0,
+              "pass_through_missed": false,
+              "pass_through_miss_stamp_s": 0,
+              "reference_error": 0.02202423333,
+              "stop_confirmed": false,
+              "max_speed_cap": 0.3,
+              "max_yaw_rate_cap": 0.4,
+              "max_acceleration_cap": 0.3,
+              "max_yaw_acceleration_cap": 0.6,
+              "max_duration_cap": 30
+            },
+            "last_goal_rejection": "",
+            "accepted": 2,
+            "rejected": 0,
+            "succeeded": 1,
+            "cancelled": 0,
+            "aborted": 0
+          },
+          "source_observation": {
+            "time_s": 46.88699927198468,
+            "sim_s": 42.942,
+            "phase": "automatic_exploration",
+            "pose": [
+              2.8689295578521246,
+              0.033879152387594286,
+              0.41192998478188936,
+              -3.0782266339101003
+            ],
+            "stamp_ns": 42940000000,
+            "speed_mps": 0.0,
+            "yaw_rate": 0.0,
+            "body_linear_velocity": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "body_angular_velocity": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ],
+      "stop_source_observation": {
+        "time_s": 68.79440611397149,
+        "sim_s": 64.8,
+        "phase": "automatic_exploration",
+        "pose": [
+          2.8767183582544527,
+          0.03218979865170034,
+          0.4119299848833771,
+          -3.0886335519011485
+        ],
+        "stamp_ns": 64800000000,
+        "speed_mps": 0.0,
+        "yaw_rate": 0.0,
+        "body_linear_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "body_angular_velocity": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "original_endpoint_error": {
+        "xy_m": 1.1251534411823398,
+        "xyz_m": 1.125252995237624,
+        "signed_yaw_rad": 2.0425774852185667
+      },
+      "last_observed_primitive_error": {
+        "xy_m": 0.02079056600249561,
+        "xyz_m": 0.020790566002495615,
+        "signed_yaw_rad": 1.7313885258829487e-07
+      }
+    }
+  ],
+  "checks": {
+    "root_before_initialization": {
+      "valid": false,
+      "reason": "current_pose_not_free",
+      "map_revision": 3
+    },
+    "root_before_autonomy": {
+      "valid": true,
+      "reason": "ok",
+      "map_revision": 27
+    },
+    "search_double_action_completed": true,
+    "clean_shutdown": true
+  },
+  "cleanup": {
+    "started": true,
+    "process_group": 17205,
+    "forced_kill": false,
+    "launch_returncode": 0,
+    "launch_signal_escalations": []
+  },
+  "node_exit_failures": [],
+  "source_checks": {
+    "src/gbplanner_execution/CMakeLists.txt": {
+      "before": "379fd0b5209b6f66868c91d6db534666317049ca4931af98f8c08cb22e635477",
+      "after": "379fd0b5209b6f66868c91d6db534666317049ca4931af98f8c08cb22e635477",
+      "unchanged": true
+    },
+    "src/gbplanner_execution/scripts/ground_maneuver.py": {
+      "before": "74c2123deda3d5e0c8f15c88c537441d41743ed43f5a9711569483261522d67c",
+      "after": "74c2123deda3d5e0c8f15c88c537441d41743ed43f5a9711569483261522d67c",
+      "unchanged": true
+    },
+    "src/gbplanner_execution/scripts/ground_maneuver_transport.py": {
+      "before": "cc16254789d1101a5d7804fba1802e82725e0b8084c3ed5fa3ca2a923d0bd14d",
+      "after": "cc16254789d1101a5d7804fba1802e82725e0b8084c3ed5fa3ca2a923d0bd14d",
+      "unchanged": true
+    },
+    "src/gbplanner_execution/scripts/ground_return_route.py": {
+      "before": "cce07b1d70d69dc00ee7ba3a763d515b2664e3e76de3bbafcf3be75311d47442",
+      "after": "cce07b1d70d69dc00ee7ba3a763d515b2664e3e76de3bbafcf3be75311d47442",
+      "unchanged": true
+    },
+    "src/gbplanner_execution/scripts/ground_route_obligations.py": {
+      "before": "d5b635a5b204ef615c0cd481c653a3cafbe868797f13937d848731b5b878227c",
+      "after": "d5b635a5b204ef615c0cd481c653a3cafbe868797f13937d848731b5b878227c",
+      "unchanged": true
+    },
+    "src/gbplanner_execution/test/test_ground_degenerate_pose.py": {
+      "before": "eb9ceb9d0f4a2303572c08f399ca345a3ee188e61038ce41b2f5e57917a4a9d7",
+      "after": "eb9ceb9d0f4a2303572c08f399ca345a3ee188e61038ce41b2f5e57917a4a9d7",
+      "unchanged": true
+    },
+    "src/gbplanner_execution/test/test_ground_homing_budget.py": {
+      "before": "2e1e11230f7b2bd248c33b3103f172ead1ff4405851227d94994286cfb04049d",
+      "after": "2e1e11230f7b2bd248c33b3103f172ead1ff4405851227d94994286cfb04049d",
+      "unchanged": true
+    },
+    "src/gbplanner_gazebo/config/controllers.yaml": {
+      "before": "9c8d45a4d1e9f3f62de99bb385cc2110f800ad3136915dc2ea512ce7f20002cf",
+      "after": "9c8d45a4d1e9f3f62de99bb385cc2110f800ad3136915dc2ea512ce7f20002cf",
+      "unchanged": true
+    },
+    "src/gbplanner_gazebo/config/pittsburgh_exploration.yaml": {
+      "before": "a0a17fae737baa5d71234fa0cc8a2c217280068050a565cde227fba8368ef8b7",
+      "after": "a0a17fae737baa5d71234fa0cc8a2c217280068050a565cde227fba8368ef8b7",
+      "unchanged": true
+    },
+    "src/gbplanner_gazebo/launch/edgar_fortress.launch.py": {
+      "before": "c119e7de6a893c6184349510296c649128d96aeeeec53358e6396ca0969647a5",
+      "after": "c119e7de6a893c6184349510296c649128d96aeeeec53358e6396ca0969647a5",
+      "unchanged": true
+    },
+    "src/gbplanner_gazebo/launch/pittsburgh_fortress.launch.py": {
+      "before": "65386859c33c2e797b1f3434274657c1c667d7199015c6a3884dfc347683af22",
+      "after": "65386859c33c2e797b1f3434274657c1c667d7199015c6a3884dfc347683af22",
+      "unchanged": true
+    },
+    "src/gbplanner_gazebo/package.xml": {
+      "before": "ad79891db5d66a2882ef4fbc3c50f6602fd11945664cce95a242cd04dd5031c0",
+      "after": "ad79891db5d66a2882ef4fbc3c50f6602fd11945664cce95a242cd04dd5031c0",
+      "unchanged": true
+    },
+    "src/gbplanner_gazebo/scripts/fortress_model.py": {
+      "before": "390c4b7dfa05dc1ee76904f1da1b0aea92839830efe128b64ab015d5f1505439",
+      "after": "390c4b7dfa05dc1ee76904f1da1b0aea92839830efe128b64ab015d5f1505439",
+      "unchanged": true
+    },
+    "src/gbplanner_local/scripts/control_node.py": {
+      "before": "f1728ac09b08a9f6bb86adfc8e59deba907ae98951a911ca899cb5cd9fb61d97",
+      "after": "f1728ac09b08a9f6bb86adfc8e59deba907ae98951a911ca899cb5cd9fb61d97",
+      "unchanged": true
+    },
+    "src/gbplanner_smb/config/upstream_planning.yaml": {
+      "before": "cbac5adcede110b9f5792c0891c1776720a1c07171f78771bea8a571bd814b65",
+      "after": "cbac5adcede110b9f5792c0891c1776720a1c07171f78771bea8a571bd814b65",
+      "unchanged": true
+    },
+    "src/gbplanner_smb/config/upstream_sensors.yaml": {
+      "before": "a0a70eb18de21416e75f4c200885eb0e78de5d4f3f47bc4f9254010ef93260a0",
+      "after": "a0a70eb18de21416e75f4c200885eb0e78de5d4f3f47bc4f9254010ef93260a0",
+      "unchanged": true
+    },
+    "src/gbplanner_smb/scripts/velocity_mux_node.py": {
+      "before": "b62d2c3846b55b18b2491ef4aed37a40e2fa6bc6eb4004e245cde35c18a7a1c0",
+      "after": "b62d2c3846b55b18b2491ef4aed37a40e2fa6bc6eb4004e245cde35c18a7a1c0",
+      "unchanged": true
+    },
+    "src/gbplanner_tracking/config/smb.yaml": {
+      "before": "94dd28c4b1396e8e5826453cac3b36ef1cd46a089f2da9c1eaeb2726758f19a8",
+      "after": "94dd28c4b1396e8e5826453cac3b36ef1cd46a089f2da9c1eaeb2726758f19a8",
+      "unchanged": true
+    },
+    "src/gbplanner_tracking/include/gbplanner_tracking/ground_maneuver.hpp": {
+      "before": "6ef4d521bd33208a9b416760255796ec2469d156e0e3594da69a4a19112ed5de",
+      "after": "6ef4d521bd33208a9b416760255796ec2469d156e0e3594da69a4a19112ed5de",
+      "unchanged": true
+    },
+    "src/gbplanner_tracking/src/ground_maneuver.cpp": {
+      "before": "e1298d1c920f1375d333d083db276f3072b58ad4c88cc16040d08eea83210ee8",
+      "after": "e1298d1c920f1375d333d083db276f3072b58ad4c88cc16040d08eea83210ee8",
+      "unchanged": true
+    },
+    "src/gbplanner_tracking/src/ground_maneuver_demo.cpp": {
+      "before": "6ad48ac788c28c558370b6430fa86b2b6fe23729f2dd6abcd6bad0315e0d645e",
+      "after": "6ad48ac788c28c558370b6430fa86b2b6fe23729f2dd6abcd6bad0315e0d645e",
+      "unchanged": true
+    },
+    "src/gbplanner_tracking/src/pure_pursuit_node.cpp": {
+      "before": "54850736945475b0ce1a6441e5854079a04205a70dc136dc5469b13daa388951",
+      "after": "54850736945475b0ce1a6441e5854079a04205a70dc136dc5469b13daa388951",
+      "unchanged": true
+    },
+    "src/planner_msgs/msg/GroundManeuver.msg": {
+      "before": "a5e8f245f565ccd5f31113c98c78ad376697fbf6d6bb1ba6f1718081f71b4e85",
+      "after": "a5e8f245f565ccd5f31113c98c78ad376697fbf6d6bb1ba6f1718081f71b4e85",
+      "unchanged": true
+    },
+    "src/planner_msgs/msg/GroundManeuverSegment.msg": {
+      "before": "fc8031f542d07089872f8907e3bc31670634eccd10c2d8e9d416aa8f5e80a515",
+      "after": "fc8031f542d07089872f8907e3bc31670634eccd10c2d8e9d416aa8f5e80a515",
+      "unchanged": true
+    },
+    "tools/check_fortress_autonomy.py": {
+      "before": "8b63099dacbf851c77249387bd3846e77c5a454448a0e5bfb05b5712e014094a",
+      "after": "8b63099dacbf851c77249387bd3846e77c5a454448a0e5bfb05b5712e014094a",
+      "unchanged": true
+    },
+    "tools/pittsburgh_mesh/analyze_crossing_timing.py": {
+      "before": "4997c2dac62b8bae69d12a611738d2eec6c54d4b7b8c517dff5e4a32e7b058b9",
+      "after": "4997c2dac62b8bae69d12a611738d2eec6c54d4b7b8c517dff5e4a32e7b058b9",
+      "unchanged": true
+    },
+    "tools/pittsburgh_mesh/analyze_drive_calibration.py": {
+      "before": "0a48ed9509c5c3c23ee2b215c89d9f9f28e3f022e3ee5c7c2579d53bd7de67fc",
+      "after": "0a48ed9509c5c3c23ee2b215c89d9f9f28e3f022e3ee5c7c2579d53bd7de67fc",
+      "unchanged": true
+    },
+    "tools/pittsburgh_mesh/analyze_maneuver_run.py": {
+      "before": "a2349a729c84ff408ce557bb148247cc9e757c2b95fe9e34ecf29d1278143310",
+      "after": "a2349a729c84ff408ce557bb148247cc9e757c2b95fe9e34ecf29d1278143310",
+      "unchanged": true
+    }
+  },
+  "installed_binary_checks": {
+    "install_fortress/gbplanner_tracking/lib/libground_maneuver.so": {
+      "before": "5a086b49c7aab72372cbd44f6ee2420491b8129b4704139519f5b081f740746e",
+      "after": "5a086b49c7aab72372cbd44f6ee2420491b8129b4704139519f5b081f740746e",
+      "unchanged": true
+    },
+    "install_fortress/gbplanner_tracking/lib/gbplanner_tracking/pure_pursuit_node": {
+      "before": "a64a96ca4ca75d3e5f433acfb71d828bb6142336cdf310434e88a5f706e74f1b",
+      "after": "a64a96ca4ca75d3e5f433acfb71d828bb6142336cdf310434e88a5f706e74f1b",
+      "unchanged": true
+    },
+    "install_fortress/gbplanner_tracking/lib/gbplanner_tracking/ground_maneuver_demo": {
+      "before": "2b22b8afb94390ead24e9cff1ce2f360c032e1ae06bf20387a52d164c468ee32",
+      "after": "2b22b8afb94390ead24e9cff1ce2f360c032e1ae06bf20387a52d164c468ee32",
+      "unchanged": true
+    }
+  },
+  "input_sha256": {
+    "results/pittsburgh_port/autonomy15_measured_brake.json": "af9ceac28517de9071cbfd7004ea62a69735d9aa9dbf3d4568fffa7ebe8f9c3d",
+    "results/pittsburgh_port/autonomy15_measured_brake_history.json": "660c9f8276a6b492d93f74c0d04d67e0da14b0c7a6729cc0689416537d482dc1",
+    "results/pittsburgh_port/measured_brake_source_manifest.json": "06b28adf8ab8b2b4a441100318b92e7a14d2f708dd5a2c72faa750c7102fb3a9"
+  },
+  "observation_association": "Exact odometry source stamps. Control report association uses receipt order; action layers are linked by recorded UUIDs."
+}

@@ -1,0 +1,326 @@
+{
+  "status": "analyzed",
+  "scope": "Same recorded 30-point route in separately initialized native physics; not deterministic state replay",
+  "input_files": {
+    "baseline_history": "ros2/results/course_demo/rmf1/mission_history.json",
+    "baseline_review": "ros2/results/course_demo/rmf1/backtracking_review.json",
+    "retimed_summary": "ros2/results/rmf_retiming/fixed1.json",
+    "retimed_history": "ros2/results/rmf_retiming/fixed1_history.json"
+  },
+  "input_sha256": {
+    "baseline_history": "97428f90e826a4c98716766a30f85ab59dc3f54e06a1ca3337c1c236486aa2fa",
+    "baseline_review": "8ae064e31a319119b82dcf8861c735242b3d95a97d458bdca8a6c5b74f2cc289",
+    "retimed_summary": "d845c18ff7232bec4ff8d9cfe18442500ea59f1d30dc1f2ab99578c68a42e3b6",
+    "retimed_history": "f1205c3e12153ee92fd7ae950a4d300a20ef99a87b25058830834334e6bd1cb6"
+  },
+  "geometry": {
+    "source_waypoints": 30,
+    "source_xyz_exactly_equal": true,
+    "source_polyline_length_m": 11.560894848957284,
+    "turning_vertex_index": 3,
+    "source_initial_state_replayed": false,
+    "reconnection_prefixes_may_differ": true
+  },
+  "progress_tolerance_m": 0.15,
+  "tracking_error_definition": "Euclidean native odometry XYZ minus the actual piecewise-held trajectory XYZ at the same source timestamp; replacement hold and landing excluded",
+  "baseline": {
+    "available": true,
+    "trajectory_header_stamp_ns": 12806000000,
+    "command_samples": 265,
+    "planned_command_duration_s": 13.25,
+    "source_vertices_in_command": {
+      "all_retained_in_order": true,
+      "indices": [
+        0,
+        1,
+        12,
+        23,
+        34,
+        45,
+        56,
+        66,
+        77,
+        88,
+        91,
+        102,
+        113,
+        124,
+        126,
+        137,
+        148,
+        153,
+        164,
+        175,
+        186,
+        189,
+        200,
+        211,
+        218,
+        229,
+        240,
+        244,
+        255,
+        264
+      ],
+      "maximum_position_deviation_m": 0.0,
+      "tolerance_m": 1e-09
+    },
+    "prefix_samples_before_first_source_vertex": 0,
+    "initial_command_position": [
+      5.594620088244031e-06,
+      -2.682474194360665e-06,
+      1.012840333557665
+    ],
+    "zero_commanded_linear_velocity_at_all_source_vertices": true,
+    "tracking_window": {
+      "start_s": 12.806000000000001,
+      "end_s": 15.21,
+      "duration_s": 2.4040000000000004,
+      "end_reason": "replacement_trajectory",
+      "first_odometry_s": 12.81,
+      "last_odometry_s": 15.21,
+      "native_odometry_samples": 239
+    },
+    "turning_waypoint": {
+      "source_vertex_index": 3,
+      "position": [
+        0.8686533556025909,
+        -0.32139923275116794,
+        1.3278758909040593
+      ],
+      "scheduled_first_arrival_offset_s": 1.2000000000000002,
+      "minimum_native_distance_m": 0.1562520217103924,
+      "nearest_native_stamp_s": 14.82,
+      "nearest_elapsed_s": 2.0140000000000002,
+      "nearest_native_position": [
+        0.7339557814400481,
+        -0.27961815686965164,
+        1.26060331475676
+      ],
+      "nearest_native_speed_mps": 0.06440860809116207,
+      "entered_original_progress_tolerance": false,
+      "first_tolerance_entry_elapsed_s": null
+    },
+    "native_position_to_held_command_error": {
+      "samples": 239,
+      "rms_m": 0.46636716522658606,
+      "mean_m": 0.40439539323938317,
+      "p95_m": 0.7106076369415447,
+      "max_m": 0.7542271275678674
+    },
+    "turn_window_position_to_held_command_error": {
+      "window_relative_to_scheduled_corner_s": [
+        -1.0,
+        1.0
+      ],
+      "samples": 198,
+      "rms_m": 0.45590958993782443,
+      "mean_m": 0.4119912104911725,
+      "p95_m": 0.6691278231691768,
+      "max_m": 0.6947487470733861
+    },
+    "held_schedule_check_against_controller_telemetry": {
+      "samples": 33,
+      "all_sample_indices_match": true,
+      "maximum_desired_position_difference_m": 4.893885604232288e-12
+    },
+    "action": {
+      "status": 6,
+      "status_name": "ABORTED",
+      "success": false,
+      "reason": "odometry_path_backtracking:hold_unconfirmed",
+      "stop_confirmed": false,
+      "finished_s": 16.784000000000002,
+      "duration_from_command_header_s": 3.9780000000000015,
+      "endpoint_error_from_nearest_native_odometry_m": 9.313065149511644,
+      "endpoint_reference_stamp_s": 16.784000000000002,
+      "endpoint_reference": "action_terminal_time",
+      "endpoint_odometry_to_reference_time_offset_s": -0.004000000000001336
+    },
+    "landing": {
+      "available": true,
+      "last_state": "AIRBORNE",
+      "last_reason": "external_trajectory",
+      "landing_requests": 0,
+      "touchdown_confirmed": false,
+      "final_native_position": [
+        0.5919786161169409,
+        -0.24979818580108448,
+        1.1965545790532859
+      ],
+      "first_confirmed_touchdown_s": null,
+      "post_touchdown_motor_samples": 0,
+      "post_touchdown_motors_all_zero": null
+    }
+  },
+  "retimed": {
+    "available": true,
+    "trajectory_header_stamp_ns": 8810000000,
+    "command_samples": 849,
+    "planned_command_duration_s": 42.45,
+    "source_vertices_in_command": {
+      "all_retained_in_order": true,
+      "indices": [
+        2,
+        3,
+        37,
+        71,
+        105,
+        139,
+        173,
+        205,
+        239,
+        273,
+        289,
+        323,
+        357,
+        391,
+        400,
+        434,
+        468,
+        490,
+        524,
+        558,
+        592,
+        605,
+        639,
+        673,
+        699,
+        733,
+        767,
+        784,
+        818,
+        848
+      ],
+      "maximum_position_deviation_m": 0.0,
+      "tolerance_m": 1e-09
+    },
+    "prefix_samples_before_first_source_vertex": 2,
+    "initial_command_position": [
+      5.560375286225785e-06,
+      -2.593413969576155e-06,
+      1.0137808971277573
+    ],
+    "zero_commanded_linear_velocity_at_all_source_vertices": true,
+    "tracking_window": {
+      "start_s": 8.81,
+      "end_s": 51.266000000000005,
+      "duration_s": 42.456,
+      "end_reason": "action_terminal",
+      "first_odometry_s": 8.81,
+      "last_odometry_s": 51.260000000000005,
+      "native_odometry_samples": 4244
+    },
+    "turning_waypoint": {
+      "source_vertex_index": 3,
+      "position": [
+        0.8686533556025909,
+        -0.32139923275116794,
+        1.3278758909040593
+      ],
+      "scheduled_first_arrival_offset_s": 3.6,
+      "minimum_native_distance_m": 0.009337550964279465,
+      "nearest_native_stamp_s": 12.680000000000001,
+      "nearest_elapsed_s": 3.87,
+      "nearest_native_position": [
+        0.8723608112128831,
+        -0.3189697683866526,
+        1.3196574765916886
+      ],
+      "nearest_native_speed_mps": 0.2001828863034811,
+      "entered_original_progress_tolerance": true,
+      "first_tolerance_entry_elapsed_s": 3.0300000000000002
+    },
+    "native_position_to_held_command_error": {
+      "samples": 4244,
+      "rms_m": 0.051424761792362224,
+      "mean_m": 0.04418248064959167,
+      "p95_m": 0.09316278213115649,
+      "max_m": 0.11263906053940453
+    },
+    "turn_window_position_to_held_command_error": {
+      "window_relative_to_scheduled_corner_s": [
+        -1.0,
+        1.0
+      ],
+      "samples": 200,
+      "rms_m": 0.04289007349395781,
+      "mean_m": 0.03362442942207361,
+      "p95_m": 0.09316899418632328,
+      "max_m": 0.10528494898641133
+    },
+    "held_schedule_check_against_controller_telemetry": {
+      "samples": 433,
+      "all_sample_indices_match": true,
+      "maximum_desired_position_difference_m": 6.718567371672086e-12
+    },
+    "action": {
+      "status": 4,
+      "status_name": "SUCCEEDED",
+      "success": true,
+      "reason": "endpoint_observed",
+      "stop_confirmed": true,
+      "finished_s": 51.266000000000005,
+      "duration_from_command_header_s": 42.456,
+      "endpoint_error_from_nearest_native_odometry_m": 0.042932838831564374,
+      "endpoint_reference_stamp_s": 51.260000000000005,
+      "endpoint_reference": "confirmed_stop_source_stamp",
+      "endpoint_odometry_to_reference_time_offset_s": 0.0
+    },
+    "landing": {
+      "available": true,
+      "last_state": "LANDED",
+      "last_reason": "native_support_and_rest_confirmed",
+      "landing_requests": 1,
+      "touchdown_confirmed": true,
+      "final_native_position": [
+        -8.645589865363036,
+        0.9928633626113451,
+        0.20925575788125367
+      ],
+      "first_confirmed_touchdown_s": 61.44,
+      "first_confirmed_touchdown_status_s": 61.45,
+      "touchdown_timestamp_basis": "odometry stamp in the first recorded LANDED/touchdown_confirmed controller sample",
+      "seconds_from_path_window_end_to_touchdown": 10.173999999999992,
+      "native_base_contact_messages_after_path": 426,
+      "first_native_base_contact_after_path_s": 60.646,
+      "post_touchdown_motor_samples": 51,
+      "post_touchdown_motors_all_zero": true
+    }
+  },
+  "comparison": {
+    "turning_distance_change_m": -0.14691447074611294,
+    "planned_command_duration_ratio": 3.2037735849056608,
+    "planned_command_duration_increase_s": 29.200000000000003,
+    "timing_tradeoff": "Retimed source waypoints request zero velocity. Planned duration grows; baseline did not complete, so this is not a comparison of two successful completion times.",
+    "accuracy_scope": "One fixed-route comparison with unequal active windows, not multi-scene success-rate evidence or an isolated causal ablation"
+  },
+  "retimed_recorded_status": "passed",
+  "retimed_recorded_checks": {
+    "fixed_path_completed": true,
+    "every_source_vertex_retained": true,
+    "ordered_progress": true,
+    "no_flight_contacts": true,
+    "real_map_validation": true,
+    "native_touchdown": true,
+    "zero_landed_motor_commands": true,
+    "clean_shutdown": true,
+    "sources_unchanged_during_run": true
+  },
+  "retimed_recorded_action_result": {
+    "status": 4,
+    "success": true,
+    "sim_s": 51.27,
+    "position": [
+      -8.64645544281352,
+      0.9958958496399376,
+      1.9639668388491875
+    ]
+  },
+  "retimed_recorded_cleanup": {
+    "started": true,
+    "process_group": 82105,
+    "forced_kill": false,
+    "launch_returncode": 0
+  }
+}

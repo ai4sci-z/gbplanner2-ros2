@@ -1,0 +1,43 @@
+{
+  "baseline": {
+    "status": "failed",
+    "reason": "primitive_timeout",
+    "time": 30.150000000000002,
+    "maximum_segment": 1,
+    "stop_confirmed": true,
+    "current_endpoint_xy_error": 0.02076530384908669,
+    "current_endpoint_yaw_error": 1.5963390964657265e-07,
+    "current_endpoint_error_body": [
+      5.31890364596762e-08,
+      -0.02076530384901857
+    ],
+    "maximum_pivot1_q_error": 0.02469546959145445,
+    "measured_brake_count": 1,
+    "pass_consumed": 0,
+    "pass_total": 3
+  },
+  "compensated": {
+    "status": "failed",
+    "reason": "primitive_timeout",
+    "time": 30.55,
+    "maximum_segment": 9,
+    "stop_confirmed": true,
+    "current_endpoint_xy_error": 0.002002792368985663,
+    "current_endpoint_yaw_error": 0.0008619793352417915,
+    "current_endpoint_error_body": [
+      -6.775367367250602e-05,
+      -0.0020016460009130194
+    ],
+    "maximum_pivot1_q_error": 0.01666506222733508,
+    "measured_brake_count": 3,
+    "pass_consumed": 3,
+    "pass_total": 3
+  },
+  "inputs": {
+    "plan.txt": "457fe1ebe505656f218c6c298d8dac827e65e4246d29416c930b65e52ae67427",
+    "disturbance.txt": "bcdc3a80bec616303801400f44e3c5b85bb69f6cef87781e431a8f10b09c52e4",
+    "driver.cpp": "e05dd424c3f69af17906ce54236a06b39d9c2ce36e00e028034cf66e0903ebef",
+    "baseline.cpp": "e1298d1c920f1375d333d083db276f3072b58ad4c88cc16040d08eea83210ee8",
+    "compensated.cpp": "5544e2e1c2641b236b6d9fc10a1444c47de164558a346df54fa6863fba2b3cfa"
+  }
+}
